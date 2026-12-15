@@ -26,6 +26,14 @@ export function turnoDe(anot) {
   return 'General';
 }
 
+// Etiqueta corta, en lenguaje llano, para mostrar junto a una nota.
+export function etiquetaAnotaciones(anot) {
+  const partes = [];
+  if (anot.includes('S')) partes.push('2.º plazo');
+  if (anot.includes('NP')) partes.push('FP no prioritaria');
+  return partes.join(' · ');
+}
+
 export function anotacionesDeTurno(turno) {
   const a = [];
   if (turno.includes('2º plazo')) a.push('S');

@@ -1,5 +1,5 @@
 // Tres ejemplos por consola con titulaciones REALES de la UMU: sus ponderaciones
-// PAU 2027 y su nota de corte 2025-2026 salen de data/entras-carrera.json.
+// PAU 2027 y su nota de corte 2026-2027 salen de data/entras-carrera.json.
 //
 //   node scripts/ejemplo-entras-carrera.mjs
 //

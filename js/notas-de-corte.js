@@ -2,7 +2,7 @@
  * Notas de corte · filtro y orden sobre la tabla estática del hub.
  *
  * La tabla (#cutoffTable) la genera scripts/build-notas-corte-profiles.mjs a
- * partir de data/notas-corte-2026.json y ya está en el HTML servido, de modo que
+ * partir de data/notas-corte-umu.json y ya está en el HTML servido, de modo que
  * se lee sin JavaScript. Este script solo oculta filas que no coinciden con los
  * filtros y reordena las visibles; nunca crea ni modifica datos.
  */
@@ -31,6 +31,9 @@
 
     visible.sort((a, b) => {
       if (sort === 'name') return a.dataset.grado.localeCompare(b.dataset.grado, 'es');
+      if (sort === 'prev-desc') return Number(b.dataset.notaAnterior) - Number(a.dataset.notaAnterior);
+      if (sort === 'up') return Number(b.dataset.evolucion) - Number(a.dataset.evolucion);
+      if (sort === 'down') return Number(a.dataset.evolucion) - Number(b.dataset.evolucion);
       return sort === 'note-asc' ? Number(a.dataset.nota) - Number(b.dataset.nota) : Number(b.dataset.nota) - Number(a.dataset.nota);
     });
     visible.forEach((row) => body.appendChild(row));
