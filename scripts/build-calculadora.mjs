@@ -18,6 +18,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FILE = path.join(ROOT, 'calculadora.html');
 
 const SEO = ['<!-- calculadora-seo:generated:start -->', '<!-- calculadora-seo:generated:end -->'];
+const TOOL = ['<!-- calculadora-entras:generated:start -->', '<!-- calculadora-entras:generated:end -->'];
 const FAQ = ['<!-- calculadora-faq-jsonld:generated:start -->', '<!-- calculadora-faq-jsonld:generated:end -->'];
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -145,6 +146,82 @@ ${bloqueFaq}
   return html;
 }
 
+function renderHerramienta({ entras, tabla }) {
+  const fuente = tabla.fuente;
+  const cursoCorte = entras.titulaciones.find((t) => t.notaCorte)?.notaCorte.curso ?? '2025-2026';
+  const opciones = entras.materias.map((m) => `<option value="${esc(m.id)}">${esc(m.nombre)}</option>`).join('');
+  const filaMateria = (i) => `
+            <div class="entras-materia">
+              <div><label class="form-label" for="entMat${i}">Materia ${i}</label><select class="form-select" id="entMat${i}" name="materia${i}" data-entras-materia="${i}"><option value="">${i === 1 ? 'Elige una materia' : 'Sin materia'}</option>${opciones}</select></div>
+              <div><label class="form-label" for="entNota${i}">Nota</label><input class="form-input" id="entNota${i}" name="nota${i}" data-entras-nota="${i}" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10"></div>
+            </div>`;
+  const filaEj = (i) => `<div><label class="form-label" for="entEj${i}">Ejercicio ${i}</label><input class="form-input" id="entEj${i}" name="ejercicio${i}" data-entras-ejercicio="${i}" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10"></div>`;
+  return `${TOOL[0]}
+    <section class="card entras" id="entras" aria-labelledby="entrasTitle">
+      <span class="eyebrow">Universidad de Murcia · ${esc(ETIQUETA_CURSO)}</span>
+      <h2 id="entrasTitle">¿En qué carreras entrarías?</h2>
+      <p class="entras-lead">Escribe tu nota y compárala con las notas de corte del curso ${esc(cursoCorte)} de las ${entras.resumen.calculables} titulaciones de la UMU con ponderación confirmada. Todo se calcula en tu navegador.</p>
+      <noscript><p class="entras-aviso">Esta herramienta necesita JavaScript. La guía de cálculo está más abajo.</p></noscript>
+      <form id="entrasForm" class="entras-form" novalidate autocomplete="off">
+        <div class="entras-grid">
+          <fieldset class="entras-fieldset">
+            <legend>1. Tu nota de Bachillerato</legend>
+            <label class="form-label" for="entBach">Media de Bachillerato (sin Religión)</label>
+            <input class="form-input" id="entBach" name="bachillerato" type="text" inputmode="decimal" autocomplete="off" placeholder="Entre 5 y 10, ej. 8,5" aria-describedby="entBachAyuda">
+            <p class="entras-ayuda" id="entBachAyuda">No incluyas Religión en la media.</p>
+          </fieldset>
+          <fieldset class="entras-fieldset">
+            <legend>2. Fase de acceso de la PAU</legend>
+            <div class="entras-modo" role="radiogroup" aria-label="Cómo introducir la fase de acceso">
+              <label><input type="radio" name="modoFase" value="directa" checked> Ya tengo la nota</label>
+              <label><input type="radio" name="modoFase" value="ejercicios"> Tengo la nota de cada ejercicio</label>
+            </div>
+            <div data-entras-modo="directa">
+              <label class="form-label" for="entFase">Nota de la fase de acceso</label>
+              <input class="form-input" id="entFase" name="fase" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10, ej. 7,25">
+            </div>
+            <div data-entras-modo="ejercicios" hidden>
+              <div class="entras-ejercicios">${[1, 2, 3, 4].map(filaEj).join('')}</div>
+              <p class="entras-ayuda">Se calcula la media de los 4 ejercicios (dos decimales cada uno).</p>
+            </div>
+          </fieldset>
+        </div>
+        <fieldset class="entras-fieldset">
+          <legend>3. Materias de la fase voluntaria (hasta 4)</legend>
+          <div class="entras-materias">${[1, 2, 3, 4].map(filaMateria).join('')}
+          </div>
+          <p class="entras-ayuda">Lengua, Historia e inglés no ponderan en la UMU: no hace falta que las añadas. Solo cuentan las 2 materias que más aportan y con al menos un 5.</p>
+        </fieldset>
+        <fieldset class="entras-fieldset">
+          <legend>4. Titulación (opcional para el ranking)</legend>
+          <label class="form-label" for="entTitulacion">Busca tu titulación</label>
+          <div class="entras-combo">
+            <input class="form-input" id="entTitulacion" type="text" role="combobox" aria-expanded="false" aria-controls="entTitulacionLista" aria-autocomplete="list" autocomplete="off" placeholder="Ej.: Medicina, Derecho, Enfermería…">
+            <ul id="entTitulacionLista" class="entras-lista" role="listbox" aria-label="Titulaciones" hidden></ul>
+          </div>
+          <p class="entras-ayuda" id="entTitulacionElegida" aria-live="polite"></p>
+        </fieldset>
+        <p class="entras-error" id="entrasError" role="alert" hidden></p>
+        <div class="entras-acciones">
+          <button class="btn btn-primary" type="submit" id="entrasCalcular">Calcular mi nota</button>
+          <button class="btn btn-outline" type="button" id="entrasRanking">¿En qué carreras entraría?</button>
+          <button class="btn btn-ghost" type="button" id="entrasCopiar">Copiar enlace con mis datos</button>
+          <button class="btn btn-ghost" type="button" id="entrasBorrar">Borrar</button>
+        </div>
+        <p class="entras-ayuda" id="entrasCopiado" role="status" aria-live="polite"></p>
+      </form>
+      <div id="entrasResultado" class="entras-resultado" aria-live="polite"></div>
+      <div id="entrasRankingSalida" class="entras-ranking-salida"></div>
+      <ul class="entras-avisos">
+        <li><strong>Resultado orientativo.</strong> La admisión real la resuelve la universidad cada curso.</li>
+        <li><strong>Se compara con la nota de corte del curso anterior</strong> (${esc(cursoCorte)}), no con la de este año, que aún no existe.</li>
+        <li><strong>No incluyas Religión</strong> en la media de Bachillerato.</li>
+        <li>Fuente de las ponderaciones: <a href="${esc(fuente.url)}" rel="noopener" target="_blank">tabla de la UMU para la PAU 2027</a> (certificado del Consejo de Gobierno de ${fechaLarga(fuente.consejoGobierno)}; datos revisados el ${fechaLarga(tabla.verificacion.fecha)}). Más detalle en <a href="#como-se-calcula">cómo se calcula</a>.</li>
+      </ul>
+    </section>
+    ${TOOL[1]}`;
+}
+
 function renderFaqJsonLd({ entras, tabla }) {
   const f = construirFaq(entras, tabla);
   const json = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: f.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) };
@@ -158,8 +235,10 @@ const ORIGINAL_FAQ = /<script type="application\/ld\+json">\{"@context":"https:\
 export function aplicar(html, datos) {
   const seo = renderSeo(datos);
   const faq = renderFaqJsonLd(datos);
+  const tool = renderHerramienta(datos);
   let out = html;
   out = rx(SEO).test(out) ? out.replace(rx(SEO), () => seo) : out.replace(ORIGINAL_SEO, () => seo);
+  out = out.replace(rx(TOOL), () => tool);
   out = rx(FAQ).test(out) ? out.replace(rx(FAQ), () => faq) : out.replace(ORIGINAL_FAQ, () => faq);
   return out;
 }

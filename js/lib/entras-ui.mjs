@@ -72,18 +72,21 @@ function limpiarNumero(v) {
 
 /** Serializa el estado; solo escribe los campos con valor. Devuelve '' si no hay nada. */
 export function escribirEstado(estado) {
+  // Los números se normalizan a punto decimal: la coma es el separador de las listas.
   const p = new URLSearchParams();
-  if (estado.bach !== '') p.set('b', String(estado.bach));
+  const bach = limpiarNumero(estado.bach);
+  if (bach !== '') p.set('b', bach);
   if (estado.modoFase === 'ejercicios') {
-    if (estado.ejercicios.some((x) => x !== '')) p.set('e', estado.ejercicios.join(','));
-  } else if (estado.fase !== '') {
-    p.set('f', String(estado.fase));
+    const ej = estado.ejercicios.map(limpiarNumero);
+    if (ej.some((x) => x !== '')) p.set('e', ej.join(','));
+  } else {
+    const fase = limpiarNumero(estado.fase);
+    if (fase !== '') p.set('f', fase);
   }
   const mats = estado.materias.filter((m) => m.id).slice(0, MAX_MATERIAS);
-  if (mats.length) p.set('m', mats.map((m) => `${m.id}:${m.nota === '' ? '' : m.nota}`).join(','));
+  if (mats.length) p.set('m', mats.map((m) => `${m.id}:${limpiarNumero(m.nota)}`).join(','));
   if (estado.titulacion) p.set('t', estado.titulacion);
-  const texto = p.toString().replace(/%2C/gi, ',').replace(/%3A/gi, ':');
-  return texto;
+  return p.toString().replace(/%2C/gi, ',').replace(/%3A/gi, ':');
 }
 
 /** Buscador: ignora mayúsculas y tildes; todas las palabras deben aparecer. */

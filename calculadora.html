@@ -19,6 +19,7 @@
   <script src="/js/site.js" defer></script>
   <script src="/js/miebau-core.js" defer></script>
   <script src="/js/calculadora.js" defer></script>
+  <script type="module" src="/js/entras.js"></script>
   <meta name="google-adsense-account" content="ca-pub-2269622537984613">
 </head>
 <body>
@@ -34,6 +35,89 @@
       <div class="local-badge"><span aria-hidden="true">●</span> 100 % en tu navegador</div>
     </div>
 
+    <!-- calculadora-entras:generated:start -->
+    <section class="card entras" id="entras" aria-labelledby="entrasTitle">
+      <span class="eyebrow">Universidad de Murcia · PAU 2027 · admisión 2027-28</span>
+      <h2 id="entrasTitle">¿En qué carreras entrarías?</h2>
+      <p class="entras-lead">Escribe tu nota y compárala con las notas de corte del curso 2025-2026 de las 64 titulaciones de la UMU con ponderación confirmada. Todo se calcula en tu navegador.</p>
+      <noscript><p class="entras-aviso">Esta herramienta necesita JavaScript. La guía de cálculo está más abajo.</p></noscript>
+      <form id="entrasForm" class="entras-form" novalidate autocomplete="off">
+        <div class="entras-grid">
+          <fieldset class="entras-fieldset">
+            <legend>1. Tu nota de Bachillerato</legend>
+            <label class="form-label" for="entBach">Media de Bachillerato (sin Religión)</label>
+            <input class="form-input" id="entBach" name="bachillerato" type="text" inputmode="decimal" autocomplete="off" placeholder="Entre 5 y 10, ej. 8,5" aria-describedby="entBachAyuda">
+            <p class="entras-ayuda" id="entBachAyuda">No incluyas Religión en la media.</p>
+          </fieldset>
+          <fieldset class="entras-fieldset">
+            <legend>2. Fase de acceso de la PAU</legend>
+            <div class="entras-modo" role="radiogroup" aria-label="Cómo introducir la fase de acceso">
+              <label><input type="radio" name="modoFase" value="directa" checked> Ya tengo la nota</label>
+              <label><input type="radio" name="modoFase" value="ejercicios"> Tengo la nota de cada ejercicio</label>
+            </div>
+            <div data-entras-modo="directa">
+              <label class="form-label" for="entFase">Nota de la fase de acceso</label>
+              <input class="form-input" id="entFase" name="fase" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10, ej. 7,25">
+            </div>
+            <div data-entras-modo="ejercicios" hidden>
+              <div class="entras-ejercicios"><div><label class="form-label" for="entEj1">Ejercicio 1</label><input class="form-input" id="entEj1" name="ejercicio1" data-entras-ejercicio="1" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10"></div><div><label class="form-label" for="entEj2">Ejercicio 2</label><input class="form-input" id="entEj2" name="ejercicio2" data-entras-ejercicio="2" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10"></div><div><label class="form-label" for="entEj3">Ejercicio 3</label><input class="form-input" id="entEj3" name="ejercicio3" data-entras-ejercicio="3" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10"></div><div><label class="form-label" for="entEj4">Ejercicio 4</label><input class="form-input" id="entEj4" name="ejercicio4" data-entras-ejercicio="4" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10"></div></div>
+              <p class="entras-ayuda">Se calcula la media de los 4 ejercicios (dos decimales cada uno).</p>
+            </div>
+          </fieldset>
+        </div>
+        <fieldset class="entras-fieldset">
+          <legend>3. Materias de la fase voluntaria (hasta 4)</legend>
+          <div class="entras-materias">
+            <div class="entras-materia">
+              <div><label class="form-label" for="entMat1">Materia 1</label><select class="form-select" id="entMat1" name="materia1" data-entras-materia="1"><option value="">Elige una materia</option><option value="2-idioma">2º idioma</option><option value="artes-escenicas-ii">Artes Escénicas II</option><option value="fundamentos-artisticos">Fundamentos Artísticos</option><option value="diseno">Diseño</option><option value="historia-del-arte">Historia del Arte</option><option value="griego-ii">Griego II</option><option value="latin-ii">Latín II</option><option value="geografia">Geografía</option><option value="empresa-y-diseno-de-modelos-de-negocio">Empresa y Diseño de Modelos de Negocio</option><option value="matematicas-aplicadas-a-las-ciencias-sociales-ii">Matemáticas Aplicadas a las Ciencias Sociales II</option><option value="matematicas-ii">Matemáticas II</option><option value="fisica">Física</option><option value="geologia-y-ciencias-ambientales">Geología y Ciencias Ambientales</option><option value="biologia">Biología</option><option value="quimica">Química</option><option value="dibujo-tecnico-ii">Dibujo Técnico II</option><option value="ciencias-generales">Ciencias Generales</option><option value="tecnologia-e-ingenieria-ii">Tecnología e Ingeniería II</option><option value="dibujo-artistico-ii">Dibujo Artístico II</option><option value="dibujo-tecnico-aplicado-a-las-artes-plasticas-y-al-diseno-ii">Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II</option><option value="tecnicas-de-expresion-grafico-plastica">Técnicas de Expresión Gráfico-Plástica</option><option value="coro-y-tecnica-vocal-ii">Coro y Técnica Vocal II</option><option value="analisis-musical-ii">Análisis Musical II</option><option value="historia-de-la-musica-y-de-la-danza">Historia de la Música y de la Danza</option><option value="literatura-dramatica">Literatura Dramática</option><option value="movimientos-culturales-y-artisticos">Movimientos Culturales y Artísticos</option></select></div>
+              <div><label class="form-label" for="entNota1">Nota</label><input class="form-input" id="entNota1" name="nota1" data-entras-nota="1" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10"></div>
+            </div>
+            <div class="entras-materia">
+              <div><label class="form-label" for="entMat2">Materia 2</label><select class="form-select" id="entMat2" name="materia2" data-entras-materia="2"><option value="">Sin materia</option><option value="2-idioma">2º idioma</option><option value="artes-escenicas-ii">Artes Escénicas II</option><option value="fundamentos-artisticos">Fundamentos Artísticos</option><option value="diseno">Diseño</option><option value="historia-del-arte">Historia del Arte</option><option value="griego-ii">Griego II</option><option value="latin-ii">Latín II</option><option value="geografia">Geografía</option><option value="empresa-y-diseno-de-modelos-de-negocio">Empresa y Diseño de Modelos de Negocio</option><option value="matematicas-aplicadas-a-las-ciencias-sociales-ii">Matemáticas Aplicadas a las Ciencias Sociales II</option><option value="matematicas-ii">Matemáticas II</option><option value="fisica">Física</option><option value="geologia-y-ciencias-ambientales">Geología y Ciencias Ambientales</option><option value="biologia">Biología</option><option value="quimica">Química</option><option value="dibujo-tecnico-ii">Dibujo Técnico II</option><option value="ciencias-generales">Ciencias Generales</option><option value="tecnologia-e-ingenieria-ii">Tecnología e Ingeniería II</option><option value="dibujo-artistico-ii">Dibujo Artístico II</option><option value="dibujo-tecnico-aplicado-a-las-artes-plasticas-y-al-diseno-ii">Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II</option><option value="tecnicas-de-expresion-grafico-plastica">Técnicas de Expresión Gráfico-Plástica</option><option value="coro-y-tecnica-vocal-ii">Coro y Técnica Vocal II</option><option value="analisis-musical-ii">Análisis Musical II</option><option value="historia-de-la-musica-y-de-la-danza">Historia de la Música y de la Danza</option><option value="literatura-dramatica">Literatura Dramática</option><option value="movimientos-culturales-y-artisticos">Movimientos Culturales y Artísticos</option></select></div>
+              <div><label class="form-label" for="entNota2">Nota</label><input class="form-input" id="entNota2" name="nota2" data-entras-nota="2" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10"></div>
+            </div>
+            <div class="entras-materia">
+              <div><label class="form-label" for="entMat3">Materia 3</label><select class="form-select" id="entMat3" name="materia3" data-entras-materia="3"><option value="">Sin materia</option><option value="2-idioma">2º idioma</option><option value="artes-escenicas-ii">Artes Escénicas II</option><option value="fundamentos-artisticos">Fundamentos Artísticos</option><option value="diseno">Diseño</option><option value="historia-del-arte">Historia del Arte</option><option value="griego-ii">Griego II</option><option value="latin-ii">Latín II</option><option value="geografia">Geografía</option><option value="empresa-y-diseno-de-modelos-de-negocio">Empresa y Diseño de Modelos de Negocio</option><option value="matematicas-aplicadas-a-las-ciencias-sociales-ii">Matemáticas Aplicadas a las Ciencias Sociales II</option><option value="matematicas-ii">Matemáticas II</option><option value="fisica">Física</option><option value="geologia-y-ciencias-ambientales">Geología y Ciencias Ambientales</option><option value="biologia">Biología</option><option value="quimica">Química</option><option value="dibujo-tecnico-ii">Dibujo Técnico II</option><option value="ciencias-generales">Ciencias Generales</option><option value="tecnologia-e-ingenieria-ii">Tecnología e Ingeniería II</option><option value="dibujo-artistico-ii">Dibujo Artístico II</option><option value="dibujo-tecnico-aplicado-a-las-artes-plasticas-y-al-diseno-ii">Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II</option><option value="tecnicas-de-expresion-grafico-plastica">Técnicas de Expresión Gráfico-Plástica</option><option value="coro-y-tecnica-vocal-ii">Coro y Técnica Vocal II</option><option value="analisis-musical-ii">Análisis Musical II</option><option value="historia-de-la-musica-y-de-la-danza">Historia de la Música y de la Danza</option><option value="literatura-dramatica">Literatura Dramática</option><option value="movimientos-culturales-y-artisticos">Movimientos Culturales y Artísticos</option></select></div>
+              <div><label class="form-label" for="entNota3">Nota</label><input class="form-input" id="entNota3" name="nota3" data-entras-nota="3" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10"></div>
+            </div>
+            <div class="entras-materia">
+              <div><label class="form-label" for="entMat4">Materia 4</label><select class="form-select" id="entMat4" name="materia4" data-entras-materia="4"><option value="">Sin materia</option><option value="2-idioma">2º idioma</option><option value="artes-escenicas-ii">Artes Escénicas II</option><option value="fundamentos-artisticos">Fundamentos Artísticos</option><option value="diseno">Diseño</option><option value="historia-del-arte">Historia del Arte</option><option value="griego-ii">Griego II</option><option value="latin-ii">Latín II</option><option value="geografia">Geografía</option><option value="empresa-y-diseno-de-modelos-de-negocio">Empresa y Diseño de Modelos de Negocio</option><option value="matematicas-aplicadas-a-las-ciencias-sociales-ii">Matemáticas Aplicadas a las Ciencias Sociales II</option><option value="matematicas-ii">Matemáticas II</option><option value="fisica">Física</option><option value="geologia-y-ciencias-ambientales">Geología y Ciencias Ambientales</option><option value="biologia">Biología</option><option value="quimica">Química</option><option value="dibujo-tecnico-ii">Dibujo Técnico II</option><option value="ciencias-generales">Ciencias Generales</option><option value="tecnologia-e-ingenieria-ii">Tecnología e Ingeniería II</option><option value="dibujo-artistico-ii">Dibujo Artístico II</option><option value="dibujo-tecnico-aplicado-a-las-artes-plasticas-y-al-diseno-ii">Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II</option><option value="tecnicas-de-expresion-grafico-plastica">Técnicas de Expresión Gráfico-Plástica</option><option value="coro-y-tecnica-vocal-ii">Coro y Técnica Vocal II</option><option value="analisis-musical-ii">Análisis Musical II</option><option value="historia-de-la-musica-y-de-la-danza">Historia de la Música y de la Danza</option><option value="literatura-dramatica">Literatura Dramática</option><option value="movimientos-culturales-y-artisticos">Movimientos Culturales y Artísticos</option></select></div>
+              <div><label class="form-label" for="entNota4">Nota</label><input class="form-input" id="entNota4" name="nota4" data-entras-nota="4" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10"></div>
+            </div>
+          </div>
+          <p class="entras-ayuda">Lengua, Historia e inglés no ponderan en la UMU: no hace falta que las añadas. Solo cuentan las 2 materias que más aportan y con al menos un 5.</p>
+        </fieldset>
+        <fieldset class="entras-fieldset">
+          <legend>4. Titulación (opcional para el ranking)</legend>
+          <label class="form-label" for="entTitulacion">Busca tu titulación</label>
+          <div class="entras-combo">
+            <input class="form-input" id="entTitulacion" type="text" role="combobox" aria-expanded="false" aria-controls="entTitulacionLista" aria-autocomplete="list" autocomplete="off" placeholder="Ej.: Medicina, Derecho, Enfermería…">
+            <ul id="entTitulacionLista" class="entras-lista" role="listbox" aria-label="Titulaciones" hidden></ul>
+          </div>
+          <p class="entras-ayuda" id="entTitulacionElegida" aria-live="polite"></p>
+        </fieldset>
+        <p class="entras-error" id="entrasError" role="alert" hidden></p>
+        <div class="entras-acciones">
+          <button class="btn btn-primary" type="submit" id="entrasCalcular">Calcular mi nota</button>
+          <button class="btn btn-outline" type="button" id="entrasRanking">¿En qué carreras entraría?</button>
+          <button class="btn btn-ghost" type="button" id="entrasCopiar">Copiar enlace con mis datos</button>
+          <button class="btn btn-ghost" type="button" id="entrasBorrar">Borrar</button>
+        </div>
+        <p class="entras-ayuda" id="entrasCopiado" role="status" aria-live="polite"></p>
+      </form>
+      <div id="entrasResultado" class="entras-resultado" aria-live="polite"></div>
+      <div id="entrasRankingSalida" class="entras-ranking-salida"></div>
+      <ul class="entras-avisos">
+        <li><strong>Resultado orientativo.</strong> La admisión real la resuelve la universidad cada curso.</li>
+        <li><strong>Se compara con la nota de corte del curso anterior</strong> (2025-2026), no con la de este año, que aún no existe.</li>
+        <li><strong>No incluyas Religión</strong> en la media de Bachillerato.</li>
+        <li>Fuente de las ponderaciones: <a href="https://www.um.es/documents/d/estudios/est-modif-tabla-ponderac-pau-2027-pdf" rel="noopener" target="_blank">tabla de la UMU para la PAU 2027</a> (certificado del Consejo de Gobierno de 25 de septiembre de 2026; datos revisados el 15 de diciembre de 2026). Más detalle en <a href="#como-se-calcula">cómo se calcula</a>.</li>
+      </ul>
+    </section>
+    <!-- calculadora-entras:generated:end -->
+
+    <details class="classic-calc" id="calculadora-clasica">
+      <summary><strong>Calculadora clásica</strong> <span>EvAU genérica, CFGS, Mayores de 25, historial y calculadora inversa</span></summary>
     <section class="card mode-card" aria-labelledby="modeTitle">
       <div class="card-title" id="modeTitle">Elige tu vía de acceso <span class="pill">Preparada para ampliar</span></div>
       <div class="mode-switcher" role="tablist" aria-label="Modo de cálculo">
@@ -127,6 +211,8 @@
     </section>
 
     <section class="history-section" aria-labelledby="historyTitle"><div class="section-heading"><div><span class="eyebrow">Tus simulaciones</span><h2 id="historyTitle">Historial y comparación</h2></div><button class="btn btn-ghost" type="button" id="clearHistory" hidden>Borrar historial</button></div><div class="history-layout"><div class="history-list" id="historyList"><div class="empty-state"><div class="empty-icon" aria-hidden="true">◷</div><strong>Todavía no has guardado simulaciones</strong><p>Guarda una combinación para verla aquí y compararla con otras.</p></div></div><div class="comparison-panel" id="comparisonPanel" hidden><div class="card-title">Comparación <span class="pill" id="comparisonCount">0 / 3</span></div><div id="comparisonContent"></div></div></div></section>
+
+    </details>
 
     <div data-premium-banner data-premium-title="Convierte tus objetivos en un plan" data-premium-text="La base de Premium está preparada para añadir seguimiento, favoritos y recomendaciones cuando llegue el momento."></div>
 

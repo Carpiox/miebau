@@ -33,6 +33,15 @@ test('estado en URL: ida y vuelta y límites', () => {
   assert.equal(escribirEstado(estadoVacio()), '');
 });
 
+test('estado en URL: los números con coma decimal no rompen las listas', () => {
+  const e = { ...estadoVacio(), bach: '9,6', modoFase: 'ejercicios', ejercicios: ['9', '8,5', '9,25', '8,75'], materias: [{ id: idDe('Biología'), nota: '9,5' }] };
+  const url = escribirEstado(e);
+  assert.equal(url, `b=9.6&e=9,8.5,9.25,8.75&m=${idDe('Biología')}:9.5`);
+  const vuelta = leerEstado(url, ids);
+  assert.deepEqual(vuelta.ejercicios, ['9', '8.5', '9.25', '8.75']);
+  assert.equal(vuelta.bach, '9.6');
+});
+
 test('estado en URL: entradas hostiles se descartan', () => {
   const e = leerEstado('b=<script>&f=11x&m=inventada:9,biologia:9,biologia:8&t=../../etc', ids);
   assert.equal(e.bach, ''); assert.equal(e.fase, ''); assert.equal(e.titulacion, '');
