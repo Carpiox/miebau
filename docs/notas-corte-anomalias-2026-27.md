@@ -47,3 +47,13 @@ No hay ninguna titulación con la misma nota en los dos cursos. Estas variacione
 ## Limitaciones de este conjunto
 - El PDF 2025-2026 no está en el repositorio ni se ha localizado su URL: el histórico se mantiene desde `data/notas-corte-2026.json` con la nota «URL pendiente de localizar».
 - La UMU publica **una** cifra por titulación y curso (la de la última persona matriculada); no hay una nota separada de primer y segundo plazo. La tabla de «Primer plazo y segundo plazo» de cada ficha coloca esa cifra en su columna según la anotación (S).
+
+## Revisión de las 7 titulaciones con cambio > 2 puntos (2026-12-15)
+Objetivo: comprobar si en `data/notas-corte-2026.json` (2025-26) hay filas desalineadas (valor de la titulación vecina). **Sin el PDF 2025-26 en el repositorio no se puede confirmar ni descartar**; lo que sí se ha comprobado con los datos disponibles:
+- Ninguno de los 7 valores de 2025-26 coincide exactamente con el valor 2026-27 de otra titulación (ni al revés), ni con el de sus vecinas en el orden del PDF 2026-27 ni en el orden de prioridades del JSON 2025-26. Las únicas coincidencias exactas entre cursos son Filosofía 2026-27 = 5 (el valor mínimo) con Ciencia y Tecnología Geográficas y Seguridad de 2025-26 (también 5): no indica desalineación.
+- Cuatro de los siete **no llevan anotación en ninguno de los dos cursos** (Ing. Química 6,77→9,684; Pedagogía 5,618→7,915; Química 7,068→9,38; Traducción Inglés 9,742→6,614), así que su salto no se explica por un cambio de plazo. Los otros tres llevan (S) en uno o ambos cursos (Relaciones Internacionales, Relaciones Laborales, Sociología).
+- Distribución de |diferencia| en las 68: mediana 0,658; percentil 90 ≈ 2,13; máximo 4,444 (Relaciones Internacionales): los 7 casos están en la cola alta, pero hay saltos de 1–2 puntos habituales.
+- Detalle que merece mirar: Traducción (Inglés) 2026-27 = 6,614 está a 0,029 de Traducción (Francés) 2025-26 = 6,643, y Química 2025-26 (7,068) está a 0,002 de Publicidad y RR. PP. 2025-26 (7,07); parecidos, no coincidencias exactas, y no prueban nada por sí solos.
+- Los datos 2025-26 se transcribieron el 2026-09-10 a partir de un PDF que no se conserva; el orden del JSON (primero las 38 sin anotación por nota descendente, luego las 30 de segundo plazo) no es el del PDF, así que no permite detectar desplazamientos de fila.
+
+**Qué hace falta para cerrarlo:** contrastar a mano estas 7 cifras 2025-26 con el PDF oficial de ese curso. Mientras tanto la web no muestra evolución para ellas (regla: diferencia > 2 → «Comparación no disponible: datos no homogéneos entre cursos»).
