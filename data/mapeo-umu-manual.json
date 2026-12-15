@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "nota": "Decisiones manuales de cruce entre data/notas-corte-2026.json y las filas de data/ponderaciones-umu-2027-2028.json. `entradas` convierte un cruce aproximado en «manual» (calculable). `noCalculables` deja una titulación sin cálculo aunque el nombre se parezca. Un cruce aproximado que no aparece aquí nunca activa el cálculo.",
+  "decididoPor": "usuario",
+  "fecha": "2026-12-15",
+  "entradas": [
+    {
+      "notasSlug": "doble-grado-en-criminologia-y-seguridad-um",
+      "ponderacionesNombre": "DTIE Seguridad + Criminología",
+      "motivo": "Mismo doble grado con las dos titulaciones en orden inverso y el prefijo «DTIE»."
+    },
+    {
+      "notasSlug": "grado-en-ciencias-politicas-gobierno-y-administracion-publica-um",
+      "ponderacionesNombre": "Ciencia Política, Gobierno y Administración Pública",
+      "motivo": "«Ciencias Políticas» frente a «Ciencia Política» (singular/plural)."
+    },
+    {
+      "notasSlug": "grado-en-ciencia-e-ingenieria-de-datos-um",
+      "ponderacionesNombre": "Ciencias e Ingeniería de Datos (UMU+UPCT)",
+      "motivo": "Plural y sufijo interuniversitario «(UMU+UPCT)» en el anexo."
+    }
+  ],
+  "noCalculables": [
+    {
+      "notasSlug": "grado-en-educacion-infantil-isen-um",
+      "filaAnexo": "Educación Infantil (Educación / ISEN (*))",
+      "motivo": "ISEN es un centro adscrito y el anexo no confirma que use las ponderaciones de la fila compartida.",
+      "cita": "(*) Centro adscrito, en Cartagena, consultar tasas",
+      "citaFuente": "Anexo del certificado UMU (Consejo de Gobierno 25-09-2026), página 2, nota al pie"
+    },
+    {
+      "notasSlug": "grado-en-educacion-primaria-isen-um",
+      "filaAnexo": "Educación Primaria (Educación / ISEN (*))",
+      "motivo": "ISEN es un centro adscrito y el anexo no confirma que use las ponderaciones de la fila compartida.",
+      "cita": "(*) Centro adscrito, en Cartagena, consultar tasas",
+      "citaFuente": "Anexo del certificado UMU (Consejo de Gobierno 25-09-2026), página 2, nota al pie"
+    },
+    {
+      "notasSlug": "doble-grado-en-educacion-infantil-y-educacion-primaria-isen-um",
+      "filaAnexo": "DTIE Educación Infantil + Educación Primaria (Educación / ISEN (*))",
+      "motivo": "ISEN es un centro adscrito y el anexo no confirma que use las ponderaciones de la fila compartida.",
+      "cita": "(*) Centro adscrito, en Cartagena, consultar tasas",
+      "citaFuente": "Anexo del certificado UMU (Consejo de Gobierno 25-09-2026), página 2, nota al pie"
+    }
+  ]
+}
