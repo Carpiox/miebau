@@ -11,6 +11,8 @@ import {
   REGLAS_DISTRITO,
   calcularNotaAcceso,
   calcularNotaAdmision,
+  calcularNotaFaseAcceso,
+  calcularSubidaNecesaria,
   clasificarFrenteANotaCorte,
   crearReglas,
   normalizarMateria,
@@ -382,4 +384,44 @@ test('la librería es pura: sin DOM, sin red, sin ficheros y sin reloj', () => {
 test('etiqueta de curso y avisos de interfaz', () => {
   assert.equal(ETIQUETA_CURSO, 'PAU 2027 · admisión 2027-28');
   assert.equal(AVISOS.religion, 'No incluyas Religión en la media de Bachillerato.');
+});
+
+test('fase de acceso: media de 4 ejercicios con 3 decimales y mínimo 4', () => {
+  assert.equal(calcularNotaFaseAcceso([7.5, 6.25, 8, 7.25]).nota, 7.25);
+  assert.equal(calcularNotaFaseAcceso([5.01, 5, 5, 5]).nota, 5.003);
+  const baja = calcularNotaFaseAcceso([3.99, 4, 4, 4]);
+  assert.equal(baja.nota, 3.998);
+  assert.equal(baja.apto, false);
+  assert.equal(baja.motivos[0].codigo, 'FASE_ACCESO_INFERIOR_AL_MINIMO');
+  assert.equal(calcularNotaFaseAcceso([4, 4, 4, 4]).apto, true);
+});
+
+test('fase de acceso: número de ejercicios y rango inválidos', () => {
+  assert.throws(() => calcularNotaFaseAcceso([5, 5, 5]), RangeError);
+  assert.throws(() => calcularNotaFaseAcceso([5, 5, 5, 11]), RangeError);
+  assert.throws(() => calcularNotaFaseAcceso([5, 5, 5, 'a']), TypeError);
+});
+
+test('subida necesaria: la mínima entre las materias introducidas', () => {
+  const T = [{ materia: 'Biología', coef: 0.2 }, { materia: 'Química', coef: 0.2 }, { materia: 'Física', coef: 0.2 }];
+  const acceso = calcularNotaAcceso(6.9, 6);
+  const mats = [{ nombre: 'Biología', nota: 6 }, { nombre: 'Química', nota: 5.5 }, { nombre: 'Física', nota: 4.9 }];
+  const r = calcularSubidaNecesaria(acceso, mats, T, 9.056);
+  assert.equal(r.tipo, 'subida');
+  assert.equal(r.materia, 'Biología');
+  assert.equal(r.notaNecesaria, 7.08);
+  assert.ok(r.notaAdmisionResultante >= 9.056);
+  const sinUnaCentesima = calcularNotaAdmision(acceso, mats.map((m) => (m.nombre === 'Biología' ? { ...m, nota: 7.07 } : m)), T);
+  assert.ok(sinUnaCentesima.nota < 9.056);
+});
+
+test('subida necesaria: ya llega, sin acceso, materia nueva e inalcanzable', () => {
+  const T = [{ materia: 'Biología', coef: 0.2 }, { materia: 'Química', coef: 0.1 }];
+  const acceso = calcularNotaAcceso(6.9, 6);
+  assert.equal(calcularSubidaNecesaria(acceso, [{ nombre: 'Biología', nota: 9 }], T, 7).tipo, 'ya_llega');
+  assert.equal(calcularSubidaNecesaria(calcularNotaAcceso(6, 3), [{ nombre: 'Biología', nota: 9 }], T, 7).tipo, 'sin_acceso');
+  const nueva = calcularSubidaNecesaria(acceso, [{ nombre: 'Lengua', nota: 9, rol: 'lengua' }], T, 8.2);
+  assert.equal(nueva.tipo, 'materia_nueva');
+  assert.equal(nueva.materia, 'Biología');
+  assert.equal(calcularSubidaNecesaria(acceso, [{ nombre: 'Biología', nota: 6 }], T, 13).tipo, 'inalcanzable');
 });

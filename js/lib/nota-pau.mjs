@@ -79,6 +79,21 @@ export const REGLAS_ACCESO = Object.freeze({
 });
 
 /**
+ * Fase de acceso (la «prueba» del RD 534/2024) [BOE arts. 12 y 14]:
+ *  · 4 ejercicios (5 solo en comunidades con lengua cooficial; no es el caso de Murcia).
+ *  · art. 14.1: cada ejercicio se califica de 0 a 10 con DOS decimales.
+ *  · art. 14.2: la nota es la media aritmética de los ejercicios, con TRES decimales
+ *    (milésima más próxima y, en empate, la superior), y debe ser ≥ 4.
+ * Fase General de Murcia: 4 exámenes [DUM].
+ */
+export const REGLAS_FASE_ACCESO = Object.freeze({
+  numeroEjercicios: 4,
+  decimalesEjercicio: 2,
+  decimales: 3,
+  fuente: 'RD 534/2024 arts. 12 y 14 (BOE-A-2024-11858)',
+});
+
+/**
  * Reglas de admisión por distrito. Cada una es configurable:
  *  - maxMaterias: cuántas materias ponderadas como máximo se suman.
  *  - minimoMateria: nota mínima para que una materia cuente (0 desactiva la regla).
@@ -173,6 +188,33 @@ function nota0a10(valor, etiqueta) {
     throw new RangeError(`${etiqueta} debe estar entre 0 y 10 (recibido: ${valor}).`);
   }
   return valor;
+}
+
+/**
+ * Nota de la fase de acceso a partir de las notas de sus ejercicios
+ * (RD 534/2024, art. 14): cada ejercicio se redondea a 2 decimales y la nota es
+ * la media aritmética con 3 decimales; debe ser ≥ 4 para tenerse en cuenta.
+ *
+ * @param {number[]} ejercicios  Notas (0-10) de los ejercicios de la fase de acceso.
+ * @returns {{nota:number, apto:boolean, motivos:object[], ejercicios:number[]}}
+ *   Lanza RangeError si el número de ejercicios no es el exigido y
+ *   TypeError/RangeError si alguna nota no es válida.
+ */
+export function calcularNotaFaseAcceso(ejercicios, reglas = REGLAS_FASE_ACCESO) {
+  if (!Array.isArray(ejercicios) || ejercicios.length !== reglas.numeroEjercicios) {
+    throw new RangeError(`La fase de acceso necesita las notas de ${reglas.numeroEjercicios} ejercicios.`);
+  }
+  const notas = ejercicios.map((valor, i) => redondear(nota0a10(valor, `La nota del ejercicio ${i + 1}`), reglas.decimalesEjercicio));
+  const suma = Number(notas.reduce((total, n) => total + n, 0).toPrecision(12));
+  const nota = redondear(suma / notas.length, reglas.decimales);
+  const motivos = [];
+  if (nota < REGLAS_ACCESO.minimoPrueba) {
+    motivos.push({
+      codigo: 'FASE_ACCESO_INFERIOR_AL_MINIMO',
+      texto: `La nota de la fase de acceso (${nota}) es inferior a ${REGLAS_ACCESO.minimoPrueba}: no puede tenerse en cuenta para el acceso.`,
+    });
+  }
+  return { nota, apto: motivos.length === 0, motivos, ejercicios: notas };
 }
 
 /**
@@ -384,6 +426,90 @@ export function clasificarFrenteANotaCorte(notaAdmision, notaCorte, { margen = 0
     return { resultado: 'cerca', diferencia, texto: `Tu nota (${admision}) queda ${faltan} por debajo de la nota de corte${curso} (${objeto.valor}): estás cerca, pero por debajo.` };
   }
   return { resultado: 'por_debajo', diferencia, texto: `Tu nota (${admision}) queda ${faltan} por debajo de la nota de corte${curso} (${objeto.valor}).` };
+}
+
+/**
+ * Cuánto tendría que subir una materia para llegar a la nota de corte.
+ *
+ * Mira las materias que el estudiante YA ha introducido y que podrían sumar
+ * (ponderan, no están excluidas por reglamento ni por vigencia): sube la nota de
+ * cada una, de centésima en centésima hasta 10, y se queda con la que necesita
+ * la menor subida. Si ninguna materia introducida puede sumar, propone la
+ * materia de la titulación con mayor coeficiente como materia nueva.
+ *
+ * @returns {{tipo:'ya_llega'|'sin_acceso'|'subida'|'materia_nueva'|'inalcanzable',
+ *            materia?:string, coef?:number, notaActual?:number, notaNecesaria?:number,
+ *            subida?:number, notaAdmisionResultante?:number, falta?:number, texto:string}}
+ */
+export function calcularSubidaNecesaria(notaAcceso, materias, ponderaciones, notaCorte, reglas = REGLAS_DISTRITO.murcia, contexto = {}) {
+  const objetivo = notaCorte !== null && typeof notaCorte === 'object' ? notaCorte.valor : notaCorte;
+  if (typeof objetivo !== 'number' || !Number.isFinite(objetivo)) throw new TypeError('La nota de corte debe ser un número.');
+  const actual = calcularNotaAdmision(notaAcceso, materias, ponderaciones, reglas, contexto);
+  if (!actual.apto) return { tipo: 'sin_acceso', texto: 'Sin cumplir los requisitos de acceso no hay nota de admisión que mejorar.' };
+  if (actual.nota >= objetivo) return { tipo: 'ya_llega', notaAdmisionResultante: actual.nota, texto: 'Ya llegas a la nota de corte del curso anterior.' };
+
+  const nombresSubibles = new Set(
+    [...actual.usadas, ...actual.descartadas.filter((m) => m.motivo === 'NOTA_INFERIOR_AL_MINIMO' || m.motivo === 'FUERA_DE_LAS_MAS_FAVORABLES')].map((m) => m.materia),
+  );
+  const mejor = (lista) => lista.sort((a, b) => a.subida - b.subida || b.coef - a.coef || a.orden - b.orden)[0];
+
+  // Variante A: subir una materia ya introducida.
+  const opciones = [];
+  materias.forEach((m, orden) => {
+    const nombre = m.nombre ?? m.materia;
+    if (!nombresSubibles.has(nombre)) return;
+    const coef = actual.usadas.concat(actual.descartadas).find((x) => x.materia === nombre).coef;
+    for (let centesimas = Math.floor(m.nota * 100) + 1; centesimas <= 1000; centesimas += 1) {
+      const nota = centesimas / 100;
+      const prueba = materias.map((x, i) => (i === orden ? { ...x, nota } : x));
+      const r = calcularNotaAdmision(notaAcceso, prueba, ponderaciones, reglas, contexto);
+      if (r.nota >= objetivo) {
+        opciones.push({ materia: nombre, coef, notaActual: m.nota, notaNecesaria: nota, subida: redondear(nota - m.nota, 2), notaAdmisionResultante: r.nota, orden });
+        break;
+      }
+    }
+  });
+  if (opciones.length) {
+    const o = mejor(opciones);
+    return {
+      tipo: 'subida', materia: o.materia, coef: o.coef, notaActual: o.notaActual, notaNecesaria: o.notaNecesaria, subida: o.subida, notaAdmisionResultante: o.notaAdmisionResultante,
+      texto: `Tendrías que subir ${o.materia} de ${o.notaActual} a ${o.notaNecesaria} (+${o.subida}) para llegar a la nota de corte del curso anterior.`,
+    };
+  }
+
+  // Variante B: hay materias subibles pero ninguna llega ni con un 10.
+  if (nombresSubibles.size > 0) {
+    const m = materias.find((x) => nombresSubibles.has(x.nombre ?? x.materia));
+    const prueba = materias.map((x) => (nombresSubibles.has(x.nombre ?? x.materia) ? { ...x, nota: 10 } : x));
+    const r = calcularNotaAdmision(notaAcceso, prueba, ponderaciones, reglas, contexto);
+    return {
+      tipo: 'inalcanzable', notaAdmisionResultante: r.nota, falta: redondear(objetivo - r.nota, 3),
+      texto: `Aunque sacaras un 10 en tus materias que ponderan, llegarías a ${r.nota}: te faltarían ${redondear(objetivo - r.nota, 3)} para la nota de corte del curso anterior.`,
+      materia: m.nombre ?? m.materia,
+    };
+  }
+
+  // Variante C: ninguna materia introducida suma → proponer la de mayor coeficiente de la titulación.
+  const yaIntroducidas = new Set(materias.map((m) => normalizarMateria(m.nombre ?? m.materia)));
+  const tabla = [...mapaPonderaciones(ponderaciones, reglas).values()]
+    .filter((p) => p.coef > 0 && !yaIntroducidas.has(normalizarMateria(p.materia)))
+    .sort((a, b) => b.coef - a.coef);
+  for (const candidata of tabla) {
+    const nombre = candidata.materia;
+    const minimo = Math.max(Math.round(reglas.minimoMateria * 100), 0);
+    for (let centesimas = minimo; centesimas <= 1000; centesimas += 1) {
+      const nota = centesimas / 100;
+      const r = calcularNotaAdmision(notaAcceso, [...materias, { nombre, nota }], ponderaciones, reglas, contexto);
+      if (r.nota >= objetivo) {
+        return {
+          tipo: 'materia_nueva', materia: nombre, coef: candidata.coef, notaNecesaria: nota, notaAdmisionResultante: r.nota,
+          texto: `Ninguna de tus materias suma. Con un ${nota} en ${nombre} (pondera ${candidata.coef}) llegarías a la nota de corte del curso anterior.`,
+        };
+      }
+    }
+    break; // si ni un 10 en la de mayor coeficiente llega, no hay solución con una sola materia
+  }
+  return { tipo: 'inalcanzable', texto: 'Con una sola materia más no se llega a la nota de corte del curso anterior.' };
 }
 
 function nota0a10Admision(valor) {
