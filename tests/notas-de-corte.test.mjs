@@ -48,7 +48,7 @@ test('cada ficha existe, tiene SEO propio y cita la fuente oficial', () => {
     assert(html.includes(source.sourceUrl));
     const noindex = notaCorteNoindex(entry, source);
     assert.equal(/<meta name="robots" content="noindex, follow">/.test(html), noindex, `${entry.slug}: noindex solo si no es nota ordinaria de cupo General con fuente verificada`);
-    assert.equal(noindex, entry.turno !== 'General');
+    assert.equal(noindex, false, `${entry.slug}: las 68 fichas son indexables`);
     assert(!html.includes('TODO'));
     assert(!/astro|__next|react/i.test(html));
   }

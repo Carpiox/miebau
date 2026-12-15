@@ -48,5 +48,5 @@ test('las 4 no calculables muestran el aviso de pendiente y no llevan calculador
 });
 
 test('solo las fichas de nota ordinaria de cupo General son indexables', () => {
-  for (const t of datos.titulaciones) assert.equal(/name="robots" content="noindex, follow"/.test(ficha(t.slug)), t.notaCorte.plazo !== 'primero', t.slug);
+  for (const t of datos.titulaciones) assert.equal(/name="robots" content="noindex, follow"/.test(ficha(t.slug)), false, t.slug);
 });

@@ -45,11 +45,11 @@ test('no hay redirecciones: cada titulación tiene una sola ficha y todas las UR
   assert.equal(new Set(d.entries.map((e) => e.grado)).size, 68);
 });
 
-test('sitemap: solo las fichas de cupo general sin anotaciones de 2026-2027 (las demás, noindex)', () => {
+test('sitemap: las 68 fichas, sin noindex (las anotaciones se explican en la ficha)', () => {
   for (const e of d.entries) {
     const enSitemap = sitemap.includes(`<loc>https://miebau.es${e.url}</loc>`);
-    assert.equal(enSitemap, e.turno === 'General', e.slug);
-    assert.equal(/name="robots" content="noindex, follow"/.test(ficha(e)), e.turno !== 'General', e.slug);
+    assert.ok(enSitemap, e.slug);
+    assert.ok(!/name="robots"/.test(ficha(e)), e.slug);
   }
 });
 
