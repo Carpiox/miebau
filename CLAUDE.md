@@ -642,3 +642,27 @@ para que la siguiente sesión no tenga que releer todo el proyecto.)
   (`data/examenes-refuerzo.json`; title/h1/meta en `examenes-seo.json`). Push de la rama autorizado por el
   usuario (rama `claude/miebau-seo-diagnostico-rjcyk2`, sin PR ni `main`). Pendiente de OK: `noindex` en
   `uam`, `uc3m`, `uoc` (0 impresiones, nunca rastreadas). El usuario subirá el PDF de ponderaciones de la UMU.
+- 2026-12-15: **Motor de cálculo y tabla UMU PAU 2027** (rama `claude/miebau-motor-pau-2027`, subida tras cada
+  commit; PR #35 ya mergeado por el usuario). **Lección de proceso**: un cambio de contenedor borró una rama
+  que solo existía en local (5 commits) y hubo que rehacerla: de ahí la regla de push tras cada commit.
+  Detalle en `docs/diagnostico-calculadora.md` (sección 6 prevalece) e `docs/inventario-2026-2027.csv`.
+  - **Año**: lo nuevo se etiqueta «PAU 2027 · admisión 2027-28». Las etiquetas «2026-2027» existentes
+    NO se han tocado (818 apariciones en 172 archivos; las tablas de Aragón/Cataluña/Valencia/Baleares son
+    del periodo real 2026-27: no cambiar su rótulo a ciegas).
+  - **Tabla UMU**: `data/ponderaciones-umu-2027-2028.json` (62 titulaciones x 26 materias; 199 x 0,1,
+    617 x 0,2, 1 celda dudosa «20»), estado `verificada` por decisión del usuario, generada por
+    `scripts/extraer-ponderaciones-umu-2027.py --check` (único script Python del repo; necesita
+    pdfplumber) a partir de `data/fuentes/um-est-modif-tabla-ponderac-pau-2027.pdf`. Cabeceras corregidas
+    con `nombre_original`; la celda «20» NO se corrige y deja su titulación no calculable.
+  - **ISEN**: la nota (*) del anexo solo dice «Centro adscrito, en Cartagena, consultar tasas»; no confirma
+    ponderaciones, así que las 3 titulaciones ISEN son no calculables (`data/mapeo-umu-manual.json`).
+  - **Resultado**: `scripts/build-entras-carrera.mjs --check` -> `data/entras-carrera.json`: **64 de 68
+    calculables** (4 sin cálculo: 3 ISEN + Gestión de Información). Un cruce aproximado nunca calcula.
+    `node scripts/ejemplo-entras-carrera.mjs`: 3 ejemplos con titulaciones y notas de corte reales.
+  - **Motor** `js/lib/nota-pau.mjs` (35 tests): acceso 0,6/0,4 con mínimos 4 y 5; admisión con las 2 mejores
+    materias >= 5; Lengua/Historia/1.ª lengua no ponderan y solo cuentan las PAU del año de la solicitud y las
+    2 anteriores (Reglamento UMU R-753/2025, arts. 7.3.1 y 8, citados en el código). Sin conectar a `/calculadora`.
+  - **Errores propios corregidos**: el recuento de celdas del anexo era 817, no 679 (región de análisis
+    incompleta); lo detectó la aserción del extractor y se contrastó con `pdftotext`.
+  - `/local-data/` (ignorada) debe recibir los exports de Search Console; los de diciembre no llegaron.
+
