@@ -122,7 +122,7 @@ function renderPlazos(entry) {
     { curso: entry.curso, nota: entry.nota, texto: entry.textoPdf, anot: entry.anotaciones },
     { curso: h.curso, nota: h.nota, texto: null, anot: h.anotaciones },
   ];
-  const tr = filas.map((f) => `<tr><th scope="row">${escapeHtml(f.curso)}</th><td>${celdaNota(f.nota, f.anot, 'primero')}</td><td>${celdaNota(f.nota, f.anot, 'segundo')}</td><td>${f.texto ? `<code>${escapeHtml(f.texto)}</code>` : '<span class="nota-no-publicada">PDF 2025-2026 no incluido en el repositorio</span>'}</td></tr>`).join('');
+  const tr = filas.map((f) => `<tr><th scope="row">${escapeHtml(f.curso)}</th><td>${celdaNota(f.nota, f.anot, 'primero')}</td><td>${celdaNota(f.nota, f.anot, 'segundo')}</td><td>${f.texto ? `<code>${escapeHtml(f.texto)}</code>` : '<span class="nota-no-publicada">Sin PDF en el repositorio</span>'}</td></tr>`).join('');
   const glosas = [...new Set([...entry.anotaciones, ...h.anotaciones])].map((a) => `<li>${GLOSA[a]}</li>`).join('');
   const sinAnot = filas.some((f) => f.anot.length === 0)
     ? '<li>Sin anotación (S): el PDF no la marca como segundo plazo y se muestra en la columna de primer plazo.</li>'
