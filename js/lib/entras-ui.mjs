@@ -190,3 +190,8 @@ export function formatearMargen(margen) {
 export function formatearNumero(n) {
   return String(Number(n.toFixed(3))).replace('.', ',');
 }
+
+/** Pasa a coma decimal los números de un texto del motor («12.87» → «12,87»). */
+export function localizar(texto) {
+  return String(texto).replace(/(\d)\.(\d)/g, '$1,$2');
+}
