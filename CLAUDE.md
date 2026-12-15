@@ -49,6 +49,11 @@ Ver especificación completa en el documento de producto ya generado (150 pregun
 no 200; 4 simulacros; análisis histórico ponderado por recencia; evitar la palabra
 "predicción", usar "relevancia histórica"/"contenido prioritario").
 
+## Idioma y calidad (reglas del usuario, 2026-12-15)
+- Responde siempre en español al usuario. Los nombres de código pueden ir en inglés.
+- Nunca hagas commit con algún test en rojo. Si un test falla, mira cuál es y por qué antes de seguir
+  (no encadenes `&& git commit` tras un resumen de tests sin comprobar que `fail` es 0).
+
 ## Al trabajar en este repo, Claude Code debería:
 - Antes de tocar rutas de examen o SEO, comprobar el estado de verificación de los
   datos de esa comunidad/asignatura (ver campos `pending`/`blocked`/`verificado`).
