@@ -49,7 +49,6 @@ test('cada ficha existe, tiene SEO propio y cita la fuente oficial', () => {
     const noindex = notaCorteNoindex(entry, source);
     assert.equal(/<meta name="robots" content="noindex, follow">/.test(html), noindex, `${entry.slug}: noindex solo si no es nota ordinaria de cupo General con fuente verificada`);
     assert.equal(noindex, entry.turno !== 'General');
-    assert(!html.includes('Más notas de corte de'), `${entry.slug} no debe enlazar a fichas hermanas`);
     assert(!html.includes('TODO'));
     assert(!/astro|__next|react/i.test(html));
   }
@@ -105,22 +104,3 @@ test('la tabla del hub va ordenada por nota, no enlaza a fichas noindex y cita l
   for (const source of data.sources) assert(block.includes(source.sourceUrl), `Falta la fuente ${source.id}`);
 });
 
-test('ninguna página del sitio enlaza a las fichas noindex de notas de corte (salvo ellas mismas con el hub)', () => {
-  const slugs = data.entries.map((entry) => entry.url);
-  const htmlFiles = [];
-  const walk = (dir) => {
-    for (const item of readdirSync(dir, { withFileTypes: true })) {
-      if (item.name === '.git' || item.name === 'node_modules') continue;
-      const full = path.join(dir, item.name);
-      if (item.isDirectory()) walk(full);
-      else if (item.name.endsWith('.html')) htmlFiles.push(full);
-    }
-  };
-  walk(ROOT);
-  for (const file of htmlFiles) {
-    const html = readFileSync(file, 'utf8');
-    for (const url of slugs) {
-      assert(!html.includes(`href="${url}"`), `${path.relative(ROOT, file)} enlaza a ${url}, que es noindex`);
-    }
-  }
-});

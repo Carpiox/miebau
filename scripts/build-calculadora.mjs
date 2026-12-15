@@ -12,6 +12,7 @@ import path from 'node:path';
 import {
   calcularNotaAcceso, calcularNotaAdmision, calcularNotaFaseAcceso, calcularSubidaNecesaria, ETIQUETA_CURSO, REGLAS_DISTRITO,
 } from '../js/lib/nota-pau.mjs';
+import { renderDirectorioRamas } from './notas-corte-ramas.mjs';
 import { formatearNumero as n, localizar } from '../js/lib/entras-ui.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -19,6 +20,7 @@ const FILE = path.join(ROOT, 'calculadora.html');
 
 const SEO = ['<!-- calculadora-seo:generated:start -->', '<!-- calculadora-seo:generated:end -->'];
 const TOOL = ['<!-- calculadora-entras:generated:start -->', '<!-- calculadora-entras:generated:end -->'];
+const NOTAS = ['<!-- calculadora-notas:generated:start -->', '<!-- calculadora-notas:generated:end -->'];
 const FAQ = ['<!-- calculadora-faq-jsonld:generated:start -->', '<!-- calculadora-faq-jsonld:generated:end -->'];
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -31,8 +33,9 @@ function fechaLarga(iso) {
 
 export async function cargarDatos() {
   const entras = JSON.parse(await readFile(path.join(ROOT, 'data/entras-carrera.json'), 'utf8'));
+  const notas = JSON.parse(await readFile(path.join(ROOT, 'data/notas-corte-2026.json'), 'utf8'));
   const tabla = JSON.parse(await readFile(path.join(ROOT, 'data/ponderaciones-umu-2027-2028.json'), 'utf8'));
-  return { entras, tabla };
+  return { entras, tabla, notas };
 }
 
 /** Ejemplo resuelto con una titulación real y notas supuestas. */
@@ -222,6 +225,16 @@ function renderHerramienta({ entras, tabla }) {
     ${TOOL[1]}`;
 }
 
+function renderNotas({ notas }) {
+  return `${NOTAS[0]}
+    <section class="card prose" aria-labelledby="notasUmuTitle" id="notas-de-corte-umu">
+      <h2 id="notasUmuTitle">Notas de corte de la Universidad de Murcia</h2>
+      <p>Compara tu nota de admisión con la nota de corte del curso ${esc(notas.entries[0].curso)} de cada titulación, agrupadas por área de estudio. Las marcadas como «2.º plazo» no son comparables con la nota ordinaria. Todas las notas están también en la <a href="/notas-de-corte">tabla de notas de corte</a>.</p>
+      ${renderDirectorioRamas(notas.entries)}
+    </section>
+    ${NOTAS[1]}`;
+}
+
 function renderFaqJsonLd({ entras, tabla }) {
   const f = construirFaq(entras, tabla);
   const json = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: f.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) };
@@ -236,9 +249,11 @@ export function aplicar(html, datos) {
   const seo = renderSeo(datos);
   const faq = renderFaqJsonLd(datos);
   const tool = renderHerramienta(datos);
+  const notasHtml = renderNotas(datos);
   let out = html;
   out = rx(SEO).test(out) ? out.replace(rx(SEO), () => seo) : out.replace(ORIGINAL_SEO, () => seo);
   out = out.replace(rx(TOOL), () => tool);
+  out = out.replace(rx(NOTAS), () => notasHtml);
   out = rx(FAQ).test(out) ? out.replace(rx(FAQ), () => faq) : out.replace(ORIGINAL_FAQ, () => faq);
   return out;
 }

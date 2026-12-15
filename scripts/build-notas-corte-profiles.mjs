@@ -7,6 +7,7 @@ import { ROBOTS_NOINDEX_META, notaCorteNoindex } from './indexacion.mjs';
 import { ADSENSE_META, FONT_LINKS, renderFooter, renderNav } from './build-nav-footer.mjs';
 import { socialMetaBlock } from './seo-meta.mjs';
 import { pickDescription, pickTitle } from './seo-text.mjs';
+import { ramaDe, relacionadas, renderDirectorioRamas } from './notas-corte-ramas.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_PATH = path.join(ROOT, 'data', 'notas-corte-2026.json');
@@ -14,6 +15,8 @@ const OUTPUT_DIR = path.join(ROOT, 'notas-de-corte');
 const HUB_PATH = path.join(ROOT, 'notas-de-corte.html');
 const TABLE_START = '<!-- notas-corte-table:generated:start -->';
 const TABLE_END = '<!-- notas-corte-table:generated:end -->';
+const DIR_START = '<!-- notas-corte-directorio:generated:start -->';
+const DIR_END = '<!-- notas-corte-directorio:generated:end -->';
 const COVERAGE_START = '<!-- notas-corte-coverage:generated:start -->';
 const COVERAGE_END = '<!-- notas-corte-coverage:generated:end -->';
 
@@ -205,6 +208,14 @@ function renderPonderaciones(entry) {
 `;
 }
 
+function renderRelacionadas(data, entry) {
+  const rama = ramaDe(entry.slug);
+  const lista = relacionadas(entry, data.entries);
+  return `<h2>Otras notas de corte de ${escapeHtml(rama.nombre)}</h2>
+        <p>Otras titulaciones del mismo área de estudio que ${escapeHtml(entry.grado)}, con su nota de corte del curso ${escapeHtml(entry.curso)}.</p>
+        <ul class="notas-directorio">${lista.map((e) => `<li><a href="${escapeHtml(e.url)}">Nota de corte de ${escapeHtml(e.grado)}</a> (${formatNota(e.nota)})</li>`).join('')}</ul>`;
+}
+
 function renderProfile(data, entry) {
   const source = data.sources.find((item) => item.id === entry.sourceId);
   const canonical = `https://miebau.es${entry.url}`;
@@ -256,7 +267,9 @@ ${renderPonderaciones(entry)}
           </li>
         </ul>
 
-        <p class="profile-global-link"><a href="/notas-de-corte">Ver todas las notas de corte</a> · <a href="/calculadora">Calcular mi nota</a></p>
+        ${renderRelacionadas(data, entry)}
+
+        <p class="profile-global-link"><a href="/notas-de-corte">Ver todas las notas de corte</a> · <a href="/calculadora">Calcular mi nota</a> · <a href="/ponderaciones">Ponderaciones por universidad</a></p>
       </article>
 
       <aside class="card profile-sidebar">
@@ -350,7 +363,19 @@ function renderHub(source, data) {
   assert(withTable !== null, `Falta el marcador ${TABLE_START} en notas-de-corte.html`);
   const withCoverage = replaceGeneratedBlock(withTable, COVERAGE_START, COVERAGE_END, renderCoverageLabel(data.entries));
   assert(withCoverage !== null, `Falta el marcador ${COVERAGE_START} en notas-de-corte.html`);
-  return withCoverage;
+  const withDirectory = replaceGeneratedBlock(withCoverage, DIR_START, DIR_END, renderDirectorio(data));
+  assert(withDirectory !== null, `Falta el marcador ${DIR_START} en notas-de-corte.html`);
+  return withDirectory;
+}
+
+function renderDirectorio(data) {
+  return `${DIR_START}
+    <section class="card prose" aria-labelledby="directorioTitle" id="directorio">
+      <h2 id="directorioTitle">Notas de corte de la Universidad de Murcia por área de estudio</h2>
+      <p>Una ficha por titulación con su nota de corte del curso ${escapeHtml(data.entries[0].curso)}, agrupadas por área para que compares grados parecidos. Las marcadas como «2.º plazo» tienen una nota de segundo plazo que no es comparable con la ordinaria.</p>
+      ${renderDirectorioRamas(data.entries)}
+    </section>
+    ${DIR_END}`;
 }
 
 async function expectedFiles(data) {

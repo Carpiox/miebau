@@ -306,3 +306,6 @@ ol.rank-lista > .rank-item::before { content: counter(rank); flex: none; width: 
   .entras-bloque.ok, .entras-bloque.cerca, .entras-bloque.bajo, .entras-bloque.aviso { color: #17223a; }
   .margen.nc { background: var(--surface-alt); }
 }
+.notas-directorio { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 8px 0 18px; padding: 0; list-style: none; }
+.notas-directorio li { flex: 1 1 280px; min-width: 0; font-size: .9rem; }
+.notas-directorio .nota-plazo { color: var(--text-muted); font-size: .78rem; }
