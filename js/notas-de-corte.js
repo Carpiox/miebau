@@ -32,8 +32,13 @@
     visible.sort((a, b) => {
       if (sort === 'name') return a.dataset.grado.localeCompare(b.dataset.grado, 'es');
       if (sort === 'prev-desc') return Number(b.dataset.notaAnterior) - Number(a.dataset.notaAnterior);
-      if (sort === 'up') return Number(b.dataset.evolucion) - Number(a.dataset.evolucion);
-      if (sort === 'down') return Number(a.dataset.evolucion) - Number(b.dataset.evolucion);
+      // Sin evolución disponible (data-evolucion vacío) van siempre al final.
+      if (sort === 'up' || sort === 'down') {
+        const ea = a.dataset.evolucion === '' ? null : Number(a.dataset.evolucion);
+        const eb = b.dataset.evolucion === '' ? null : Number(b.dataset.evolucion);
+        if (ea === null || eb === null) return ea === eb ? 0 : ea === null ? 1 : -1;
+        return sort === 'up' ? eb - ea : ea - eb;
+      }
       return sort === 'note-asc' ? Number(a.dataset.nota) - Number(b.dataset.nota) : Number(b.dataset.nota) - Number(a.dataset.nota);
     });
     visible.forEach((row) => body.appendChild(row));

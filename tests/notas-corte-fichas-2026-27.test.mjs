@@ -28,14 +28,18 @@ test('cada ficha muestra 2026-2027 como principal, 2025-2026 como histórico y l
     const html = ficha(e);
     assert.ok(html.includes(fmt(e.nota)) && html.includes(fmt(e.historico.nota)), e.slug);
     assert.ok(/Evolución/.test(html), e.slug);
-    assert.ok(/(sube|baja) [\d,]+ puntos|se mantiene igual/.test(html), e.slug);
-    assert.ok(html.includes('Primer plazo y segundo plazo'), e.slug);
+    // Evolución solo si las anotaciones coinciden y |diferencia| <= 2; si no, aviso literal.
+    const mostrar = e.evolucion.mismaBase && Math.abs(e.evolucion.diferencia) <= 2;
+    assert.equal(e.evolucion.mostrar, mostrar, e.slug);
+    if (mostrar) assert.ok(/(sube|baja) [\d,]+ puntos|se mantiene igual/.test(html), e.slug);
+    else assert.ok(html.includes('Comparación no disponible: datos no homogéneos entre cursos') && !/(sube|baja) [\d,]+ puntos/.test(html), e.slug);
+    assert.ok(html.includes('Cómo publica la UMU esta nota') && !html.includes('No publicada') && !html.includes('plazos-table'), e.slug);
+    assert.ok(html.includes('La nota de corte indicada corresponde a la última persona matriculada una vez finalizado el proceso de admisión.'), e.slug);
     assert.ok(html.includes('URL pendiente de localizar'), `${e.slug}: fuente 2025-26 sin marcar como pendiente`);
     assert.ok(html.includes('https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-pdf'), e.slug);
     // las anotaciones del PDF se explican en lenguaje llano
-    if (e.anotaciones.includes('S')) assert.ok(html.includes('(S) Segundo plazo'), e.slug);
-    if (e.anotaciones.includes('NP')) assert.ok(html.includes('(NP) Opción no prioritaria'), e.slug);
-    if (!e.evolucion.mismaBase) assert.ok(html.includes('no es una comparación limpia'), e.slug);
+    if (e.anotaciones.includes('S')) assert.ok(html.includes('(S) Segundo Plazo'), e.slug);
+    if (e.anotaciones.includes('NP')) assert.ok(html.includes('(NP) Opción NO PRIORITARIA de Formación Profesional'), e.slug);
   }
 });
 

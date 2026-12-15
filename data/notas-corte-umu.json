@@ -50,7 +50,8 @@
       },
       "evolucion": {
         "diferencia": 0.041,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -78,7 +79,8 @@
       },
       "evolucion": {
         "diferencia": 0.829,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -106,7 +108,8 @@
       },
       "evolucion": {
         "diferencia": -0.153,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -134,7 +137,8 @@
       },
       "evolucion": {
         "diferencia": -0.168,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -162,7 +166,8 @@
       },
       "evolucion": {
         "diferencia": -0.461,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -190,7 +195,8 @@
       },
       "evolucion": {
         "diferencia": 1.04,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -218,7 +224,8 @@
       },
       "evolucion": {
         "diferencia": -0.41,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -246,7 +253,8 @@
       },
       "evolucion": {
         "diferencia": -0.509,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -274,7 +282,8 @@
       },
       "evolucion": {
         "diferencia": 0.216,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -302,7 +311,8 @@
       },
       "evolucion": {
         "diferencia": 0.36,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -330,7 +340,8 @@
       },
       "evolucion": {
         "diferencia": -0.196,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -358,7 +369,8 @@
       },
       "evolucion": {
         "diferencia": -0.446,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -386,7 +398,8 @@
       },
       "evolucion": {
         "diferencia": -0.12,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -414,7 +427,8 @@
       },
       "evolucion": {
         "diferencia": 0.684,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -442,7 +456,8 @@
       },
       "evolucion": {
         "diferencia": -0.948,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -470,7 +485,8 @@
       },
       "evolucion": {
         "diferencia": 0.202,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -498,7 +514,8 @@
       },
       "evolucion": {
         "diferencia": 0.71,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -526,7 +543,8 @@
       },
       "evolucion": {
         "diferencia": 2.914,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": false
       }
     },
     {
@@ -556,7 +574,8 @@
       },
       "evolucion": {
         "diferencia": 1.74,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -584,7 +603,8 @@
       },
       "evolucion": {
         "diferencia": -0.397,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -612,7 +632,8 @@
       },
       "evolucion": {
         "diferencia": -1.296,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -640,7 +661,8 @@
       },
       "evolucion": {
         "diferencia": -0.607,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -668,7 +690,8 @@
       },
       "evolucion": {
         "diferencia": 0.035,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -696,7 +719,8 @@
       },
       "evolucion": {
         "diferencia": 0.005,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -724,7 +748,8 @@
       },
       "evolucion": {
         "diferencia": 2.297,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": false
       }
     },
     {
@@ -752,7 +777,8 @@
       },
       "evolucion": {
         "diferencia": 0.846,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -780,7 +806,8 @@
       },
       "evolucion": {
         "diferencia": 0.685,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -808,7 +835,8 @@
       },
       "evolucion": {
         "diferencia": 2.312,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": false
       }
     },
     {
@@ -836,7 +864,8 @@
       },
       "evolucion": {
         "diferencia": -3.128,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": false
       }
     },
     {
@@ -864,7 +893,8 @@
       },
       "evolucion": {
         "diferencia": -0.06,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -892,7 +922,8 @@
       },
       "evolucion": {
         "diferencia": 0.155,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -920,7 +951,8 @@
       },
       "evolucion": {
         "diferencia": -0.319,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -948,7 +980,8 @@
       },
       "evolucion": {
         "diferencia": 1.353,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -976,7 +1009,8 @@
       },
       "evolucion": {
         "diferencia": 1.215,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1004,7 +1038,8 @@
       },
       "evolucion": {
         "diferencia": 0.641,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1032,7 +1067,8 @@
       },
       "evolucion": {
         "diferencia": 1.705,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1060,7 +1096,8 @@
       },
       "evolucion": {
         "diferencia": -0.047,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1088,7 +1125,8 @@
       },
       "evolucion": {
         "diferencia": -0.15,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1121,7 +1159,8 @@
       },
       "evolucion": {
         "diferencia": 1.996,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -1154,7 +1193,8 @@
       },
       "evolucion": {
         "diferencia": 0.087,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -1186,7 +1226,8 @@
       },
       "evolucion": {
         "diferencia": 0.072,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1216,7 +1257,8 @@
       },
       "evolucion": {
         "diferencia": -1.27,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -1249,7 +1291,8 @@
       },
       "evolucion": {
         "diferencia": 0.533,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -1282,7 +1325,8 @@
       },
       "evolucion": {
         "diferencia": -0.894,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -1314,7 +1358,8 @@
       },
       "evolucion": {
         "diferencia": -1.734,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1347,7 +1392,8 @@
       },
       "evolucion": {
         "diferencia": 1.237,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -1379,7 +1425,8 @@
       },
       "evolucion": {
         "diferencia": 0.626,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1411,7 +1458,8 @@
       },
       "evolucion": {
         "diferencia": 0.147,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1443,7 +1491,8 @@
       },
       "evolucion": {
         "diferencia": -0.385,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1475,7 +1524,8 @@
       },
       "evolucion": {
         "diferencia": 0.053,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1507,7 +1557,8 @@
       },
       "evolucion": {
         "diferencia": 1.684,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1539,7 +1590,8 @@
       },
       "evolucion": {
         "diferencia": 0.55,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1571,7 +1623,8 @@
       },
       "evolucion": {
         "diferencia": -0.386,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1603,7 +1656,8 @@
       },
       "evolucion": {
         "diferencia": -0.028,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1635,7 +1689,8 @@
       },
       "evolucion": {
         "diferencia": 0.658,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1667,7 +1722,8 @@
       },
       "evolucion": {
         "diferencia": -1.108,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1699,7 +1755,8 @@
       },
       "evolucion": {
         "diferencia": -1.821,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1731,7 +1788,8 @@
       },
       "evolucion": {
         "diferencia": 1.777,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1763,7 +1821,8 @@
       },
       "evolucion": {
         "diferencia": 1.946,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1796,7 +1855,8 @@
       },
       "evolucion": {
         "diferencia": 4.444,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -1829,7 +1889,8 @@
       },
       "evolucion": {
         "diferencia": 2.134,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -1863,7 +1924,8 @@
       },
       "evolucion": {
         "diferencia": 1.07,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1896,7 +1958,8 @@
       },
       "evolucion": {
         "diferencia": -3.438,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -1928,7 +1991,8 @@
       },
       "evolucion": {
         "diferencia": 1.029,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -1962,7 +2026,8 @@
       },
       "evolucion": {
         "diferencia": -0.14,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -1994,7 +2059,8 @@
       },
       "evolucion": {
         "diferencia": -0.778,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     },
     {
@@ -2024,7 +2090,8 @@
       },
       "evolucion": {
         "diferencia": 0.031,
-        "mismaBase": false
+        "mismaBase": false,
+        "mostrar": false
       }
     },
     {
@@ -2056,7 +2123,8 @@
       },
       "evolucion": {
         "diferencia": -0.713,
-        "mismaBase": true
+        "mismaBase": true,
+        "mostrar": true
       }
     }
   ]

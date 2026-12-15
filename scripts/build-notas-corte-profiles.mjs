@@ -102,46 +102,37 @@ function renderBreadcrumb(entry) {
   }).replace(/</g, '\\u003c');
 }
 
-const GLOSA = {
-  S: '<strong>(S) Segundo plazo.</strong> La UMU marca con (S) las notas de segundo plazo: la cifra publicada es la de la última persona matriculada una vez cerrado el proceso de admisión, y en este grado esa matrícula se produjo en segundo plazo. No equivale a la nota de corte de primer plazo y no conviene compararla directamente con ella.',
-  NP: '<strong>(NP) Opción no prioritaria de Formación Profesional.</strong> Es la leyenda literal de la UMU para el cupo general. La UMU no detalla más, así que esta cifra no debe leerse como la nota de corte ordinaria del cupo general.',
+const NO_COMPARABLE = 'Comparación no disponible: datos no homogéneos entre cursos';
+const LEYENDA = {
+  S: '(S) Segundo Plazo',
+  NP: '(NP) Opción NO PRIORITARIA de Formación Profesional (leyenda del PDF para el cupo general)',
 };
+const LEYENDA_NOTA = 'La nota de corte indicada corresponde a la última persona matriculada una vez finalizado el proceso de admisión.';
 
 const fmtDif = (d) => `${d > 0 ? '+' : d < 0 ? '-' : ''}${formatNota(Math.abs(d))}`;
 
-function celdaNota(valor, anot, plazo) {
-  const aplica = plazo === 'segundo' ? anot.includes('S') : !anot.includes('S');
-  return aplica ? `<strong>${formatNota(valor)}</strong>` : '<span class="nota-no-publicada">No publicada</span>';
-}
-
-// Sección «Primer y segundo plazo»: una fila por curso con la única cifra que publica el PDF
-// (la de la última persona matriculada) colocada en su plazo según la anotación (S).
+// Muestra la nota tal cual la publica la UMU, con su anotación y la leyenda literal del PDF.
+// No interpreta más allá de esa leyenda.
 function renderPlazos(entry) {
   const h = entry.historico;
-  const filas = [
-    { curso: entry.curso, nota: entry.nota, texto: entry.textoPdf, anot: entry.anotaciones },
-    { curso: h.curso, nota: h.nota, texto: null, anot: h.anotaciones },
-  ];
-  const tr = filas.map((f) => `<tr><th scope="row">${escapeHtml(f.curso)}</th><td>${celdaNota(f.nota, f.anot, 'primero')}</td><td>${celdaNota(f.nota, f.anot, 'segundo')}</td><td>${f.texto ? `<code>${escapeHtml(f.texto)}</code>` : '<span class="nota-no-publicada">Sin PDF en el repositorio</span>'}</td></tr>`).join('');
-  const glosas = [...new Set([...entry.anotaciones, ...h.anotaciones])].map((a) => `<li>${GLOSA[a]}</li>`).join('');
-  const sinAnot = filas.some((f) => f.anot.length === 0)
-    ? '<li>Sin anotación (S): el PDF no la marca como segundo plazo y se muestra en la columna de primer plazo.</li>'
-    : '';
+  const leyenda = [...new Set([...entry.anotaciones, ...h.anotaciones])].map((a) => `<li>${escapeHtml(LEYENDA[a])}</li>`).join('');
+  const anotadas = entry.anotaciones.length
+    ? `Anotaciones en el PDF: ${entry.anotaciones.map((a) => `(${a})`).join(' ')}.`
+    : 'El PDF no lleva ninguna anotación en esta nota.';
   return `
-        <h2>Primer plazo y segundo plazo</h2>
-        <p>La UMU publica una única nota de corte por titulación y curso (la de la última persona matriculada tras finalizar la admisión) y, cuando corresponde, la marca con anotaciones. No publica una nota distinta para cada plazo, así que en cada curso solo una de las dos columnas tiene cifra.</p>
-        <div class="table-scroll"><table class="cutoff-table plazos-table"><thead><tr><th scope="col">Curso</th><th scope="col">1.º plazo</th><th scope="col">2.º plazo</th><th scope="col">Tal como figura en el PDF</th></tr></thead><tbody>${tr}</tbody></table></div>
-        <ul>${sinAnot}${glosas}</ul>`;
+        <h2>Cómo publica la UMU esta nota</h2>
+        <p>Para ${escapeHtml(entry.curso)} la UMU publica en el cupo general: <code>${escapeHtml(entry.textoPdf)}</code>. ${anotadas}</p>
+        ${leyenda ? `<p>Leyenda del PDF:</p><ul>${leyenda}</ul>` : ''}
+        <p>${LEYENDA_NOTA}</p>
+        <p>La nota de ${escapeHtml(h.curso)} (${formatNota(h.nota)}) procede del PDF oficial de ese curso${h.anotaciones.length ? `, con las anotaciones ${h.anotaciones.map((a) => `(${a})`).join(' ')}` : ', sin anotaciones'}.</p>`;
 }
 
 function renderEvolucion(entry) {
   const h = entry.historico;
+  if (!entry.evolucion.mostrar) return `<p><strong>Evolución:</strong> ${NO_COMPARABLE}.</p>`;
   const d = entry.evolucion.diferencia;
   const verbo = d > 0 ? `sube ${formatNota(d)} puntos` : d < 0 ? `baja ${formatNota(-d)} puntos` : 'se mantiene igual';
-  const aviso = entry.evolucion.mismaBase
-    ? ''
-    : ` <strong>Ojo:</strong> las anotaciones de la UMU no son las mismas en los dos cursos (${escapeHtml(h.curso)}: ${escapeHtml(etiquetaAnotaciones(h.anotaciones) || 'sin anotación')}; ${escapeHtml(entry.curso)}: ${escapeHtml(etiquetaAnotaciones(entry.anotaciones) || 'sin anotación')}), así que la diferencia no es una comparación limpia.`;
-  return `<p><strong>Evolución:</strong> la nota de corte ${verbo} respecto a ${escapeHtml(h.curso)} (de ${formatNota(h.nota)} a ${formatNota(entry.nota)}).${aviso} Es un dato retrospectivo, no una garantía para el curso siguiente.</p>`;
+  return `<p><strong>Evolución:</strong> la nota de corte ${verbo} respecto a ${escapeHtml(h.curso)} (de ${formatNota(h.nota)} a ${formatNota(entry.nota)}). Es un dato retrospectivo, no una garantía para el curso siguiente.</p>`;
 }
 
 // Abreviaturas habituales, solo para los títulos/descripciones que no caben en
@@ -318,7 +309,7 @@ ${notaCorteNoindex(entry, source) ? `  ${ROBOTS_NOINDEX_META}\n` : ''}${socialMe
         <dl class="profile-facts">
           <div><dt>Nota de corte ${escapeHtml(entry.curso)}</dt><dd>${formatNota(entry.nota)}</dd></div>
           <div><dt>Nota de corte ${escapeHtml(entry.historico.curso)}</dt><dd>${formatNota(entry.historico.nota)}</dd></div>
-          <div><dt>Evolución</dt><dd>${fmtDif(entry.evolucion.diferencia)}</dd></div>
+          <div><dt>Evolución</dt><dd>${entry.evolucion.mostrar ? fmtDif(entry.evolucion.diferencia) : 'No disponible'}</dd></div>
           <div><dt>Cupo</dt><dd>${escapeHtml(entry.turno)}</dd></div>
         </dl>
         <p>Recuerda que la nota de corte es un dato retrospectivo: la marcó el último estudiante admitido el curso citado, no un mínimo fijado de antemano. Sirve como referencia, no como garantía para el curso siguiente.</p>
@@ -377,11 +368,11 @@ function renderCutoffTable(data) {
   const heading = `Notas de corte de grado · ${universities.join(' y ')} · curso ${curso}`;
   const marca = (anot) => { const e = etiquetaAnotaciones(anot); return e ? ` <span class="nota-plazo">(${escapeHtml(e)})</span>` : ''; };
   const rows = entries.map((entry) => `
-          <tr data-grado="${escapeHtml(entry.grado)}" data-universidad="${escapeHtml(entry.universidad)}" data-comunidad="${escapeHtml(entry.comunidad)}" data-nota="${entry.nota}" data-nota-anterior="${entry.historico.nota}" data-evolucion="${entry.evolucion.diferencia}">
+          <tr data-grado="${escapeHtml(entry.grado)}" data-universidad="${escapeHtml(entry.universidad)}" data-comunidad="${escapeHtml(entry.comunidad)}" data-nota="${entry.nota}" data-nota-anterior="${entry.historico.nota}" data-evolucion="${entry.evolucion.mostrar ? entry.evolucion.diferencia : ''}">
             <th scope="row"><a href="${escapeHtml(entry.url)}">${escapeHtml(entry.grado)}</a></th>
             <td><strong>${formatNota(entry.nota)}</strong>${marca(entry.anotaciones)}</td>
             <td>${formatNota(entry.historico.nota)}${marca(entry.historico.anotaciones)}</td>
-            <td>${fmtDif(entry.evolucion.diferencia)}${entry.evolucion.mismaBase ? '' : ' <span class="nota-plazo" title="Las anotaciones de la UMU difieren entre cursos">(*)</span>'}</td>
+            <td>${entry.evolucion.mostrar ? fmtDif(entry.evolucion.diferencia) : `<span class="nota-plazo">${NO_COMPARABLE}</span>`}</td>
           </tr>`).join('');
   const sources = data.sources
     .map((source) => {
@@ -401,7 +392,7 @@ function renderCutoffTable(data) {
         </table>
       </div>
       <p class="cutoff-empty" id="cutoffEmpty" hidden>No hay coincidencias. Prueba a cambiar los filtros.</p>
-      <p>Todas son del cupo general de la Universidad de Murcia. «2.º plazo» y «FP no prioritaria» son anotaciones de la propia UMU (se explican abajo y en cada ficha). (*) La diferencia no es una comparación limpia porque las anotaciones de los dos cursos no coinciden.</p>
+      <p>Todas son del cupo general de la Universidad de Murcia. Las anotaciones (S) Segundo Plazo y (NP) Opción no prioritaria de FP son de la propia UMU (leyenda literal del PDF en cada ficha). La evolución solo se muestra si las anotaciones son iguales en los dos cursos y la diferencia no supera 2 puntos.</p>
       <p><strong>Fuentes oficiales:</strong> ${sources}.</p>
     </section>
     ${TABLE_END}`;
@@ -434,7 +425,7 @@ function renderDirectorio(data) {
   return `${DIR_START}
     <section class="card prose" aria-labelledby="directorioTitle" id="directorio">
       <h2 id="directorioTitle">Notas de corte de la Universidad de Murcia por área de estudio</h2>
-      <p>Una ficha por titulación con su nota de corte del curso ${escapeHtml(data.entries[0].curso)} y la del curso anterior, agrupadas por área para que compares grados parecidos. Las marcadas como «2.º plazo» o «FP no prioritaria» llevan una anotación de la UMU que las hace no comparables con la nota ordinaria de primer plazo.</p>
+      <p>Una ficha por titulación con su nota de corte del curso ${escapeHtml(data.entries[0].curso)} y la del curso anterior, agrupadas por área para que compares grados parecidos. Las marcadas como «2.º plazo» o «FP no prioritaria» llevan esa anotación en el PDF de la UMU; se explica en cada ficha.</p>
       ${renderDirectorioRamas(data.entries)}
     </section>
     ${DIR_END}`;

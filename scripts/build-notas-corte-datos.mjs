@@ -12,6 +12,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = (f) => path.join(ROOT, 'data', f);
 export const CURSO = '2026-2027';
 export const CURSO_ANTERIOR = '2025-2026';
+// La evolución solo se muestra si las anotaciones son iguales en ambos cursos y la diferencia es <= 2 puntos.
+export const UMBRAL_EVOLUCION = 2;
 export const FECHA_COMPROBACION = '2026-12-15';
 
 const assert = (c, m) => { if (!c) throw new Error(m); };
@@ -82,7 +84,7 @@ export function buildDatos({ nuevo, antiguo, mapeo }) {
         anotaciones: antAnot,
         sourceId: prev.sourceId,
       },
-      evolucion: { diferencia: round3(g.valor - Number(prev.nota)), mismaBase },
+      evolucion: { diferencia: round3(g.valor - Number(prev.nota)), mismaBase, mostrar: mismaBase && Math.abs(round3(g.valor - Number(prev.nota))) <= UMBRAL_EVOLUCION },
     };
   });
   assert(usados.size === 68 && [...porSlug.keys()].every((s) => usados.has(s)), 'las 68 fichas deben tener nota 2026-27');
