@@ -66,18 +66,22 @@ no 200; 4 simulacros; análisis histórico ponderado por recencia; evitar la pal
   filtro de exámenes pasados en `/examenes` (solo gana opción cuando exista un
   examen real de ese año), ni el copyright del footer (año natural, no ciclo EvAU).
 
-## Flujo de trabajo con git/PRs (preferencia explícita del usuario)
-Cuando el usuario pida hacer cambios/modificar archivos, el flujo por defecto es:
-1. Hacer el cambio en la rama de trabajo de la sesión (el entorno la asigna; no se
-   commitea directo en `main`).
-2. Verificarlo (revisar el diff, ejecutar cualquier check/test relevante que exista
-   en `tests/`/`scripts/`, comprobar que no se rompe nada evidente).
-3. Una vez verificado, mergear el PR a `main` sin esperar aprobación manual en
-   GitHub para cada cambio — el usuario quiere que esto se haga de forma autónoma,
-   no que se quede el PR esperando su clic.
-- Excepción: si el cambio es arriesgado, ambiguo, toca datos de examen/ponderaciones
-  no verificados, o afecta a algo con impacto grande (borrar contenido, cambiar
-  estructura de precios, etc.), preguntar antes de mergear.
+## Flujo de trabajo con git/PRs (preferencia explícita del usuario, actualizada 2026-12-15)
+Esta sección sustituye a la anterior ("mergear el PR a `main` sin esperar aprobación"),
+que ya no vale.
+1. Trabajar siempre en una rama de trabajo `claude/...` (la asigna el entorno o la crea
+   Claude a partir de `main`); no se commitea directo en `main`.
+2. Verificar antes de commitear: `node --test tests/*.test.mjs` y los `--check` de los
+   generadores (`scripts/build-*.mjs --check`) deben estar en verde. No dar nada por bueno
+   porque "ya se vio en la conversación": se vuelve a ejecutar.
+3. **Después de CADA commit, hacer `git push` a la rama de trabajo `claude/...`**
+   (`git push -u origin <rama>` la primera vez).
+4. **NUNCA hacer push a `main` ni mergear PRs: eso lo hace siempre el usuario.** Se puede
+   abrir un PR contra `main` si el usuario lo pide, pero no se mergea.
+5. Si algo es arriesgado, ambiguo, toca datos de examen/ponderaciones no verificados o
+   tiene impacto grande (borrar contenido, cambiar estructura de precios…), preguntar antes.
+6. Un commit sin subir se pierde si el contenedor de la sesión se reinicia (ya ocurrió el
+   2026-12-15): por eso el push tras cada commit no es opcional.
 
 ## Historial de sesiones
 (Cada sesión de Claude Code debe añadir aquí un resumen breve de qué se hizo,
