@@ -1,0 +1,5864 @@
+{
+  "schemaVersion": 1,
+  "universidad": "umu",
+  "curso": "2027-2028",
+  "etiqueta": "PAU 2027 · admisión 2027-28",
+  "estado": "verificada",
+  "verificacion": {
+    "decididoPor": "usuario",
+    "fecha": "2026-12-15",
+    "criterio": "Tabla oficial certificada por la Secretaría General de la UMU y extraída tal cual, con las cabeceras mal escritas corregidas y la celda dudosa sin corregir.",
+    "salvedades": [
+      "El acta de la sesión del Consejo de Gobierno figuraba como pendiente de aprobación (certificado, art. 19.5 Ley 40/2015).",
+      "Hay 1 celda dudosa («20»); su titulación no es calculable hasta que se confirme."
+    ]
+  },
+  "fuente": {
+    "id": "umu-cg-2026-09-25-tabla-pau-2027",
+    "nombre": "Universidad de Murcia · Secretaría General · certificado del acuerdo del Consejo de Gobierno de 25-09-2026: modificación de la tabla de ponderaciones de materias para PAU 2027",
+    "titulo_anexo": "MATERIAS SUSCEPTIBLES DE PONDERAR EN GRADOS DE LA UNIVERSIDAD DE MURCIA (PAU 2027)",
+    "url": "https://www.um.es/documents/d/estudios/est-modif-tabla-ponderac-pau-2027-pdf",
+    "archivo": "data/fuentes/um-est-modif-tabla-ponderac-pau-2027.pdf",
+    "sha256": "36bc2ac1863eae351f7771b2ff8a9999495b220336ebcf729d2f588facb4f045",
+    "consejoGobierno": "2026-09-25",
+    "certificado": {
+      "fecha": "2026-09-29",
+      "firmante": "Gabriel Lozano Reina (Secretario General)",
+      "vistoBueno": "J. Samuel Baixauli Soler (Rector), 2026-09-30"
+    },
+    "actaPendienteDeAprobacion": true,
+    "notasAlPie": {
+      "(*)": "Centro adscrito, en Cartagena, consultar tasas",
+      "(**)": "Centro adscrito, en Murcia, consultar tasas"
+    }
+  },
+  "reglas": {
+    "reglamento": "Reglamento UMU R-753/2025 (BORM nº 129, 06-06-2025), arts. 7.3.1 y 8",
+    "blancoSignifica": "la materia no pondera para esa titulación",
+    "noFiguranEnLaTabla": [
+      "Lengua Castellana y Literatura",
+      "Historia de España / de la Filosofía",
+      "Primera lengua extranjera"
+    ]
+  },
+  "materias": [
+    {
+      "id": "2-idioma",
+      "orden": 1,
+      "nombre": "2º idioma",
+      "nombre_original": "2º IDIOMA",
+      "corregida": false,
+      "nota": "Columna de la segunda lengua extranjera (RD 534/2024, art. 22.1); se mantiene el rótulo «2º idioma»."
+    },
+    {
+      "id": "artes-escenicas-ii",
+      "orden": 2,
+      "nombre": "Artes Escénicas II",
+      "nombre_original": "ARTES ESCÉNICAS",
+      "corregida": true
+    },
+    {
+      "id": "fundamentos-artisticos",
+      "orden": 3,
+      "nombre": "Fundamentos Artísticos",
+      "nombre_original": "FUNDAMENTOS ARTÍSTICOS",
+      "corregida": false
+    },
+    {
+      "id": "diseno",
+      "orden": 4,
+      "nombre": "Diseño",
+      "nombre_original": "DISEÑO",
+      "corregida": false
+    },
+    {
+      "id": "historia-del-arte",
+      "orden": 5,
+      "nombre": "Historia del Arte",
+      "nombre_original": "HISTORIA DEL ARTE",
+      "corregida": false
+    },
+    {
+      "id": "griego-ii",
+      "orden": 6,
+      "nombre": "Griego II",
+      "nombre_original": "GRIEGO II",
+      "corregida": false
+    },
+    {
+      "id": "latin-ii",
+      "orden": 7,
+      "nombre": "Latín II",
+      "nombre_original": "LATÍN II",
+      "corregida": false
+    },
+    {
+      "id": "geografia",
+      "orden": 8,
+      "nombre": "Geografía",
+      "nombre_original": "GEOGRAFÍA",
+      "corregida": false
+    },
+    {
+      "id": "empresa-y-diseno-de-modelos-de-negocio",
+      "orden": 9,
+      "nombre": "Empresa y Diseño de Modelos de Negocio",
+      "nombre_original": "EMPRESA Y DISEÑO DE MODELO DE NEGOCIO",
+      "corregida": true
+    },
+    {
+      "id": "matematicas-aplicadas-a-las-ciencias-sociales-ii",
+      "orden": 10,
+      "nombre": "Matemáticas Aplicadas a las Ciencias Sociales II",
+      "nombre_original": "MATEMÁTICAS APLICSADA A LAS CIENCIAS SOCIALES II",
+      "corregida": true
+    },
+    {
+      "id": "matematicas-ii",
+      "orden": 11,
+      "nombre": "Matemáticas II",
+      "nombre_original": "MATEMÁTCAS II",
+      "corregida": true
+    },
+    {
+      "id": "fisica",
+      "orden": 12,
+      "nombre": "Física",
+      "nombre_original": "FÍSICA",
+      "corregida": false
+    },
+    {
+      "id": "geologia-y-ciencias-ambientales",
+      "orden": 13,
+      "nombre": "Geología y Ciencias Ambientales",
+      "nombre_original": "GEOLOGÍA Y CIENCIAS AMBIENTALES",
+      "corregida": false
+    },
+    {
+      "id": "biologia",
+      "orden": 14,
+      "nombre": "Biología",
+      "nombre_original": "BIOLOGÍA",
+      "corregida": false
+    },
+    {
+      "id": "quimica",
+      "orden": 15,
+      "nombre": "Química",
+      "nombre_original": "QUÍMICA",
+      "corregida": false
+    },
+    {
+      "id": "dibujo-tecnico-ii",
+      "orden": 16,
+      "nombre": "Dibujo Técnico II",
+      "nombre_original": "DIBUJO TÉCNICO II",
+      "corregida": false
+    },
+    {
+      "id": "ciencias-generales",
+      "orden": 17,
+      "nombre": "Ciencias Generales",
+      "nombre_original": "CIENCIAS GENERALES",
+      "corregida": false
+    },
+    {
+      "id": "tecnologia-e-ingenieria-ii",
+      "orden": 18,
+      "nombre": "Tecnología e Ingeniería II",
+      "nombre_original": "TECNOLOGÍA E INGENIERÍA II",
+      "corregida": false
+    },
+    {
+      "id": "dibujo-artistico-ii",
+      "orden": 19,
+      "nombre": "Dibujo Artístico II",
+      "nombre_original": "DIBUJO ARTÍSTICO II II",
+      "corregida": true
+    },
+    {
+      "id": "dibujo-tecnico-aplicado-a-las-artes-plasticas-y-al-diseno-ii",
+      "orden": 20,
+      "nombre": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+      "nombre_original": "DIBUJO TÉCNICO APLICADO A LAS ARTES PLÁSTICAS Y AL DISEÑO II",
+      "corregida": false,
+      "nombre_original_cabecera_superior": "DIBUJO TÉCNICO APLICADO A LAS ARTES PLÁSTICAS Y AL",
+      "nota": "La copia superior de la cabecera aparece truncada («… Y AL»); la inferior es completa."
+    },
+    {
+      "id": "tecnicas-de-expresion-grafico-plastica",
+      "orden": 21,
+      "nombre": "Técnicas de Expresión Gráfico-Plástica",
+      "nombre_original": "TÉCNICAS DE EXPRESIÓN GRÁFICO-PLÁSTICA",
+      "corregida": false
+    },
+    {
+      "id": "coro-y-tecnica-vocal-ii",
+      "orden": 22,
+      "nombre": "Coro y Técnica Vocal II",
+      "nombre_original": "CORO Y TÉCNICA VOCAL II",
+      "corregida": false
+    },
+    {
+      "id": "analisis-musical-ii",
+      "orden": 23,
+      "nombre": "Análisis Musical II",
+      "nombre_original": "ANÁLISIS MUSICAL II",
+      "corregida": false
+    },
+    {
+      "id": "historia-de-la-musica-y-de-la-danza",
+      "orden": 24,
+      "nombre": "Historia de la Música y de la Danza",
+      "nombre_original": "HISTORIA DE LA MÚSICA Y DE LA DANZA",
+      "corregida": false
+    },
+    {
+      "id": "literatura-dramatica",
+      "orden": 25,
+      "nombre": "Literatura Dramática",
+      "nombre_original": "LITERATURA DRAMÁTICA",
+      "corregida": false
+    },
+    {
+      "id": "movimientos-culturales-y-artisticos",
+      "orden": 26,
+      "nombre": "Movimientos Culturales y Artísticos",
+      "nombre_original": "MOVIMIENTOS CULTURALES Y ARTÍSTICOS",
+      "corregida": false
+    }
+  ],
+  "titulaciones": [
+    {
+      "nombre": "Bellas Artes",
+      "rama": "ARTES Y HUMANIDADES",
+      "facultad": "Bellas Artes",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,2",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Química",
+          "coef": 0.1
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Hª del Arte",
+      "rama": "ARTES Y HUMANIDADES",
+      "facultad": "Letras",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,1",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,2",
+        "",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia de la Música y de la Danza",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Filología Clásica",
+      "rama": "ARTES Y HUMANIDADES",
+      "facultad": "Letras",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,1"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Estudios Franceses",
+      "rama": "ARTES Y HUMANIDADES",
+      "facultad": "Letras",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,1"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Estudios Ingleses",
+      "rama": "ARTES Y HUMANIDADES",
+      "facultad": "Letras",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,1"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Lengua y Literatura Españolas",
+      "rama": "ARTES Y HUMANIDADES",
+      "facultad": "Letras",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,1"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Traducción e Interpretación (Francés / Inglés)",
+      "rama": "ARTES Y HUMANIDADES",
+      "facultad": "Letras",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Ciencia y Tecnología Geográficas",
+      "rama": "ARTES Y HUMANIDADES",
+      "facultad": "Letras",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,2",
+        "0,1",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.1
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.1
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Historia",
+      "rama": "ARTES Y HUMANIDADES",
+      "facultad": "Letras",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Filosofía",
+      "rama": "ARTES Y HUMANIDADES",
+      "facultad": "Filosofía",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Coro y Técnica Vocal II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Análisis Musical II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia de la Música y de la Danza",
+          "coef": 0.2
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Pedagogía",
+      "rama": "CCSSJJ / DIDÁCTICO",
+      "facultad": "Educación",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Coro y Técnica Vocal II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Análisis Musical II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia de la Música y de la Danza",
+          "coef": 0.2
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Educación Social",
+      "rama": "CCSSJJ / DIDÁCTICO",
+      "facultad": "Educación",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Coro y Técnica Vocal II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Análisis Musical II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia de la Música y de la Danza",
+          "coef": 0.2
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Educación Infantil",
+      "rama": "CCSSJJ / DIDÁCTICO",
+      "facultad": "Educación / ISEN (*)",
+      "marca_centro_adscrito": "(*)",
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Coro y Técnica Vocal II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Análisis Musical II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia de la Música y de la Danza",
+          "coef": 0.2
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Educación Primaria",
+      "rama": "CCSSJJ / DIDÁCTICO",
+      "facultad": "Educación / ISEN (*)",
+      "marca_centro_adscrito": "(*)",
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Coro y Técnica Vocal II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Análisis Musical II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia de la Música y de la Danza",
+          "coef": 0.2
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "DTIE Educación Infantil + Educación Primaria",
+      "rama": "CCSSJJ / DIDÁCTICO",
+      "facultad": "Educación / ISEN (*)",
+      "marca_centro_adscrito": "(*)",
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Coro y Técnica Vocal II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Análisis Musical II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia de la Música y de la Danza",
+          "coef": 0.2
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "DTIE Educ. Primaria + CC. Actividad Física y del Deporte",
+      "rama": "CCSSJJ / DIDÁCTICO",
+      "facultad": "Educación",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Coro y Técnica Vocal II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Análisis Musical II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia de la Música y de la Danza",
+          "coef": 0.2
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "CC. de la Actividad Física y del Deporte",
+      "rama": "CCSSJJ / DIDÁCTICO",
+      "facultad": "CC Deporte",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Coro y Técnica Vocal II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Análisis Musical II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia de la Música y de la Danza",
+          "coef": 0.2
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "DTIE CC. Act. Física y del Deporte + Nutr. Hum. y Dietética",
+      "rama": "CCSSJJ / DIDÁCTICO",
+      "facultad": "Ciencias del Deporte",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Coro y Técnica Vocal II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Análisis Musical II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia de la Música y de la Danza",
+          "coef": 0.2
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Periodismo",
+      "rama": "CCSSJJ / COMUNICACIÓN",
+      "facultad": "Comunicación y Documentación",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "",
+        "0,2",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.1
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.1
+        },
+        {
+          "materia": "Química",
+          "coef": 0.1
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Gestión de Información y Contenidos Digitales",
+      "rama": "CCSSJJ / COMUNICACIÓN",
+      "facultad": "Comunicación y Documentación",
+      "marca_centro_adscrito": null,
+      "estado": "dudosa",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "20",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.1
+        },
+        {
+          "materia": "Química",
+          "coef": 0.1
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": [
+        {
+          "materia": "Dibujo Técnico II",
+          "valor_original": "20",
+          "color_celda": "0,2",
+          "estado": "dudosa",
+          "motivo": "Valor «20» fuera de 0,1/0,2; la celda está coloreada como 0,2. Sin corregir: pendiente de confirmación."
+        }
+      ]
+    },
+    {
+      "nombre": "Comunicación Audiovisual",
+      "rama": "CCSSJJ / COMUNICACIÓN",
+      "facultad": "Comunicación y Documentación",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "0,1"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.1
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.1
+        },
+        {
+          "materia": "Química",
+          "coef": 0.1
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Publicidad y Relaciones Públicas",
+      "rama": "CCSSJJ / COMUNICACIÓN",
+      "facultad": "Comunicación y Documentación",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Estudios de Comunicación y Medios",
+      "rama": "CCSSJJ / COMUNICACIÓN",
+      "facultad": "Comunicación y Documentación",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.1
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.1
+        },
+        {
+          "materia": "Química",
+          "coef": 0.1
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Turismo",
+      "rama": "CCSSJJ / SOCIOJURÍDICO",
+      "facultad": "Turismo (**)",
+      "marca_centro_adscrito": "(**)",
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,1",
+        "0,2",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Relaciones Internacionales",
+      "rama": "CCSSJJ / SOCIOJURÍDICO",
+      "facultad": "Turismo (**)",
+      "marca_centro_adscrito": "(**)",
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "",
+        "0,2",
+        "",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Trabajo Social",
+      "rama": "CCSSJJ / SOCIOJURÍDICO",
+      "facultad": "Trabajo Social",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,1",
+        "0,1",
+        "",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.1
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Relaciones Laborales y RRHH",
+      "rama": "CCSSJJ / SOCIOJURÍDICO",
+      "facultad": "CC. Trabajo",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.2
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Artístico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.2
+        },
+        {
+          "materia": "Coro y Técnica Vocal II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Análisis Musical II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia de la Música y de la Danza",
+          "coef": 0.2
+        },
+        {
+          "materia": "Literatura Dramática",
+          "coef": 0.2
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Seguridad",
+      "rama": "CCSSJJ / SOCIOJURÍDICO",
+      "facultad": "ISEN (*)",
+      "marca_centro_adscrito": "(*)",
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.1
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Criminología",
+      "rama": "CCSSJJ / SOCIOJURÍDICO",
+      "facultad": "Derecho",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,1",
+        "0,2",
+        "0,1",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.1
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.1
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Ciencia Política, Gobierno y Administración Pública",
+      "rama": "CCSSJJ / SOCIOJURÍDICO",
+      "facultad": "Derecho",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.1
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Derecho",
+      "rama": "CCSSJJ / SOCIOJURÍDICO",
+      "facultad": "Derecho",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.1
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "DTIE Seguridad + Criminología",
+      "rama": "CCSSJJ / SOCIOJURÍDICO",
+      "facultad": "Derecho",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.1
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "DTIE ADE+Derecho",
+      "rama": "CCSSJJ / SOCIOECONÓMICO",
+      "facultad": "Derecho",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "",
+        "0,2",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Artes Escénicas II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Fundamentos Artísticos",
+          "coef": 0.1
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Administración y Dirección de Empresas",
+      "rama": "CCSSJJ / SOCIOECONÓMICO",
+      "facultad": "Economía",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,2",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Economía",
+      "rama": "CCSSJJ / SOCIOECONÓMICO",
+      "facultad": "Economía",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,2",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Marketing",
+      "rama": "CCSSJJ / SOCIOECONÓMICO",
+      "facultad": "Economía",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,2",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Sociología",
+      "rama": "CCSSJJ / SOCIOECONÓMICO",
+      "facultad": "Economía",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,2",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,2",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1"
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.2
+        },
+        {
+          "materia": "Historia del Arte",
+          "coef": 0.1
+        },
+        {
+          "materia": "Griego II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Latín II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Geografía",
+          "coef": 0.2
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Movimientos Culturales y Artísticos",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Psicología",
+      "rama": "CIENCIAS DE LA SALUD",
+      "facultad": "Psicología",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Logopedia",
+      "rama": "CIENCIAS DE LA SALUD",
+      "facultad": "Psicología",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Nutrición Humana y Dietética",
+      "rama": "CIENCIAS DE LA SALUD",
+      "facultad": "CC Sociosanitarias",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Terapia ocupacional",
+      "rama": "CIENCIAS DE LA SALUD",
+      "facultad": "CC Sociosanitarias",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Enfermería",
+      "rama": "CIENCIAS DE LA SALUD",
+      "facultad": "Enfermería/CC. Sociosanitarias/ Cartagena",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": [],
+      "notas_extraccion": [
+        "En el PDF la facultad y la titulación aparecen solapadas («CartagenaEnfermería»); se han separado al extraer."
+      ]
+    },
+    {
+      "nombre": "Fisioterapia",
+      "rama": "CIENCIAS DE LA SALUD",
+      "facultad": "Medicina",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Farmacia",
+      "rama": "CIENCIAS DE LA SALUD",
+      "facultad": "Medicina",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Odontología",
+      "rama": "CIENCIAS DE LA SALUD",
+      "facultad": "Medicina",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Medicina",
+      "rama": "CIENCIAS DE LA SALUD",
+      "facultad": "Medicina",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Veterinaria",
+      "rama": "CIENCIAS DE LA SALUD",
+      "facultad": "Veterinaria",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Óptica y Optometría",
+      "rama": "CIENCIAS DE LA SALUD",
+      "facultad": "Óptica y Optometría",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Ciencia y Tecnología de los Alimentos",
+      "rama": "CIENCIAS",
+      "facultad": "Veterinaria",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Biología",
+      "rama": "CIENCIAS",
+      "facultad": "Biología",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Biotecnología",
+      "rama": "CIENCIAS",
+      "facultad": "Biología",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "0,2",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Ciencias Ambientales",
+      "rama": "CIENCIAS",
+      "facultad": "Biología",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Bioquímica",
+      "rama": "CIENCIAS",
+      "facultad": "Química",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Química",
+      "rama": "CIENCIAS",
+      "facultad": "Química",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,1",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Física",
+      "rama": "CIENCIAS",
+      "facultad": "Química",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Matemáticas",
+      "rama": "CIENCIAS",
+      "facultad": "Matemáticas",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.1
+        },
+        {
+          "materia": "Química",
+          "coef": 0.1
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "DTIE Matemáticas + Física",
+      "rama": "CIENCIAS",
+      "facultad": "Matemáticas",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "DTIE Matemáticas + Ingeniería Informática",
+      "rama": "INGENIERÍAS",
+      "facultad": "Matemáticas",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.1
+        },
+        {
+          "materia": "Química",
+          "coef": 0.1
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Ingeniería Informática",
+      "rama": "INGENIERÍAS",
+      "facultad": "Informática",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,2",
+        "",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.1
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.1
+        },
+        {
+          "materia": "Química",
+          "coef": 0.1
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Ciencias e Ingeniería de Datos (UMU+UPCT)",
+      "rama": "INGENIERÍAS",
+      "facultad": "Informática",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "0,1",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,1",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Ciencias Generales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+          "coef": 0.1
+        },
+        {
+          "materia": "Técnicas de Expresión Gráfico-Plástica",
+          "coef": 0.1
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "Ingeniería Química",
+      "rama": "INGENIERÍAS",
+      "facultad": "Química",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    },
+    {
+      "nombre": "DTIE Química + Ingeniería Química",
+      "rama": "INGENIERÍAS",
+      "facultad": "Química",
+      "marca_centro_adscrito": null,
+      "estado": "ok",
+      "celdas": [
+        "0,1",
+        "",
+        "",
+        "0,1",
+        "",
+        "",
+        "",
+        "",
+        "0,1",
+        "",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,2",
+        "",
+        "0,2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "coeficientes": [
+        {
+          "materia": "2º idioma",
+          "coef": 0.1
+        },
+        {
+          "materia": "Diseño",
+          "coef": 0.1
+        },
+        {
+          "materia": "Empresa y Diseño de Modelos de Negocio",
+          "coef": 0.1
+        },
+        {
+          "materia": "Matemáticas II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Física",
+          "coef": 0.2
+        },
+        {
+          "materia": "Geología y Ciencias Ambientales",
+          "coef": 0.2
+        },
+        {
+          "materia": "Biología",
+          "coef": 0.2
+        },
+        {
+          "materia": "Química",
+          "coef": 0.2
+        },
+        {
+          "materia": "Dibujo Técnico II",
+          "coef": 0.2
+        },
+        {
+          "materia": "Tecnología e Ingeniería II",
+          "coef": 0.2
+        }
+      ],
+      "dudosas": []
+    }
+  ]
+}

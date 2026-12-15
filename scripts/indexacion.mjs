@@ -3,10 +3,22 @@
 //
 // Decisión del 2026-11-15 (a partir de los exports de Search Console del mismo
 // día; ver docs/plan-contenido.md):
-//  - Notas de corte: las 68 fichas se consolidan en la tabla de /notas-de-corte
-//    y llevan noindex, sin estar en el sitemap ni enlazadas desde el sitio.
+//  - Notas de corte: el 2026-11-15 las 68 fichas se consolidaron en la tabla de
+//    /notas-de-corte con noindex. El 2026-12-15 (petición del usuario) se
+//    reindexan las fichas con fuente oficial verificada y nota de corte ordinaria
+//    de cupo General (ver `notaCorteNoindex`); el resto sigue en noindex.
 //  - Ponderaciones: se mantienen indexables las fichas con datos oficiales y las
 //    16 que Google ya tenía indexadas; el resto (sin dato propio) lleva noindex.
+
+// Una ficha de nota de corte es indexable solo si su fuente consta como oficial
+// y verificada Y la nota es la ordinaria de cupo General de primer plazo.
+// Las fichas de segundo plazo (y las «opción no prioritaria de FP») llevan en
+// el PDF de la UMU anotaciones que cambian el significado de la cifra: se
+// mantienen en noindex hasta que el usuario confirme que se publican (2
+// de ellas, con valor 5,000, ni siquiera tienen un corte efectivo).
+export function notaCorteNoindex(entry, source) {
+  return !(source && source.status === 'verified' && entry.turno === 'General');
+}
 
 export const ROBOTS_NOINDEX_META = '<meta name="robots" content="noindex, follow">';
 

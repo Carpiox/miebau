@@ -49,6 +49,11 @@ Ver especificación completa en el documento de producto ya generado (150 pregun
 no 200; 4 simulacros; análisis histórico ponderado por recencia; evitar la palabra
 "predicción", usar "relevancia histórica"/"contenido prioritario").
 
+## Idioma y calidad (reglas del usuario, 2026-12-15)
+- Responde siempre en español al usuario. Los nombres de código pueden ir en inglés.
+- Nunca hagas commit con algún test en rojo. Si un test falla, mira cuál es y por qué antes de seguir
+  (no encadenes `&& git commit` tras un resumen de tests sin comprobar que `fail` es 0).
+
 ## Al trabajar en este repo, Claude Code debería:
 - Antes de tocar rutas de examen o SEO, comprobar el estado de verificación de los
   datos de esa comunidad/asignatura (ver campos `pending`/`blocked`/`verificado`).
@@ -66,18 +71,22 @@ no 200; 4 simulacros; análisis histórico ponderado por recencia; evitar la pal
   filtro de exámenes pasados en `/examenes` (solo gana opción cuando exista un
   examen real de ese año), ni el copyright del footer (año natural, no ciclo EvAU).
 
-## Flujo de trabajo con git/PRs (preferencia explícita del usuario)
-Cuando el usuario pida hacer cambios/modificar archivos, el flujo por defecto es:
-1. Hacer el cambio en la rama de trabajo de la sesión (el entorno la asigna; no se
-   commitea directo en `main`).
-2. Verificarlo (revisar el diff, ejecutar cualquier check/test relevante que exista
-   en `tests/`/`scripts/`, comprobar que no se rompe nada evidente).
-3. Una vez verificado, mergear el PR a `main` sin esperar aprobación manual en
-   GitHub para cada cambio — el usuario quiere que esto se haga de forma autónoma,
-   no que se quede el PR esperando su clic.
-- Excepción: si el cambio es arriesgado, ambiguo, toca datos de examen/ponderaciones
-  no verificados, o afecta a algo con impacto grande (borrar contenido, cambiar
-  estructura de precios, etc.), preguntar antes de mergear.
+## Flujo de trabajo con git/PRs (preferencia explícita del usuario, actualizada 2026-12-15)
+Esta sección sustituye a la anterior ("mergear el PR a `main` sin esperar aprobación"),
+que ya no vale.
+1. Trabajar siempre en una rama de trabajo `claude/...` (la asigna el entorno o la crea
+   Claude a partir de `main`); no se commitea directo en `main`.
+2. Verificar antes de commitear: `node --test tests/*.test.mjs` y los `--check` de los
+   generadores (`scripts/build-*.mjs --check`) deben estar en verde. No dar nada por bueno
+   porque "ya se vio en la conversación": se vuelve a ejecutar.
+3. **Después de CADA commit, hacer `git push` a la rama de trabajo `claude/...`**
+   (`git push -u origin <rama>` la primera vez).
+4. **NUNCA hacer push a `main` ni mergear PRs: eso lo hace siempre el usuario.** Se puede
+   abrir un PR contra `main` si el usuario lo pide, pero no se mergea.
+5. Si algo es arriesgado, ambiguo, toca datos de examen/ponderaciones no verificados o
+   tiene impacto grande (borrar contenido, cambiar estructura de precios…), preguntar antes.
+6. Un commit sin subir se pierde si el contenedor de la sesión se reinicia (ya ocurrió el
+   2026-12-15): por eso el push tras cada commit no es opcional.
 
 ## Historial de sesiones
 (Cada sesión de Claude Code debe añadir aquí un resumen breve de qué se hizo,
@@ -638,3 +647,41 @@ para que la siguiente sesión no tenga que releer todo el proyecto.)
   (`data/examenes-refuerzo.json`; title/h1/meta en `examenes-seo.json`). Push de la rama autorizado por el
   usuario (rama `claude/miebau-seo-diagnostico-rjcyk2`, sin PR ni `main`). Pendiente de OK: `noindex` en
   `uam`, `uc3m`, `uoc` (0 impresiones, nunca rastreadas). El usuario subirá el PDF de ponderaciones de la UMU.
+- 2026-12-15: **Motor de cálculo y tabla UMU PAU 2027** (rama `claude/miebau-motor-pau-2027`, subida tras cada
+  commit; PR #35 ya mergeado por el usuario). **Lección de proceso**: un cambio de contenedor borró una rama
+  que solo existía en local (5 commits) y hubo que rehacerla: de ahí la regla de push tras cada commit.
+  Detalle en `docs/diagnostico-calculadora.md` (sección 6 prevalece) e `docs/inventario-2026-2027.csv`.
+  - **Año**: lo nuevo se etiqueta «PAU 2027 · admisión 2027-28». Las etiquetas «2026-2027» existentes
+    NO se han tocado (818 apariciones en 172 archivos; las tablas de Aragón/Cataluña/Valencia/Baleares son
+    del periodo real 2026-27: no cambiar su rótulo a ciegas).
+  - **Tabla UMU**: `data/ponderaciones-umu-2027-2028.json` (62 titulaciones x 26 materias; 199 x 0,1,
+    617 x 0,2, 1 celda dudosa «20»), estado `verificada` por decisión del usuario, generada por
+    `scripts/extraer-ponderaciones-umu-2027.py --check` (único script Python del repo; necesita
+    pdfplumber) a partir de `data/fuentes/um-est-modif-tabla-ponderac-pau-2027.pdf`. Cabeceras corregidas
+    con `nombre_original`; la celda «20» NO se corrige y deja su titulación no calculable.
+  - **ISEN**: la nota (*) del anexo solo dice «Centro adscrito, en Cartagena, consultar tasas»; no confirma
+    ponderaciones, así que las 3 titulaciones ISEN son no calculables (`data/mapeo-umu-manual.json`).
+  - **Resultado**: `scripts/build-entras-carrera.mjs --check` -> `data/entras-carrera.json`: **64 de 68
+    calculables** (4 sin cálculo: 3 ISEN + Gestión de Información). Un cruce aproximado nunca calcula.
+    `node scripts/ejemplo-entras-carrera.mjs`: 3 ejemplos con titulaciones y notas de corte reales.
+  - **Motor** `js/lib/nota-pau.mjs` (35 tests): acceso 0,6/0,4 con mínimos 4 y 5; admisión con las 2 mejores
+    materias >= 5; Lengua/Historia/1.ª lengua no ponderan y solo cuentan las PAU del año de la solicitud y las
+    2 anteriores (Reglamento UMU R-753/2025, arts. 7.3.1 y 8, citados en el código). Sin conectar a `/calculadora`.
+  - **Errores propios corregidos**: el recuento de celdas del anexo era 817, no 679 (región de análisis
+    incompleta); lo detectó la aserción del extractor y se contrastó con `pdftotext`.
+  - `/local-data/` (ignorada) debe recibir los exports de Search Console; los de diciembre no llegaron.
+
+- 2026-12-15 (cont.): **Motor conectado a la interfaz** (rama `claude/miebau-calculadora-entras`, push tras cada commit; sin tocar las etiquetas «2026-2027»).
+  - Motor: `calcularNotaFaseAcceso` (4 ejercicios, 2 decimales cada uno, media a 3 decimales, ≥4; RD 534/2024 arts. 12 y 14) y `calcularSubidaNecesaria` (la subida mínima en una materia ya introducida, de 0,01 en 0,01; si ninguna suma, propone la de mayor coeficiente).
+  - Lógica de interfaz sin DOM en `js/lib/entras-ui.mjs` (estado en URL con números a punto decimal, buscador, resultado, ranking de las 64 calculables por margen sobre la nota de corte; las de 2.º plazo/sin corte efectivo van aparte sin margen). DOM en `js/entras.js` (módulo ES) y `js/entras-ficha.js`.
+  - `/calculadora`: `scripts/build-calculadora.mjs` (`--check`) genera tres bloques entre marcadores: formulario, guía SEO estática con ejemplo resuelto calculado por el propio motor, y FAQ visible + JSON-LD FAQPage (7 preguntas, mismas fuentes). La calculadora anterior (CFGS, Mayores de 25, historial) se conserva plegada en `<details id="calculadora-clasica">`. Canonical sigue en `/calculadora`; los parámetros no se indexan.
+  - 68 fichas de notas de corte: bloque estático «Materias que ponderan…» (marcador `notas-corte-ponderan`) desde `data/entras-carrera.json` + mini calculadora; las 4 no calculables muestran «Ponderación pendiente de confirmar por la UMU» sin calcular. Las fichas siguen `noindex`.
+  - Analítica: `js/lib/track.mjs` envía por `gtag`/`dataLayer` solo `entras_calcular`, `entras_ver_ranking` y `entras_clic_ficha`, con parámetros categóricos (nunca notas ni titulaciones). GA4 solo se carga si se aceptan cookies (Cloudflare Web Analytics no admite eventos personalizados).
+  - **Test 20 de `ponderaciones.test.mjs`** ya no depende del estado de git (era una guardia de alcance de una tarea antigua): ahora comprueba que los archivos del módulo existen. La suite se ejecutó 3 veces seguidas con el árbol limpio: 162/162 siempre.
+  - Límite conocido: los enlaces del ranking a `/notas-de-corte/<slug>` los pinta JS y esas fichas son `noindex`, así que no aportan enlazado interno al SEO.
+- 2026-12-15 (cont. 2): **SEO de la rama de la calculadora, antes del merge** (mismos criterios del usuario).
+  - **Notas de corte**: la marca `noindex` de las 68 fichas NO era del piloto, sino la decisión de consolidación del 2026-11-15 (Lote 0: páginas casi duplicadas, 0 rastreo). Ahora `notaCorteNoindex()` (`scripts/indexacion.mjs`) deja indexables las **38 fichas de cupo General de primer plazo** (fuente oficial `verified`, curso 2025-2026) y mantiene en `noindex` las **30 de 2.º plazo / opción no prioritaria de FP** (anotaciones del PDF que cambian el sentido de la cifra; 2 valen 5,000 = sin corte efectivo). Lista en `docs/contenido-pendiente.md`. Sitemap 110 → 148 URLs.
+  - **Procedencia**: los 68 datos salen del PDF oficial de la UMU (curso 2025-2026) subido por el usuario el 2026-09-10; ese PDF NO está en el repo y `sourceUrl` es solo `https://www.um.es`. Pendiente: guardarlo en `data/fuentes/` con sha256.
+  - **«Nota de corte 2026»**: no se usa. El curso 2025-2026 corresponde a la admisión de 2025; rotularlo «2026» sería falso. Las fichas indican «curso 2025-2026» en title, meta y cuerpo.
+  - **Enlazado estático** (`scripts/notas-corte-ramas.mjs`, agrupación editorial por área de estudio, no dato oficial): las 68 fichas enlazadas en HTML crudo desde `/calculadora` y el hub (`curl`: 68 únicos en cada uno); cada ficha enlaza a 4 hermanas del área (2 anteriores y 2 siguientes por nota, circular: cada ficha recibe 4), a `/calculadora` y a `/ponderaciones`. Las de 2.º plazo se marcan «(2.º plazo)». `tests/notas-corte-enlazado.test.mjs`.
+  - **Canonical**: `/calculadora?…` mantiene canonical y `og:url` en `https://miebau.es/calculadora` (comprobado en navegador); el sitemap no tiene URLs con parámetros ni `.html` (test).

@@ -6,6 +6,8 @@
 
 **Qué pude verificar esta vez que antes no.** Desde este entorno ya se alcanzan `miebau.es`, `boe.es`, `ucm.es`, `upct.es` y `admision.upct.es`. **No** se alcanza `www.um.es` (sin respuesta), así que nada de lo que dice la web de la UMU se ha podido leer directamente; donde lo uso, la fuente es el portal de admisión del Distrito alojado por la UPCT y lo señalo como tal.
 
+> **Actualizado el 2026-12-15.** Las secciones 0-4 son el diagnóstico original. Las decisiones posteriores (anexo oficial de la UMU extraído, mapeo, motor de cálculo, esquema implementado y Search Console) están en la **sección 6**, que prevalece sobre lo anterior.
+
 ---
 
 ## 0. Resumen ejecutivo
@@ -401,3 +403,186 @@ Hasta que confirmes, no modifico código, datos ni sitemap.
 - Producción: `miebau.es` (sitemap, 113 URLs, `robots.txt`, variantes de redirección).
 - Repo (rama `claude/miebau-seo-diagnostico-rjcyk2`): `js/calculadora.js`, `data/*.json`, `scripts/build-nav-footer.mjs`, `tests/nav-footer.test.mjs`, `examenes/comunidad-de-madrid/*`.
 - Search Console: exports del 15-11-2026 (sin datos nuevos desde entonces).
+
+---
+
+## 6. Actualización del 2026-12-15 (decisiones del usuario y trabajo realizado)
+
+> Esta sección **sustituye** a la que redacté antes en la rama `claude/miebau-motor-pau-2027`: aquella rama no se había subido y se perdió con el cambio de contenedor. Todo lo de abajo se ha rehecho y **vuelto a verificar** (no se dio nada por bueno por constar en la conversación). Un dato de aquella versión estaba mal y se corrige aquí (ver 6.2).
+
+### 6.1 Git
+
+- El **PR #35** ya está mergeado en `main` (`94ab1f3`).
+- Rama de trabajo: **`claude/miebau-motor-pau-2027`**, creada desde `main` y subida tras cada commit. Nueva regla en `CLAUDE.md`: push tras cada commit a la rama `claude/...`; **nunca** push a `main` ni merges. Esa sección sustituyó a la antigua regla de mergear PRs de forma autónoma.
+- Verificación en cada paso: `node --test tests/*.test.mjs` (158/158 con el árbol limpio) y los `--check` de los 6 generadores de Node más el del extractor.
+
+### 6.2 Anexo oficial de la UMU, ya extraído
+
+Archivo: `data/ponderaciones-umu-2027-2028.json` (estado **verificada**, por decisión del usuario), generado por `scripts/extraer-ponderaciones-umu-2027.py --check`.
+
+- **Fuente dentro del JSON:** URL del PDF, SHA-256 (`36bc2ac1…f045`), Consejo de Gobierno de **25-09-2026**, certificado firmado el **29-09-2026** (VºBº del Rector, 30-09-2026), notas al pie literales y la salvedad de que el acta figuraba como pendiente de aprobación.
+- **62 titulaciones × 26 materias.** Celdas con valor: **199 de 0,1 + 617 de 0,2 + 1 dudosa = 817**.
+  - **Corrección de un dato mío:** en la versión perdida del informe decía «679 celdas». Estaba mal: salió de una región de análisis que dejaba fuera las 10 primeras filas. El extractor aborta si el recuento no es 199/617/1, y lo he contrastado con un método independiente (`pdftotext`: 199 / 617 / un «20» aislado).
+- **Cabeceras corregidas** (con `nombre_original` conservado): «ARTES ESCÉNICAS» → Artes Escénicas II; «EMPRESA Y DISEÑO DE MODELO DE NEGOCIO» → Empresa y Diseño de Modelos de Negocio; «MATEMÁTICAS APLICSADA A LAS CIENCIAS SOCIALES II» → Matemáticas Aplicadas a las Ciencias Sociales II; «MATEMÁTCAS II» → Matemáticas II; «DIBUJO ARTÍSTICO II II» → Dibujo Artístico II. En «Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II» la copia superior está truncada y se conserva aparte; «2º IDIOMA» se mantiene como «2º idioma».
+- **Celda «20» sin corregir:** Gestión de Información y Contenidos Digitales × Dibujo Técnico II. Queda marcada `dudosa` (color de celda 0,2), fuera de los coeficientes, y esa titulación es **no calculable** hasta que la confirmes.
+- **Fila de Enfermería:** facultad y titulación aparecían solapadas en el PDF; se separaron y queda anotado.
+
+### 6.3 Nota del asterisco (*) y las 3 titulaciones ISEN
+
+Pediste citar la nota del asterisco de la fila «Educación / ISEN». Texto **literal** del PDF (página 2, pie del anexo):
+
+> **(\*) Centro adscrito, en Cartagena, consultar tasas**
+> (\*\*) Centro adscrito, en Murcia, consultar tasas
+
+**Conclusión:** la nota solo identifica ISEN como centro adscrito en Cartagena y remite a las tasas; **no dice que ISEN use esas ponderaciones**. Según tu criterio, las 3 titulaciones ISEN quedan **no calculables** (`data/mapeo-umu-manual.json`, sección `noCalculables`, con la cita):
+
+| Notas de corte | Fila del anexo (compartida UMU / ISEN) |
+|---|---|
+| Grado en Educación Infantil ISEN | Educación Infantil |
+| Grado en Educación Primaria ISEN | Educación Primaria |
+| Doble Grado en Educación Infantil y Educación Primaria ISEN | DTIE Educación Infantil + Educación Primaria |
+
+Por eso el resultado es **64 de 68 calculables, no 67**. Si la UMU confirma que ISEN aplica la misma tabla, bastará mover esas 3 entradas de `noCalculables` a `entradas` y regenerar.
+
+### 6.4 Cruce con las 68 notas de corte y mapeo
+
+| Resultado | Titulaciones |
+|---|---:|
+| Cruce exacto | 62 |
+| Cruce manual (aprobado por ti) | 3 |
+| Aproximado, sin confirmar (ISEN) | 3 |
+| **Calculables** | **64** |
+
+Mapeo manual aprobado: Criminología y Seguridad ↔ «DTIE Seguridad + Criminología» (orden inverso); Ciencias Políticas ↔ «Ciencia Política, Gobierno y Administración Pública» (singular/plural); Ciencia e Ingeniería de Datos ↔ «Ciencias e Ingeniería de Datos (UMU+UPCT)» (plural y sufijo). Las 4 que quedan sin cálculo: las 3 de ISEN y Gestión de Información (celda dudosa). Notas de corte comparables (primer plazo, con corte efectivo): 38 de 68; las 30 de «2º plazo» se pueden calcular pero no comparar con la nota ordinaria.
+
+<details><summary>Tabla completa de las 68 titulaciones</summary>
+
+| Titulación | Cupo | Nota de corte | Fila del anexo | Cruce | Calculable |
+|---|---|---:|---|---|---|
+| Doble Grado en Administración y Dirección de Empresas y Derecho | General | 10,594 | DTIE ADE+Derecho | exacto | sí |
+| Doble Grado en Ciencias de la Actividad Física y del Deporte y Nutrición Humana y Dietética | General | 9,96 | DTIE CC. Act. Física y del Deporte + Nutr. Hum. y Dietética | exacto | sí |
+| Doble Grado en Criminología y Seguridad | General | 7,985 | DTIE Seguridad + Criminología | manual (aprobado) | sí |
+| Doble Grado en Educación Infantil y Educación Primaria ISEN | 2º plazo | 7,89 | DTIE Educación Infantil + Educación Primaria | aproximado (no confirmado) | NO: CRUCE_APROXIMADO_SIN_CONFIRMAR, EXCLUIDA_POR_DECISION_EN_EL_MAPEO |
+| Doble Grado en Educación Infantil y Educación Primaria | General | 10,35 | DTIE Educación Infantil + Educación Primaria | exacto | sí |
+| Doble Grado en Educación Primaria y Ciencias de la Actividad Física y del Deporte | General | 10,2 | DTIE Educ. Primaria + CC. Actividad Física y del Deporte | exacto | sí |
+| Doble Grado en Matemáticas e Ingeniería Informática | General | 9,924 | DTIE Matemáticas + Ingeniería Informática | exacto | sí |
+| Doble Grado en Matemáticas y Física | General | 12,802 | DTIE Matemáticas + Física | exacto | sí |
+| Doble Grado en Química e Ingeniería Química | General | 10,758 | DTIE Química + Ingeniería Química | exacto | sí |
+| Grado en Administración y Dirección de Empresas | 2º plazo | 5,474 | Administración y Dirección de Empresas | exacto | sí |
+| Grado en Bellas Artes | 2º plazo | 6,413 | Bellas Artes | exacto | sí |
+| Grado en Biología | General | 9,056 | Biología | exacto | sí |
+| Grado en Bioquímica | General | 9,51 | Bioquímica | exacto | sí |
+| Grado en Biotecnología | General | 11,232 | Biotecnología | exacto | sí |
+| Grado en Ciencia e Ingeniería de Datos | General | 12,074 | Ciencias e Ingeniería de Datos (UMU+UPCT) | manual (aprobado) | sí |
+| Grado en Ciencia y Tecnología de los Alimentos | 2º plazo | 7,38 | Ciencia y Tecnología de los Alimentos | exacto | sí |
+| Grado en Ciencia y Tecnología Geográficas | 2º plazo + FP | 5 | Ciencia y Tecnología Geográficas | exacto | sí |
+| Grado en Ciencias Ambientales | 2º plazo + FP | 6,86 | Ciencias Ambientales | exacto | sí |
+| Grado en Ciencias de la Actividad Física y del Deporte | General | 9,301 | CC. de la Actividad Física y del Deporte | exacto | sí |
+| Grado en Ciencias Políticas, Gobierno y Administración Pública | 2º plazo | 5,394 | Ciencia Política, Gobierno y Administración Pública | manual (aprobado) | sí |
+| Grado en Comunicación Audiovisual | General | 6,77 | Comunicación Audiovisual | exacto | sí |
+| Grado en Criminología | General | 9,634 | Criminología | exacto | sí |
+| Grado en Derecho | General | 8,489 | Derecho | exacto | sí |
+| Grado en Economía | 2º plazo | 9,012 | Economía | exacto | sí |
+| Grado en Educación Infantil ISEN | 2º plazo | 5,893 | Educación Infantil | aproximado (no confirmado) | NO: CRUCE_APROXIMADO_SIN_CONFIRMAR, EXCLUIDA_POR_DECISION_EN_EL_MAPEO |
+| Grado en Educación Infantil | General | 9,592 | Educación Infantil | exacto | sí |
+| Grado en Educación Primaria ISEN | 2º plazo | 5,052 | Educación Primaria | aproximado (no confirmado) | NO: CRUCE_APROXIMADO_SIN_CONFIRMAR, EXCLUIDA_POR_DECISION_EN_EL_MAPEO |
+| Grado en Educación Primaria | General | 9,77 | Educación Primaria | exacto | sí |
+| Grado en Educación Social | 2º plazo | 5,486 | Educación Social | exacto | sí |
+| Grado en Enfermería (Cartagena) | General | 11,75 | Enfermería | exacto (fila compartida) | sí |
+| Grado en Enfermería (Lorca) | General | 11,615 | Enfermería | exacto (fila compartida) | sí |
+| Grado en Enfermería (Murcia) | General | 11,989 | Enfermería | exacto (fila compartida) | sí |
+| Grado en Estudios de Comunicación y Medios | 2º plazo | 7,284 | Estudios de Comunicación y Medios | exacto | sí |
+| Grado en Estudios Franceses | 2º plazo | 5,572 | Estudios Franceses | exacto | sí |
+| Grado en Estudios Ingleses | 2º plazo | 5,738 | Estudios Ingleses | exacto | sí |
+| Grado en Farmacia | General | 10,927 | Farmacia | exacto | sí |
+| Grado en Filología Clásica | 2º plazo | 7,557 | Filología Clásica | exacto | sí |
+| Grado en Filosofía | 2º plazo | 5,386 | Filosofía | exacto | sí |
+| Grado en Física | General | 11,569 | Física | exacto | sí |
+| Grado en Fisioterapia | General | 10,474 | Fisioterapia | exacto | sí |
+| Grado en Gestión de Información y Contenidos Digitales | 2º plazo | 6 | Gestión de Información y Contenidos Digitales | exacto | NO: CELDA_DUDOSA_EN_LA_FILA |
+| Grado en Historia del Arte | 2º plazo | 6,413 | Hª del Arte | exacto | sí |
+| Grado en Historia | 2º plazo | 5,25 | Historia | exacto | sí |
+| Grado en Ingeniería en Informática | General | 8,157 | Ingeniería Informática | exacto | sí |
+| Grado en Ingeniería Química | General | 6,77 | Ingeniería Química | exacto | sí |
+| Grado en Lengua y Literatura Españolas | General | 5,93 | Lengua y Literatura Españolas | exacto | sí |
+| Grado en Logopedia | General | 6,372 | Logopedia | exacto | sí |
+| Grado en Marketing | General | 8,436 | Marketing | exacto | sí |
+| Grado en Matemáticas | General | 11,618 | Matemáticas | exacto | sí |
+| Grado en Medicina | General | 12,965 | Medicina | exacto | sí |
+| Grado en Nutrición Humana y Dietética (Lorca) | 2º plazo | 7,324 | Nutrición Humana y Dietética | exacto | sí |
+| Grado en Odontología | General | 12,548 | Odontología | exacto | sí |
+| Grado en Óptica y Optometría | 2º plazo | 5,458 | Óptica y Optometría | exacto | sí |
+| Grado en Pedagogía | General | 5,618 | Pedagogía | exacto | sí |
+| Grado en Periodismo | 2º plazo | 6,268 | Periodismo | exacto | sí |
+| Grado en Psicología | General | 8,685 | Psicología | exacto | sí |
+| Grado en Publicidad y Relaciones Públicas | General | 7,07 | Publicidad y Relaciones Públicas | exacto | sí |
+| Grado en Química | General | 7,068 | Química | exacto | sí |
+| Grado en Relaciones Internacionales | 2º plazo | 5,026 | Relaciones Internacionales | exacto | sí |
+| Grado en Relaciones Laborales y Recursos Humanos | 2º plazo | 5,456 | Relaciones Laborales y RRHH | exacto | sí |
+| Grado en Seguridad | 2º plazo + FP | 5 | Seguridad | exacto | sí |
+| Grado en Sociología | 2º plazo + FP | 9,2 | Sociología | exacto | sí |
+| Grado en Terapia Ocupacional | 2º plazo | 5,901 | Terapia ocupacional | exacto | sí |
+| Grado en Trabajo Social | 2º plazo + FP | 7,43 | Trabajo Social | exacto | sí |
+| Grado en Traducción e Interpretación (Lengua B Francés) | 2º plazo | 6,643 | Traducción e Interpretación (Francés / Inglés) | exacto (fila compartida) | sí |
+| Grado en Traducción e Interpretación (Lengua B Inglés) | General | 9,742 | Traducción e Interpretación (Francés / Inglés) | exacto (fila compartida) | sí |
+| Grado en Turismo (Murcia) | 2º plazo | 5,756 | Turismo | exacto | sí |
+| Grado en Veterinaria | General | 11,34 | Veterinaria | exacto | sí |
+
+</details>
+
+### 6.5 Las dudas de la UMU (sección 3.3), con el Reglamento R-753/2025
+
+| # | Duda | Estado |
+|---|---|---|
+| 1 | Materias candidatas | **Resuelta.** Solo ponderan las materias de la tabla (art. 8 + acuerdo del Consejo de Gobierno). Lengua, Historia y la primera lengua extranjera no figuran: el motor las descarta además de forma explícita (`NO_PONDERA_POR_REGLAMENTO`, con cita de los arts. 7.3.1 y 8) |
+| 2 | Misma convocatoria | Sin efecto en el motor (recibe notas por materia) |
+| 3 | Coeficientes y tope | El anexo solo trae 0,1 y 0,2 (salvo la celda «20»). El tope de 14 sigue sin figurar en ninguna norma: es 10 + 2·(10·0,2). Celda en blanco = no pondera (interpretación coherente con «materias susceptibles de ponderar») |
+| 4 | Curso aplicable | Decidido: «PAU 2027 · admisión 2027-28». Pendiente la aprobación del acta |
+| 5 | Redondeo | 3 decimales en los 3 pasos que nombra el BOE (arts. 14.2, 15.1, 22.3) |
+| 6 | Cupos y plazos | Reglamento UMU art. 3 (cupo general + 4 reservas) y art. 6 (2 plazos; el 2.º solo cupo general). Falta la nota ordinaria de 1.er plazo de los 30 grados de «2º plazo» |
+| 7 | Nota 5,000 | Sin resolver (2 grados); el generador los marca como no comparables |
+| 8 | Religión | Aviso como constante en la librería; **no** en `/calculadora` (no se toca la interfaz) |
+| 9 | 2.ª lengua / máximo de materias | «2º idioma» sí es columna de la tabla; el motor suma como máximo 2 materias |
+| 10 | Dobles grados e ISEN | Dobles: filas propias («DTIE»). ISEN: no calculable (6.3) |
+| 11 | Vigencia de las notas | **Implementada** (art. 7.3.1): cuentan las PAU del año de la solicitud y las dos anteriores (`PAU_FUERA_DE_VIGENCIA`) |
+
+### 6.6 Search Console: estado y lista de URLs
+
+**Los 3 exports de diciembre no han llegado a esta sesión**: no están entre las subidas ni en `local-data/` (que era una carpeta ignorada del contenedor anterior y se perdió; la he vuelto a crear vacía). Solo dispongo de los exports del 15-11 (guardados en `local-data/gsc-2026-11-15/`, sin commitear). Por eso **esta sección no se puede rehacer con la lista real** de «Descubierta»; lo que sigue es una estimación y se sustituirá cuando lleguen.
+
+- **Cifras que me diste (hasta el 12-12-2026):** 56 indexadas · 65 sin indexar · 55 «Descubierta: actualmente sin indexar». No las he podido verificar.
+- **Estimación de las 55:** de las 110 URLs del sitemap actual, **52** estaban en «Descubierta» el 15-nov: 29 fichas de Madrid, 14 fichas de ponderaciones públicas con datos, 6 páginas institucionales y 3 de Murcia. Es una cifra cercana a 55, no la lista real.
+- **Lo que ya está enlazado** (calculado ahora sobre los HTML): `/calculadora` y `/notas-de-corte` ya enlazan a `/ponderaciones` (150 enlaces de cuerpo entrantes); la portada enlaza a 6 fichas de Madrid (Historia del Arte, Matemáticas II, Historia de España, Química, Lengua e Inglés) y a 8 de Murcia.
+- **Los enlaces entrantes no han bastado:** las fichas de Madrid tienen 33-35 enlaces de cuerpo entrantes y aun así estaban sin rastrear en noviembre. Ayudan más los enlaces contextuales desde páginas que Google visita a menudo y la solicitud de indexación manual.
+
+**Qué enlazar primero** (por los huecos reales de enlazado y el contenido propio, no por volumen):
+
+| Prioridad | URLs (enlaces de cuerpo entrantes hoy) | Desde dónde |
+|---|---|---|
+| 1 | Madrid, troncales aún no enlazadas desde la portada: `matematicas-aplicadas-a-las-ciencias-sociales-ii` (34), `fisica` (34), `economia-de-la-empresa` (34), `filosofia` (34), `geografia` (34) | Bloque «Empieza por aquí» de la portada e índice `/examenes/comunidad-de-madrid` |
+| 2 | Murcia: `matematicas-aplicadas-a-las-ciencias-sociales-ii` (32), `griego-ii` (32) y `quimica` (33; ya está en la portada) | Índice `/examenes/region-de-murcia` y párrafo «Asignaturas relacionadas» de las fichas reforzadas |
+| 3 | Fichas públicas de ponderaciones con datos más débiles: `uib` (**1**) y `unizar` (**2**); el resto tiene 9-12 | Bloque «universidades con datos verificados» al inicio del directorio de `/ponderaciones` |
+| 4 | `/sobre-nosotros` (**0**), `/guias` (1), `/precios` (1), `/contacto` (2) | Sin prioridad SEO; `/politica-privacidad` (67) ya está bien enlazada y conviene que se rastree por AdSense |
+
+Para la solicitud de indexación manual (cuota limitada) sugiero empezar por las **5 de prioridad 1**, las **3 de prioridad 2** y `/ponderaciones`.
+
+### 6.7 «2026-2027»: dónde aparece (sin tocar)
+
+**818 apariciones en 172 archivos**; detalle por línea en `docs/inventario-2026-2027.csv` (archivo, línea, categoría, decisión propuesta). Resumen: 296 en fichas de ponderaciones **sin datos** (cambiar), 176 en fichas **con datos** 2026-27 (matizar: es el periodo real), 121 en fichas e introducciones de examen (cambiar vía generador/datos), 64 de dato fuente (mantener), 35 de código, 14 de tests, 12 de páginas de nivel superior y 100 de documentación (no tocar). No se ha cambiado ninguna etiqueta ni la interfaz de `/calculadora`.
+
+### 6.8 Lo implementado
+
+| Pieza | Dónde | Verificación |
+|---|---|---|
+| Motor de cálculo | `js/lib/nota-pau.mjs` | 35 tests; reglas del Reglamento UMU citadas en el código (arts. 7.3.1 y 8) |
+| Comparación con la nota de corte | `clasificarFrenteANotaCorte` | por encima / cerca (< 0,5) / por debajo / no comparable; nunca dice «entras» |
+| Extractor del anexo | `scripts/extraer-ponderaciones-umu-2027.py` | `--check`; 9 tests de integridad (62 × 26; 0,1/0,2/vacío salvo la celda dudosa) |
+| Cruce y esquema | `scripts/build-entras-carrera.mjs` → `data/entras-carrera.json` | `--check`; 20 tests; **64 de 68 calculables** |
+| Ejemplos | `node scripts/ejemplo-nota-pau.mjs` (hipotético) y `node scripts/ejemplo-entras-carrera.mjs` (titulaciones y notas de corte reales) | los 3 ejemplos reales se comprueban en un test |
+
+### 6.9 Qué necesito de ti
+
+1. Confirmar la celda **«20»** (¿es «0,2»?) para desbloquear Gestión de Información.
+2. Confirmar con la UMU si **ISEN** usa la tabla de la fila compartida (pasaría de 64 a 67 calculables).
+3. Volver a subir los **exports de Search Console de diciembre** para rehacer 6.6 con la lista real.
+4. Cuándo hacer el **commit de etiquetas «2026-2027»** y cuándo **conectar la interfaz** de `/calculadora`.

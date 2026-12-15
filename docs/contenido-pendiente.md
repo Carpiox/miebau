@@ -26,3 +26,42 @@ Datos que **no se han escrito** porque no están verificados en el proyecto. Des
 ## Decisiones que quedan abiertas
 - **uam, uc3m y uoc** pasaron a `noindex` el 2026-11-15 (0 impresiones, nunca rastreadas). Se reabren cuando tengan tabla oficial propia verificada (quitar el id de `PONDERACIONES_NOINDEX_PARCIALES`).
 - **Cifra de ponderaciones en noindex: 49, no 51.** El "51" salía de un fallo de aritmética de mi plan (sumé 15 pendientes cuando son 14 públicas + 1 privada). Hechos: 82 fichas − 16 ya indexadas − 14 verificadas − 3 parciales = 49.
+
+## Notas de corte que siguen en noindex (2026-12-15)
+
+Las 38 fichas de cupo General de primer plazo están indexables y en el sitemap. Estas 30 siguen en `noindex` porque en el PDF oficial de la UMU (curso 2025-2026) su cifra lleva anotaciones que cambian su significado (`(S)` segundo plazo, `(NP)` opción no prioritaria de FP). Dos de ellas tienen valor 5,000 (sin corte efectivo). Para publicarlas hay que confirmar con el usuario cómo etiquetarlas; la regla está en `notaCorteNoindex` de `scripts/indexacion.mjs`.
+
+| Ficha | Cupo | Nota |
+|---|---|---|
+| grado-en-administracion-y-direccion-de-empresas-um | General (2º plazo) | 5,474 |
+| grado-en-bellas-artes-um | General (2º plazo) | 6,413 |
+| grado-en-ciencias-politicas-gobierno-y-administracion-publica-um | General (2º plazo) | 5,394 |
+| grado-en-ciencia-y-tecnologia-de-los-alimentos-um | General (2º plazo) | 7,38 |
+| grado-en-ciencia-y-tecnologia-geograficas-um | General (2º plazo, opción no prioritaria de FP) | 5 |
+| grado-en-ciencias-ambientales-um | General (2º plazo, opción no prioritaria de FP) | 6,86 |
+| grado-en-economia-um | General (2º plazo) | 9,012 |
+| grado-en-educacion-infantil-isen-um | General (2º plazo) | 5,893 |
+| grado-en-educacion-primaria-isen-um | General (2º plazo) | 5,052 |
+| grado-en-educacion-social-um | General (2º plazo) | 5,486 |
+| grado-en-estudios-de-comunicacion-y-medios-um | General (2º plazo) | 7,284 |
+| grado-en-estudios-franceses-um | General (2º plazo) | 5,572 |
+| grado-en-estudios-ingleses-um | General (2º plazo) | 5,738 |
+| grado-en-filologia-clasica-um | General (2º plazo) | 7,557 |
+| grado-en-filosofia-um | General (2º plazo) | 5,386 |
+| grado-en-gestion-de-informacion-y-contenidos-digitales-um | General (2º plazo) | 6 |
+| grado-en-historia-um | General (2º plazo) | 5,25 |
+| grado-en-historia-del-arte-um | General (2º plazo) | 6,413 |
+| grado-en-nutricion-humana-y-dietetica-lorca-um | General (2º plazo) | 7,324 |
+| grado-en-optica-y-optometria-um | General (2º plazo) | 5,458 |
+| grado-en-periodismo-um | General (2º plazo) | 6,268 |
+| grado-en-relaciones-internacionales-um | General (2º plazo) | 5,026 |
+| grado-en-relaciones-laborales-y-recursos-humanos-um | General (2º plazo) | 5,456 |
+| grado-en-seguridad-um | General (2º plazo, opción no prioritaria de FP) | 5 |
+| grado-en-sociologia-um | General (2º plazo, opción no prioritaria de FP) | 9,2 |
+| grado-en-terapia-ocupacional-um | General (2º plazo) | 5,901 |
+| grado-en-trabajo-social-um | General (2º plazo, opción no prioritaria de FP) | 7,43 |
+| grado-en-traduccion-e-interpretacion-lengua-b-frances-um | General (2º plazo) | 6,643 |
+| grado-en-turismo-murcia-um | General (2º plazo) | 5,756 |
+| doble-grado-en-educacion-infantil-y-educacion-primaria-isen-um | General (2º plazo) | 7,89 |
+
+Procedencia de los 68 datos: PDF oficial de la UMU «Notas de corte estudios de grado, curso 2025-2026», subido por el usuario el 2026-09-10 (no está en el repo y `sourceUrl` es solo el dominio `https://www.um.es`). Pendiente: guardar el PDF en `data/fuentes/` con su sha256, como se hizo con la tabla de ponderaciones.

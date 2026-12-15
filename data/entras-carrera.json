@@ -1,0 +1,6175 @@
+{
+  "schemaVersion": 1,
+  "etiquetaCurso": "PAU 2027 · admisión 2027-28",
+  "generado": "2026-09-10",
+  "origen": {
+    "notasCorte": {
+      "archivo": "data/notas-corte-2026.json",
+      "curso": "2025-2026",
+      "sourceIds": [
+        "um-notas-corte-2025-2026"
+      ]
+    },
+    "ponderaciones": {
+      "archivo": "data/ponderaciones-umu-2027-2028.json",
+      "curso": "2027-2028",
+      "estado": "verificada",
+      "fuente": "umu-cg-2026-09-25-tabla-pau-2027",
+      "sha256": "36bc2ac1863eae351f7771b2ff8a9999495b220336ebcf729d2f588facb4f045"
+    },
+    "mapeo": {
+      "archivo": "data/mapeo-umu-manual.json",
+      "entradas": 3,
+      "noCalculables": 3
+    }
+  },
+  "reglas": {
+    "acceso": {
+      "pesoBachillerato": 0.6,
+      "pesoPrueba": 0.4,
+      "minimoPrueba": 4,
+      "minimoAcceso": 5,
+      "decimales": 3,
+      "fuente": "RD 534/2024 arts. 14-15 (BOE-A-2024-11858)"
+    },
+    "admision": {
+      "distrito": "murcia",
+      "maxMaterias": 2,
+      "minimoMateria": 5,
+      "coeficientesPermitidos": [
+        0.1,
+        0.2
+      ],
+      "tope": 14,
+      "vigenciaAnios": 2,
+      "rolesNoPonderables": [
+        "lengua",
+        "historia",
+        "primera-lengua-extranjera"
+      ],
+      "fuentes": [
+        "RD 534/2024 art. 22 (BOE-A-2024-11858)",
+        "Reglamento UMU R-753/2025, arts. 7.3.1 y 8 (BORM nº 129, 06-06-2025)",
+        "Distrito Único de la Región de Murcia: admision.upct.es (Pruebas de Acceso)",
+        "UMU, certificado del Consejo de Gobierno de 25-09-2026 (tabla PAU 2027; acta pendiente de aprobación)"
+      ],
+      "pendientesDeVerificar": [
+        "Texto del acuerdo del Consejo de Gobierno: valor de las materias no listadas y coeficientes permitidos.",
+        "Restricción de materias elegibles según origen (modalidad/voluntaria)."
+      ]
+    }
+  },
+  "universidades": [
+    {
+      "id": "umu",
+      "nombre": "Universidad de Murcia",
+      "comunidad": "Región de Murcia"
+    }
+  ],
+  "materias": [
+    {
+      "id": "2-idioma",
+      "nombre": "2º idioma"
+    },
+    {
+      "id": "artes-escenicas-ii",
+      "nombre": "Artes Escénicas II"
+    },
+    {
+      "id": "fundamentos-artisticos",
+      "nombre": "Fundamentos Artísticos"
+    },
+    {
+      "id": "diseno",
+      "nombre": "Diseño"
+    },
+    {
+      "id": "historia-del-arte",
+      "nombre": "Historia del Arte"
+    },
+    {
+      "id": "griego-ii",
+      "nombre": "Griego II"
+    },
+    {
+      "id": "latin-ii",
+      "nombre": "Latín II"
+    },
+    {
+      "id": "geografia",
+      "nombre": "Geografía"
+    },
+    {
+      "id": "empresa-y-diseno-de-modelos-de-negocio",
+      "nombre": "Empresa y Diseño de Modelos de Negocio"
+    },
+    {
+      "id": "matematicas-aplicadas-a-las-ciencias-sociales-ii",
+      "nombre": "Matemáticas Aplicadas a las Ciencias Sociales II"
+    },
+    {
+      "id": "matematicas-ii",
+      "nombre": "Matemáticas II"
+    },
+    {
+      "id": "fisica",
+      "nombre": "Física"
+    },
+    {
+      "id": "geologia-y-ciencias-ambientales",
+      "nombre": "Geología y Ciencias Ambientales"
+    },
+    {
+      "id": "biologia",
+      "nombre": "Biología"
+    },
+    {
+      "id": "quimica",
+      "nombre": "Química"
+    },
+    {
+      "id": "dibujo-tecnico-ii",
+      "nombre": "Dibujo Técnico II"
+    },
+    {
+      "id": "ciencias-generales",
+      "nombre": "Ciencias Generales"
+    },
+    {
+      "id": "tecnologia-e-ingenieria-ii",
+      "nombre": "Tecnología e Ingeniería II"
+    },
+    {
+      "id": "dibujo-artistico-ii",
+      "nombre": "Dibujo Artístico II"
+    },
+    {
+      "id": "dibujo-tecnico-aplicado-a-las-artes-plasticas-y-al-diseno-ii",
+      "nombre": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II"
+    },
+    {
+      "id": "tecnicas-de-expresion-grafico-plastica",
+      "nombre": "Técnicas de Expresión Gráfico-Plástica"
+    },
+    {
+      "id": "coro-y-tecnica-vocal-ii",
+      "nombre": "Coro y Técnica Vocal II"
+    },
+    {
+      "id": "analisis-musical-ii",
+      "nombre": "Análisis Musical II"
+    },
+    {
+      "id": "historia-de-la-musica-y-de-la-danza",
+      "nombre": "Historia de la Música y de la Danza"
+    },
+    {
+      "id": "literatura-dramatica",
+      "nombre": "Literatura Dramática"
+    },
+    {
+      "id": "movimientos-culturales-y-artisticos",
+      "nombre": "Movimientos Culturales y Artísticos"
+    }
+  ],
+  "titulaciones": [
+    {
+      "id": "umu:doble-grado-en-administracion-y-direccion-de-empresas-y-derecho-um",
+      "slug": "doble-grado-en-administracion-y-direccion-de-empresas-y-derecho-um",
+      "nombre": "Doble Grado en Administración y Dirección de Empresas y Derecho",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "doble-grado",
+      "notaCorte": {
+        "valor": 10.594,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "DTIE ADE+Derecho",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.1
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "administracion direccion empresas derecho",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:doble-grado-en-ciencias-de-la-actividad-fisica-y-del-deporte-y-nutricion-humana-y-dietetica-um",
+      "slug": "doble-grado-en-ciencias-de-la-actividad-fisica-y-del-deporte-y-nutricion-humana-y-dietetica-um",
+      "nombre": "Doble Grado en Ciencias de la Actividad Física y del Deporte y Nutrición Humana y Dietética",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "doble-grado",
+      "notaCorte": {
+        "valor": 9.96,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "DTIE CC. Act. Física y del Deporte + Nutr. Hum. y Dietética",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Coro y Técnica Vocal II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Análisis Musical II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia de la Música y de la Danza",
+            "coef": 0.2
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "ciencias actividad fisica deporte nutricion humana dietetica",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:doble-grado-en-criminologia-y-seguridad-um",
+      "slug": "doble-grado-en-criminologia-y-seguridad-um",
+      "nombre": "Doble Grado en Criminología y Seguridad",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "doble-grado",
+      "notaCorte": {
+        "valor": 7.985,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "DTIE Seguridad + Criminología",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.1
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "manual",
+        "claveNormalizada": "criminologia seguridad",
+        "filaCompartida": false,
+        "candidatos": [],
+        "motivoMapeo": "Mismo doble grado con las dos titulaciones en orden inverso y el prefijo «DTIE»."
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:doble-grado-en-educacion-infantil-y-educacion-primaria-isen-um",
+      "slug": "doble-grado-en-educacion-infantil-y-educacion-primaria-isen-um",
+      "nombre": "Doble Grado en Educación Infantil y Educación Primaria ISEN",
+      "universidad": "umu",
+      "campus": null,
+      "centro": "ISEN",
+      "tipo": "doble-grado",
+      "notaCorte": {
+        "valor": 7.89,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "pendiente",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": null,
+        "coeficientes": [],
+        "dudosas": [],
+        "sourceId": null
+      },
+      "cruce": {
+        "metodo": "aproximado",
+        "claveNormalizada": "educacion infantil educacion primaria isen",
+        "filaCompartida": false,
+        "candidatos": [
+          {
+            "nombre": "DTIE Educación Infantil + Educación Primaria",
+            "similitud": 0.8
+          }
+        ]
+      },
+      "calculable": false,
+      "motivosNoCalculable": [
+        "CRUCE_APROXIMADO_SIN_CONFIRMAR",
+        "EXCLUIDA_POR_DECISION_EN_EL_MAPEO"
+      ],
+      "decision": {
+        "tipo": "no_calculable",
+        "filaAnexo": "DTIE Educación Infantil + Educación Primaria (Educación / ISEN (*))",
+        "motivo": "ISEN es un centro adscrito y el anexo no confirma que use las ponderaciones de la fila compartida.",
+        "cita": "(*) Centro adscrito, en Cartagena, consultar tasas",
+        "citaFuente": "Anexo del certificado UMU (Consejo de Gobierno 25-09-2026), página 2, nota al pie"
+      }
+    },
+    {
+      "id": "umu:doble-grado-en-educacion-infantil-y-educacion-primaria-um",
+      "slug": "doble-grado-en-educacion-infantil-y-educacion-primaria-um",
+      "nombre": "Doble Grado en Educación Infantil y Educación Primaria",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "doble-grado",
+      "notaCorte": {
+        "valor": 10.35,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "DTIE Educación Infantil + Educación Primaria",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Coro y Técnica Vocal II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Análisis Musical II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia de la Música y de la Danza",
+            "coef": 0.2
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "educacion infantil educacion primaria",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:doble-grado-en-educacion-primaria-y-ciencias-de-la-actividad-fisica-y-del-deporte-um",
+      "slug": "doble-grado-en-educacion-primaria-y-ciencias-de-la-actividad-fisica-y-del-deporte-um",
+      "nombre": "Doble Grado en Educación Primaria y Ciencias de la Actividad Física y del Deporte",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "doble-grado",
+      "notaCorte": {
+        "valor": 10.2,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "DTIE Educ. Primaria + CC. Actividad Física y del Deporte",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Coro y Técnica Vocal II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Análisis Musical II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia de la Música y de la Danza",
+            "coef": 0.2
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "educacion primaria ciencias actividad fisica deporte",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:doble-grado-en-matematicas-e-ingenieria-informatica-um",
+      "slug": "doble-grado-en-matematicas-e-ingenieria-informatica-um",
+      "nombre": "Doble Grado en Matemáticas e Ingeniería Informática",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "doble-grado",
+      "notaCorte": {
+        "valor": 9.924,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "DTIE Matemáticas + Ingeniería Informática",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.1
+          },
+          {
+            "materia": "Química",
+            "coef": 0.1
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "matematicas ingenieria informatica",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:doble-grado-en-matematicas-y-fisica-um",
+      "slug": "doble-grado-en-matematicas-y-fisica-um",
+      "nombre": "Doble Grado en Matemáticas y Física",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "doble-grado",
+      "notaCorte": {
+        "valor": 12.802,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "DTIE Matemáticas + Física",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "matematicas fisica",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:doble-grado-en-quimica-e-ingenieria-quimica-um",
+      "slug": "doble-grado-en-quimica-e-ingenieria-quimica-um",
+      "nombre": "Doble Grado en Química e Ingeniería Química",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "doble-grado",
+      "notaCorte": {
+        "valor": 10.758,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "DTIE Química + Ingeniería Química",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "quimica ingenieria quimica",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-administracion-y-direccion-de-empresas-um",
+      "slug": "grado-en-administracion-y-direccion-de-empresas-um",
+      "nombre": "Grado en Administración y Dirección de Empresas",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.474,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Administración y Dirección de Empresas",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "administracion direccion empresas",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-bellas-artes-um",
+      "slug": "grado-en-bellas-artes-um",
+      "nombre": "Grado en Bellas Artes",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 6.413,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Bellas Artes",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Química",
+            "coef": 0.1
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "bellas artes",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-biologia-um",
+      "slug": "grado-en-biologia-um",
+      "nombre": "Grado en Biología",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 9.056,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Biología",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "biologia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-bioquimica-um",
+      "slug": "grado-en-bioquimica-um",
+      "nombre": "Grado en Bioquímica",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 9.51,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Bioquímica",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "bioquimica",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-biotecnologia-um",
+      "slug": "grado-en-biotecnologia-um",
+      "nombre": "Grado en Biotecnología",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 11.232,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Biotecnología",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "biotecnologia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-ciencia-e-ingenieria-de-datos-um",
+      "slug": "grado-en-ciencia-e-ingenieria-de-datos-um",
+      "nombre": "Grado en Ciencia e Ingeniería de Datos",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 12.074,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Ciencias e Ingeniería de Datos (UMU+UPCT)",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "manual",
+        "claveNormalizada": "ciencia ingenieria datos",
+        "filaCompartida": false,
+        "candidatos": [],
+        "motivoMapeo": "Plural y sufijo interuniversitario «(UMU+UPCT)» en el anexo."
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-ciencia-y-tecnologia-de-los-alimentos-um",
+      "slug": "grado-en-ciencia-y-tecnologia-de-los-alimentos-um",
+      "nombre": "Grado en Ciencia y Tecnología de los Alimentos",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 7.38,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Ciencia y Tecnología de los Alimentos",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "ciencia tecnologia alimentos",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-ciencia-y-tecnologia-geograficas-um",
+      "slug": "grado-en-ciencia-y-tecnologia-geograficas-um",
+      "nombre": "Grado en Ciencia y Tecnología Geográficas",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo-np-fp",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO",
+          "VALOR_MINIMO_SIN_CORTE_EFECTIVO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Ciencia y Tecnología Geográficas",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.1
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.1
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "ciencia tecnologia geograficas",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-ciencias-ambientales-um",
+      "slug": "grado-en-ciencias-ambientales-um",
+      "nombre": "Grado en Ciencias Ambientales",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 6.86,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo-np-fp",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Ciencias Ambientales",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "ciencias ambientales",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-ciencias-de-la-actividad-fisica-y-del-deporte-um",
+      "slug": "grado-en-ciencias-de-la-actividad-fisica-y-del-deporte-um",
+      "nombre": "Grado en Ciencias de la Actividad Física y del Deporte",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 9.301,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "CC. de la Actividad Física y del Deporte",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Coro y Técnica Vocal II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Análisis Musical II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia de la Música y de la Danza",
+            "coef": 0.2
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "ciencias actividad fisica deporte",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-ciencias-politicas-gobierno-y-administracion-publica-um",
+      "slug": "grado-en-ciencias-politicas-gobierno-y-administracion-publica-um",
+      "nombre": "Grado en Ciencias Políticas, Gobierno y Administración Pública",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.394,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Ciencia Política, Gobierno y Administración Pública",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.1
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "manual",
+        "claveNormalizada": "ciencias politicas gobierno administracion publica",
+        "filaCompartida": false,
+        "candidatos": [],
+        "motivoMapeo": "«Ciencias Políticas» frente a «Ciencia Política» (singular/plural)."
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-comunicacion-audiovisual-um",
+      "slug": "grado-en-comunicacion-audiovisual-um",
+      "nombre": "Grado en Comunicación Audiovisual",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 6.77,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Comunicación Audiovisual",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.1
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.1
+          },
+          {
+            "materia": "Química",
+            "coef": 0.1
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "comunicacion audiovisual",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-criminologia-um",
+      "slug": "grado-en-criminologia-um",
+      "nombre": "Grado en Criminología",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 9.634,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Criminología",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.1
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.1
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "criminologia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-derecho-um",
+      "slug": "grado-en-derecho-um",
+      "nombre": "Grado en Derecho",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 8.489,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Derecho",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.1
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "derecho",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-economia-um",
+      "slug": "grado-en-economia-um",
+      "nombre": "Grado en Economía",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 9.012,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Economía",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "economia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-educacion-infantil-isen-um",
+      "slug": "grado-en-educacion-infantil-isen-um",
+      "nombre": "Grado en Educación Infantil ISEN",
+      "universidad": "umu",
+      "campus": null,
+      "centro": "ISEN",
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.893,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "pendiente",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": null,
+        "coeficientes": [],
+        "dudosas": [],
+        "sourceId": null
+      },
+      "cruce": {
+        "metodo": "aproximado",
+        "claveNormalizada": "educacion infantil isen",
+        "filaCompartida": false,
+        "candidatos": [
+          {
+            "nombre": "Educación Infantil",
+            "similitud": 0.67
+          }
+        ]
+      },
+      "calculable": false,
+      "motivosNoCalculable": [
+        "CRUCE_APROXIMADO_SIN_CONFIRMAR",
+        "EXCLUIDA_POR_DECISION_EN_EL_MAPEO"
+      ],
+      "decision": {
+        "tipo": "no_calculable",
+        "filaAnexo": "Educación Infantil (Educación / ISEN (*))",
+        "motivo": "ISEN es un centro adscrito y el anexo no confirma que use las ponderaciones de la fila compartida.",
+        "cita": "(*) Centro adscrito, en Cartagena, consultar tasas",
+        "citaFuente": "Anexo del certificado UMU (Consejo de Gobierno 25-09-2026), página 2, nota al pie"
+      }
+    },
+    {
+      "id": "umu:grado-en-educacion-infantil-um",
+      "slug": "grado-en-educacion-infantil-um",
+      "nombre": "Grado en Educación Infantil",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 9.592,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Educación Infantil",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Coro y Técnica Vocal II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Análisis Musical II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia de la Música y de la Danza",
+            "coef": 0.2
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "educacion infantil",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-educacion-primaria-isen-um",
+      "slug": "grado-en-educacion-primaria-isen-um",
+      "nombre": "Grado en Educación Primaria ISEN",
+      "universidad": "umu",
+      "campus": null,
+      "centro": "ISEN",
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.052,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "pendiente",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": null,
+        "coeficientes": [],
+        "dudosas": [],
+        "sourceId": null
+      },
+      "cruce": {
+        "metodo": "aproximado",
+        "claveNormalizada": "educacion primaria isen",
+        "filaCompartida": false,
+        "candidatos": [
+          {
+            "nombre": "Educación Primaria",
+            "similitud": 0.67
+          }
+        ]
+      },
+      "calculable": false,
+      "motivosNoCalculable": [
+        "CRUCE_APROXIMADO_SIN_CONFIRMAR",
+        "EXCLUIDA_POR_DECISION_EN_EL_MAPEO"
+      ],
+      "decision": {
+        "tipo": "no_calculable",
+        "filaAnexo": "Educación Primaria (Educación / ISEN (*))",
+        "motivo": "ISEN es un centro adscrito y el anexo no confirma que use las ponderaciones de la fila compartida.",
+        "cita": "(*) Centro adscrito, en Cartagena, consultar tasas",
+        "citaFuente": "Anexo del certificado UMU (Consejo de Gobierno 25-09-2026), página 2, nota al pie"
+      }
+    },
+    {
+      "id": "umu:grado-en-educacion-primaria-um",
+      "slug": "grado-en-educacion-primaria-um",
+      "nombre": "Grado en Educación Primaria",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 9.77,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Educación Primaria",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Coro y Técnica Vocal II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Análisis Musical II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia de la Música y de la Danza",
+            "coef": 0.2
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "educacion primaria",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-educacion-social-um",
+      "slug": "grado-en-educacion-social-um",
+      "nombre": "Grado en Educación Social",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.486,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Educación Social",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Coro y Técnica Vocal II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Análisis Musical II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia de la Música y de la Danza",
+            "coef": 0.2
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "educacion social",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-enfermeria-cartagena-um",
+      "slug": "grado-en-enfermeria-cartagena-um",
+      "nombre": "Grado en Enfermería (Cartagena)",
+      "universidad": "umu",
+      "campus": "Cartagena",
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 11.75,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Enfermería",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "enfermeria",
+        "filaCompartida": true,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-enfermeria-lorca-um",
+      "slug": "grado-en-enfermeria-lorca-um",
+      "nombre": "Grado en Enfermería (Lorca)",
+      "universidad": "umu",
+      "campus": "Lorca",
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 11.615,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Enfermería",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "enfermeria",
+        "filaCompartida": true,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-enfermeria-murcia-um",
+      "slug": "grado-en-enfermeria-murcia-um",
+      "nombre": "Grado en Enfermería (Murcia)",
+      "universidad": "umu",
+      "campus": "Murcia",
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 11.989,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Enfermería",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "enfermeria",
+        "filaCompartida": true,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-estudios-de-comunicacion-y-medios-um",
+      "slug": "grado-en-estudios-de-comunicacion-y-medios-um",
+      "nombre": "Grado en Estudios de Comunicación y Medios",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 7.284,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Estudios de Comunicación y Medios",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.1
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.1
+          },
+          {
+            "materia": "Química",
+            "coef": 0.1
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "estudios comunicacion medios",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-estudios-franceses-um",
+      "slug": "grado-en-estudios-franceses-um",
+      "nombre": "Grado en Estudios Franceses",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.572,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Estudios Franceses",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "estudios franceses",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-estudios-ingleses-um",
+      "slug": "grado-en-estudios-ingleses-um",
+      "nombre": "Grado en Estudios Ingleses",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.738,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Estudios Ingleses",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "estudios ingleses",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-farmacia-um",
+      "slug": "grado-en-farmacia-um",
+      "nombre": "Grado en Farmacia",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 10.927,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Farmacia",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "farmacia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-filologia-clasica-um",
+      "slug": "grado-en-filologia-clasica-um",
+      "nombre": "Grado en Filología Clásica",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 7.557,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Filología Clásica",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "filologia clasica",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-filosofia-um",
+      "slug": "grado-en-filosofia-um",
+      "nombre": "Grado en Filosofía",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.386,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Filosofía",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Coro y Técnica Vocal II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Análisis Musical II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia de la Música y de la Danza",
+            "coef": 0.2
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "filosofia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-fisica-um",
+      "slug": "grado-en-fisica-um",
+      "nombre": "Grado en Física",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 11.569,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Física",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "fisica",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-fisioterapia-um",
+      "slug": "grado-en-fisioterapia-um",
+      "nombre": "Grado en Fisioterapia",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 10.474,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Fisioterapia",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "fisioterapia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-gestion-de-informacion-y-contenidos-digitales-um",
+      "slug": "grado-en-gestion-de-informacion-y-contenidos-digitales-um",
+      "nombre": "Grado en Gestión de Información y Contenidos Digitales",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 6,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Gestión de Información y Contenidos Digitales",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.1
+          },
+          {
+            "materia": "Química",
+            "coef": 0.1
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [
+          {
+            "materia": "Dibujo Técnico II",
+            "valor_original": "20"
+          }
+        ],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "gestion informacion contenidos digitales",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": false,
+      "motivosNoCalculable": [
+        "CELDA_DUDOSA_EN_LA_FILA"
+      ]
+    },
+    {
+      "id": "umu:grado-en-historia-del-arte-um",
+      "slug": "grado-en-historia-del-arte-um",
+      "nombre": "Grado en Historia del Arte",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 6.413,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Hª del Arte",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia de la Música y de la Danza",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "historia arte",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-historia-um",
+      "slug": "grado-en-historia-um",
+      "nombre": "Grado en Historia",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.25,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Historia",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "historia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-ingenieria-en-informatica-um",
+      "slug": "grado-en-ingenieria-en-informatica-um",
+      "nombre": "Grado en Ingeniería en Informática",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 8.157,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Ingeniería Informática",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.1
+          },
+          {
+            "materia": "Química",
+            "coef": 0.1
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "ingenieria informatica",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-ingenieria-quimica-um",
+      "slug": "grado-en-ingenieria-quimica-um",
+      "nombre": "Grado en Ingeniería Química",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 6.77,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Ingeniería Química",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "ingenieria quimica",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-lengua-y-literatura-espanolas-um",
+      "slug": "grado-en-lengua-y-literatura-espanolas-um",
+      "nombre": "Grado en Lengua y Literatura Españolas",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.93,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Lengua y Literatura Españolas",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "lengua literatura espanolas",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-logopedia-um",
+      "slug": "grado-en-logopedia-um",
+      "nombre": "Grado en Logopedia",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 6.372,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Logopedia",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "logopedia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-marketing-um",
+      "slug": "grado-en-marketing-um",
+      "nombre": "Grado en Marketing",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 8.436,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Marketing",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "marketing",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-matematicas-um",
+      "slug": "grado-en-matematicas-um",
+      "nombre": "Grado en Matemáticas",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 11.618,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Matemáticas",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.1
+          },
+          {
+            "materia": "Química",
+            "coef": 0.1
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "matematicas",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-medicina-um",
+      "slug": "grado-en-medicina-um",
+      "nombre": "Grado en Medicina",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 12.965,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Medicina",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "medicina",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-nutricion-humana-y-dietetica-lorca-um",
+      "slug": "grado-en-nutricion-humana-y-dietetica-lorca-um",
+      "nombre": "Grado en Nutrición Humana y Dietética (Lorca)",
+      "universidad": "umu",
+      "campus": "Lorca",
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 7.324,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Nutrición Humana y Dietética",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "nutricion humana dietetica",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-odontologia-um",
+      "slug": "grado-en-odontologia-um",
+      "nombre": "Grado en Odontología",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 12.548,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Odontología",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "odontologia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-optica-y-optometria-um",
+      "slug": "grado-en-optica-y-optometria-um",
+      "nombre": "Grado en Óptica y Optometría",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.458,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Óptica y Optometría",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "optica optometria",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-pedagogia-um",
+      "slug": "grado-en-pedagogia-um",
+      "nombre": "Grado en Pedagogía",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.618,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Pedagogía",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Coro y Técnica Vocal II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Análisis Musical II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia de la Música y de la Danza",
+            "coef": 0.2
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "pedagogia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-periodismo-um",
+      "slug": "grado-en-periodismo-um",
+      "nombre": "Grado en Periodismo",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 6.268,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Periodismo",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.1
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.1
+          },
+          {
+            "materia": "Química",
+            "coef": 0.1
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "periodismo",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-psicologia-um",
+      "slug": "grado-en-psicologia-um",
+      "nombre": "Grado en Psicología",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 8.685,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Psicología",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "psicologia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-publicidad-y-relaciones-publicas-um",
+      "slug": "grado-en-publicidad-y-relaciones-publicas-um",
+      "nombre": "Grado en Publicidad y Relaciones Públicas",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 7.07,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Publicidad y Relaciones Públicas",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "publicidad relaciones publicas",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-quimica-um",
+      "slug": "grado-en-quimica-um",
+      "nombre": "Grado en Química",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 7.068,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Química",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "quimica",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-relaciones-internacionales-um",
+      "slug": "grado-en-relaciones-internacionales-um",
+      "nombre": "Grado en Relaciones Internacionales",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.026,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Relaciones Internacionales",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "relaciones internacionales",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-relaciones-laborales-y-recursos-humanos-um",
+      "slug": "grado-en-relaciones-laborales-y-recursos-humanos-um",
+      "nombre": "Grado en Relaciones Laborales y Recursos Humanos",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.456,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Relaciones Laborales y RRHH",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.2
+          },
+          {
+            "materia": "Tecnología e Ingeniería II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Artístico II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Técnicas de Expresión Gráfico-Plástica",
+            "coef": 0.2
+          },
+          {
+            "materia": "Coro y Técnica Vocal II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Análisis Musical II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia de la Música y de la Danza",
+            "coef": 0.2
+          },
+          {
+            "materia": "Literatura Dramática",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "relaciones laborales recursos humanos",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-seguridad-um",
+      "slug": "grado-en-seguridad-um",
+      "nombre": "Grado en Seguridad",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo-np-fp",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO",
+          "VALOR_MINIMO_SIN_CORTE_EFECTIVO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Seguridad",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.1
+          },
+          {
+            "materia": "Diseño",
+            "coef": 0.1
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "seguridad",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-sociologia-um",
+      "slug": "grado-en-sociologia-um",
+      "nombre": "Grado en Sociología",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 9.2,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo-np-fp",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Sociología",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          },
+          {
+            "materia": "Ciencias Generales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "sociologia",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-terapia-ocupacional-um",
+      "slug": "grado-en-terapia-ocupacional-um",
+      "nombre": "Grado en Terapia Ocupacional",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.901,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Terapia ocupacional",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "terapia ocupacional",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-trabajo-social-um",
+      "slug": "grado-en-trabajo-social-um",
+      "nombre": "Grado en Trabajo Social",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 7.43,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo-np-fp",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Trabajo Social",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.1
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.1
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "trabajo social",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-traduccion-e-interpretacion-lengua-b-frances-um",
+      "slug": "grado-en-traduccion-e-interpretacion-lengua-b-frances-um",
+      "nombre": "Grado en Traducción e Interpretación (Lengua B Francés)",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 6.643,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Traducción e Interpretación (Francés / Inglés)",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "traduccion interpretacion",
+        "filaCompartida": true,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-traduccion-e-interpretacion-lengua-b-ingles-um",
+      "slug": "grado-en-traduccion-e-interpretacion-lengua-b-ingles-um",
+      "nombre": "Grado en Traducción e Interpretación (Lengua B Inglés)",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 9.742,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Traducción e Interpretación (Francés / Inglés)",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "traduccion interpretacion",
+        "filaCompartida": true,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-turismo-murcia-um",
+      "slug": "grado-en-turismo-murcia-um",
+      "nombre": "Grado en Turismo (Murcia)",
+      "universidad": "umu",
+      "campus": "Murcia",
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 5.756,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "segundo",
+        "comparable": false,
+        "motivosNoComparable": [
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+        ],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Turismo",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.2
+          },
+          {
+            "materia": "Artes Escénicas II",
+            "coef": 0.1
+          },
+          {
+            "materia": "Fundamentos Artísticos",
+            "coef": 0.2
+          },
+          {
+            "materia": "Historia del Arte",
+            "coef": 0.2
+          },
+          {
+            "materia": "Griego II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Latín II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geografía",
+            "coef": 0.2
+          },
+          {
+            "materia": "Empresa y Diseño de Modelos de Negocio",
+            "coef": 0.2
+          },
+          {
+            "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Movimientos Culturales y Artísticos",
+            "coef": 0.1
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "turismo",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    },
+    {
+      "id": "umu:grado-en-veterinaria-um",
+      "slug": "grado-en-veterinaria-um",
+      "nombre": "Grado en Veterinaria",
+      "universidad": "umu",
+      "campus": null,
+      "centro": null,
+      "tipo": "grado",
+      "notaCorte": {
+        "valor": 11.34,
+        "curso": "2025-2026",
+        "cupo": "General",
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2025-2026",
+        "checkedAt": "2026-09-10"
+      },
+      "ponderaciones": {
+        "estado": "verificada",
+        "curso": "2027-2028",
+        "etiqueta": "PAU 2027 · admisión 2027-28",
+        "filaOrigen": "Veterinaria",
+        "coeficientes": [
+          {
+            "materia": "2º idioma",
+            "coef": 0.1
+          },
+          {
+            "materia": "Matemáticas II",
+            "coef": 0.2
+          },
+          {
+            "materia": "Física",
+            "coef": 0.2
+          },
+          {
+            "materia": "Geología y Ciencias Ambientales",
+            "coef": 0.1
+          },
+          {
+            "materia": "Biología",
+            "coef": 0.2
+          },
+          {
+            "materia": "Química",
+            "coef": 0.2
+          }
+        ],
+        "dudosas": [],
+        "sourceId": "umu-cg-2026-09-25-tabla-pau-2027"
+      },
+      "cruce": {
+        "metodo": "exacto",
+        "claveNormalizada": "veterinaria",
+        "filaCompartida": false,
+        "candidatos": []
+      },
+      "calculable": true,
+      "motivosNoCalculable": []
+    }
+  ],
+  "resumen": {
+    "titulaciones": 68,
+    "conNotaComparable": 38,
+    "conPonderaciones": 65,
+    "porMetodoDeCruce": {
+      "exacto": 62,
+      "manual": 3,
+      "aproximado": 3
+    },
+    "calculables": 64,
+    "noCalculablesPorMotivo": {
+      "CRUCE_APROXIMADO_SIN_CONFIRMAR": 3,
+      "EXCLUIDA_POR_DECISION_EN_EL_MAPEO": 3,
+      "CELDA_DUDOSA_EN_LA_FILA": 1
+    }
+  }
+}

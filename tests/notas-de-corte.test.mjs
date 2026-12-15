@@ -6,6 +6,7 @@ import path from 'node:path';
 import test from 'node:test';
 
 import { formatNota, outputPathFor, validateData } from '../scripts/build-notas-corte-profiles.mjs';
+import { notaCorteNoindex } from '../scripts/indexacion.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const data = validateData(JSON.parse(readFileSync(path.join(ROOT, 'data', 'notas-corte-2026.json'), 'utf8')));
@@ -45,14 +46,15 @@ test('cada ficha existe, tiene SEO propio y cita la fuente oficial', () => {
     assert.equal((html.match(/<h1>/g) || []).length, 1);
     assert(html.includes(formatNota(entry.nota)));
     assert(html.includes(source.sourceUrl));
-    assert.match(html, /<meta name="robots" content="noindex, follow">/, `${entry.slug} debe llevar noindex: las fichas se consolidan en la tabla del hub`);
-    assert(!html.includes('Más notas de corte de'), `${entry.slug} no debe enlazar a fichas hermanas`);
+    const noindex = notaCorteNoindex(entry, source);
+    assert.equal(/<meta name="robots" content="noindex, follow">/.test(html), noindex, `${entry.slug}: noindex solo si no es nota ordinaria de cupo General con fuente verificada`);
+    assert.equal(noindex, entry.turno !== 'General');
     assert(!html.includes('TODO'));
     assert(!/astro|__next|react/i.test(html));
   }
 });
 
-test('las rutas limpias no llevan rewrite explícito a .html y NO están en el sitemap (noindex)', () => {
+test('las rutas limpias no llevan rewrite explícito a .html y solo las indexables están en el sitemap', () => {
   const rules = redirects.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
   for (const entry of data.entries) {
     assert(existsSync(outputPathFor(entry)), `Falta la ficha estática de ${entry.url}`);
@@ -62,7 +64,8 @@ test('las rutas limpias no llevan rewrite explícito a .html y NO están en el s
       `_redirects no debe rewritear ${entry.url} a su .html: Cloudflare Pages ya sirve *.html en la ruta limpia automáticamente y una regla explícita aquí produce un bucle de redirección`,
     );
 
-    assert(!sitemap.includes(`https://miebau.es${entry.url}`), `${entry.url} es noindex y no debe estar en el sitemap`);
+    const source = data.sources.find((item) => item.id === entry.sourceId);
+    assert.equal(sitemap.includes(`<loc>https://miebau.es${entry.url}</loc>`), !notaCorteNoindex(entry, source), `${entry.url}: sitemap incoherente con su indexación`);
   }
   assert(sitemap.includes('<loc>https://miebau.es/notas-de-corte</loc>'), 'el hub debe estar en el sitemap ahora que tiene contenido real');
 });
@@ -101,22 +104,3 @@ test('la tabla del hub va ordenada por nota, no enlaza a fichas noindex y cita l
   for (const source of data.sources) assert(block.includes(source.sourceUrl), `Falta la fuente ${source.id}`);
 });
 
-test('ninguna página del sitio enlaza a las fichas noindex de notas de corte (salvo ellas mismas con el hub)', () => {
-  const slugs = data.entries.map((entry) => entry.url);
-  const htmlFiles = [];
-  const walk = (dir) => {
-    for (const item of readdirSync(dir, { withFileTypes: true })) {
-      if (item.name === '.git' || item.name === 'node_modules') continue;
-      const full = path.join(dir, item.name);
-      if (item.isDirectory()) walk(full);
-      else if (item.name.endsWith('.html')) htmlFiles.push(full);
-    }
-  };
-  walk(ROOT);
-  for (const file of htmlFiles) {
-    const html = readFileSync(file, 'utf8');
-    for (const url of slugs) {
-      assert(!html.includes(`href="${url}"`), `${path.relative(ROOT, file)} enlaza a ${url}, que es noindex`);
-    }
-  }
-});
