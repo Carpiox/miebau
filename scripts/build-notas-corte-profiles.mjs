@@ -3,7 +3,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
-import { ROBOTS_NOINDEX_META } from './indexacion.mjs';
+import { ROBOTS_NOINDEX_META, notaCorteNoindex } from './indexacion.mjs';
 import { ADSENSE_META, FONT_LINKS, renderFooter, renderNav } from './build-nav-footer.mjs';
 import { socialMetaBlock } from './seo-meta.mjs';
 import { pickDescription, pickTitle } from './seo-text.mjs';
@@ -220,8 +220,7 @@ function renderProfile(data, entry) {
   <title>${title}</title>
   <meta name="description" content="${escapeHtml(description)}">
   <link rel="canonical" href="${canonical}">
-  ${ROBOTS_NOINDEX_META}
-${socialMetaBlock({ escapedTitle: title, escapedDescription: escapeHtml(description), url: canonical })}
+${notaCorteNoindex(entry, source) ? `  ${ROBOTS_NOINDEX_META}\n` : ''}${socialMetaBlock({ escapedTitle: title, escapedDescription: escapeHtml(description), url: canonical })}
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   ${FONT_LINKS}
   <link rel="stylesheet" href="/css/style.css">
@@ -287,7 +286,7 @@ function uniqueValues(entries, key) {
 }
 
 // Tabla estática con TODAS las notas de corte publicadas. Es HTML real (no se
-// pinta con JavaScript) y no enlaza a las fichas individuales, que son noindex.
+// pinta con JavaScript) y no enlaza a las fichas individuales.
 // js/notas-de-corte.js solo filtra y ordena estas filas.
 function renderCutoffTable(data) {
   const entries = [...data.entries].sort((left, right) => Number(right.nota) - Number(left.nota) || left.grado.localeCompare(right.grado, 'es'));

@@ -47,8 +47,8 @@ test('las 4 no calculables muestran el aviso de pendiente y no llevan calculador
   }
 });
 
-test('las fichas siguen noindex y sin enlaces entrantes desde la calculadora estática', () => {
+test('solo las fichas de nota ordinaria de cupo General son indexables', () => {
   const calc = readFileSync(path.join(ROOT, 'calculadora.html'), 'utf8');
   assert.ok(!/href="\/notas-de-corte\/[a-z0-9-]+"/.test(calc.replace(/<script[\s\S]*?<\/script>/g, '')));
-  for (const t of datos.titulaciones.slice(0, 5)) assert.ok(/name="robots" content="noindex, follow"/.test(ficha(t.slug)));
+  for (const t of datos.titulaciones) assert.equal(/name="robots" content="noindex, follow"/.test(ficha(t.slug)), t.notaCorte.plazo !== 'primero', t.slug);
 });
