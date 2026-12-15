@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -15,6 +16,10 @@ const TABLE_START = '<!-- notas-corte-table:generated:start -->';
 const TABLE_END = '<!-- notas-corte-table:generated:end -->';
 const COVERAGE_START = '<!-- notas-corte-coverage:generated:start -->';
 const COVERAGE_END = '<!-- notas-corte-coverage:generated:end -->';
+
+const ENTRAS = JSON.parse(readFileSync(path.join(ROOT, 'data', 'entras-carrera.json'), 'utf8'));
+const ENTRAS_POR_SLUG = new Map(ENTRAS.titulaciones.map((t) => [t.slug, t]));
+const TEXTO_PENDIENTE = 'Ponderación pendiente de confirmar por la UMU.';
 
 function escapeHtml(value = '') {
   return String(value)
@@ -146,6 +151,60 @@ function seoTextFor(entry) {
   };
 }
 
+function listaMaterias(coeficientes, coef) {
+  const nombres = coeficientes.filter((c) => c.coef === coef).map((c) => c.materia);
+  if (!nombres.length) return '<p>Ninguna materia pondera con este coeficiente.</p>';
+  return `<ul>${nombres.map((m) => `<li>${escapeHtml(m)}</li>`).join('')}</ul>`;
+}
+
+const fmt = (n) => String(n).replace('.', ',');
+
+// Bloque estático (generado desde data/entras-carrera.json) con las materias que ponderan y,
+// si la titulación es calculable, una mini calculadora que reutiliza js/lib/entras-ui.mjs.
+function renderPonderaciones(entry) {
+  const t = ENTRAS_POR_SLUG.get(entry.slug);
+  if (!t) return '';
+  const nombre = escapeHtml(t.nombre);
+  const etiqueta = escapeHtml(ENTRAS.etiquetaCurso);
+  if (!t.calculable) {
+    return `
+        <!-- notas-corte-ponderan:generated:start -->
+        <h2>Materias que ponderan para entrar en ${nombre} en la UMU</h2>
+        <p>${TEXTO_PENDIENTE} Hasta entonces no calculamos tu nota de admisión para esta titulación ni mostramos qué materias ponderan. Consulta la <a href="/ponderaciones/umu">tabla de ponderaciones de la Universidad de Murcia</a> y la <a href="/calculadora">calculadora</a> para otras titulaciones.</p>
+        <!-- notas-corte-ponderan:generated:end -->
+`;
+  }
+  const c = t.ponderaciones.coeficientes;
+  return `
+        <!-- notas-corte-ponderan:generated:start -->
+        <h2>Materias que ponderan para entrar en ${nombre} en la UMU</h2>
+        <p>Según la tabla de la Universidad de Murcia para la PAU 2027 (${etiqueta}). Solo cuentan las dos materias que más aportan, con al menos un 5.</p>
+        <h3>Ponderan 0,2</h3>
+        ${listaMaterias(c, 0.2)}
+        <h3>Ponderan 0,1</h3>
+        ${listaMaterias(c, 0.1)}
+        <p>Lengua, Historia y la primera lengua extranjera no ponderan en la UMU (Reglamento R-753/2025, arts. 7.3.1 y 8).</p>
+        <!-- notas-corte-ponderan:generated:end -->
+
+        <section class="entras-mini" aria-labelledby="miniTitle" data-entras-ficha="${escapeHtml(t.slug)}">
+          <h2 id="miniTitle">Calcula si entras en ${nombre}</h2>
+          <form class="entras-form" id="miniForm" novalidate autocomplete="off">
+            <div class="entras-grid">
+              <div><label class="form-label" for="miniBach">Media de Bachillerato (sin Religión)</label><input class="form-input" id="miniBach" type="text" inputmode="decimal" autocomplete="off" placeholder="Ej. 8,5"></div>
+              <div><label class="form-label" for="miniFase">Nota de la fase de acceso</label><input class="form-input" id="miniFase" type="text" inputmode="decimal" autocomplete="off" placeholder="Ej. 7,25"></div>
+            </div>
+            <div class="entras-materias">
+              ${[1, 2].map((i) => `<div class="entras-materia"><div><label class="form-label" for="miniMat${i}">Materia ${i}</label><select class="form-select" id="miniMat${i}"><option value="">${i === 1 ? 'Elige una materia' : 'Sin materia'}</option>${c.filter((x) => x.coef > 0).map((x) => `<option value="${escapeHtml(ENTRAS.materias.find((m) => m.nombre === x.materia).id)}">${escapeHtml(x.materia)} (${fmt(x.coef)})</option>`).join('')}</select></div><div><label class="form-label" for="miniNota${i}">Nota</label><input class="form-input" id="miniNota${i}" type="text" inputmode="decimal" autocomplete="off" placeholder="0–10"></div></div>`).join('')}
+            </div>
+            <p class="entras-error" id="miniError" role="alert" hidden></p>
+            <div class="entras-acciones"><button class="btn btn-primary" type="submit">Calcular</button><a class="btn btn-outline" id="miniEnlace" href="/calculadora?t=${escapeHtml(t.slug)}">Abrir en la calculadora completa</a></div>
+          </form>
+          <div class="entras-resultado" id="miniResultado" aria-live="polite"></div>
+          <p class="entras-ayuda">Orientativo: se compara con la nota de corte del curso anterior (${escapeHtml(t.notaCorte.curso)}).</p>
+        </section>
+`;
+}
+
 function renderProfile(data, entry) {
   const source = data.sources.find((item) => item.id === entry.sourceId);
   const canonical = `https://miebau.es${entry.url}`;
@@ -167,6 +226,7 @@ ${socialMetaBlock({ escapedTitle: title, escapedDescription: escapeHtml(descript
   ${FONT_LINKS}
   <link rel="stylesheet" href="/css/style.css">
   <script src="/js/site.js" defer></script>
+  <script type="module" src="/js/entras-ficha.js"></script>
   <script type="application/ld+json">${renderBreadcrumb(entry)}</script>
   ${ADSENSE_META}
 </head>
@@ -188,7 +248,7 @@ ${socialMetaBlock({ escapedTitle: title, escapedDescription: escapeHtml(descript
           <div><dt>Curso</dt><dd>${escapeHtml(entry.curso)}</dd></div>
         </dl>
         <p>Recuerda que la nota de corte es un dato retrospectivo: la marcó el último estudiante admitido el curso citado, no un mínimo fijado de antemano. Sirve como referencia, no como garantía para el curso siguiente.${cupoNote(entry.turno)}</p>
-
+${renderPonderaciones(entry)}
         <h2>Fuente oficial</h2>
         <ul class="profile-source-list">
           <li>
