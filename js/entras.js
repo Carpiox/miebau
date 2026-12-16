@@ -175,13 +175,13 @@ async function iniciar() {
       let detalle;
       if (tipo === 'orden') detalle = `Admisión ${num(x.nota)} · corte ${num(corte.valor)}`;
       else if (x.nota === null) detalle = 'Sin acceso con estos datos';
-      else detalle = `Admisión ${num(x.nota)} · corte ${num(corte.valor)} (${t.notaCorte.motivosNoComparable.includes('VALOR_MINIMO_SIN_CORTE_EFECTIVO') ? 'sin corte efectivo' : 'segundo plazo'}: no comparable)`;
+      else detalle = `Admisión ${num(x.nota)} · corte ${num(corte.valor)}. Esta nota de corte lleva una anotación de la UMU; tómala como orientativa.`;
       const badge = tipo === 'orden' ? `<b class="margen ${x.margen >= 0 ? 'pos' : 'neg'}">${formatearMargen(x.margen)}</b>` : '<b class="margen nc">—</b>';
       return `<li class="rank-item"><div><a data-ficha="${esc(t.slug)}" href="/notas-de-corte/${esc(t.slug)}">${esc(t.nombre)}</a><small>${esc(detalle)}</small></div>${badge}</li>`;
     };
     let html = `<h3>Ranking por margen sobre la nota de corte ${esc(datos.titulaciones[0].notaCorte.curso)}</h3>`;
     html += r.ordenadas.length ? `<ol class="rank-lista">${r.ordenadas.map((x) => item(x, 'orden')).join('')}</ol>` : '<p class="entras-ayuda">Con estos datos ninguna titulación tiene una nota de corte comparable.</p>';
-    if (r.sinComparacion.length) html += `<details class="rank-extra"><summary>${r.sinComparacion.length} titulaciones sin comparación fiable</summary><p class="entras-ayuda">Su nota de corte es de segundo plazo o no hubo corte efectivo, así que no se calcula margen.</p><ul class="rank-lista">${r.sinComparacion.map((x) => item(x, 'nc')).join('')}</ul></details>`;
+    if (r.sinComparacion.length) html += `<details class="rank-extra"><summary>${r.sinComparacion.length} titulaciones sin comparación fiable</summary><p class="entras-ayuda">Esta nota de corte lleva una anotación de la UMU; tómala como orientativa. No se calcula margen.</p><ul class="rank-lista">${r.sinComparacion.map((x) => item(x, 'nc')).join('')}</ul></details>`;
     if (r.noCalculables.length) html += `<details class="rank-extra"><summary>${r.noCalculables.length} titulaciones que no se pueden calcular</summary><ul class="rank-lista">${r.noCalculables.map((x) => `<li class="rank-item"><div><span>${esc(x.titulacion.nombre)}</span><small>${esc(x.motivo)}</small></div><b class="margen nc">—</b></li>`).join('')}</ul></details>`;
     $('#entrasRankingSalida').innerHTML = html;
     return r;

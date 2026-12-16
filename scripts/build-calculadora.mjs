@@ -33,7 +33,7 @@ function fechaLarga(iso) {
 
 export async function cargarDatos() {
   const entras = JSON.parse(await readFile(path.join(ROOT, 'data/entras-carrera.json'), 'utf8'));
-  const notas = JSON.parse(await readFile(path.join(ROOT, 'data/notas-corte-2026.json'), 'utf8'));
+  const notas = JSON.parse(await readFile(path.join(ROOT, 'data/notas-corte-umu.json'), 'utf8'));
   const tabla = JSON.parse(await readFile(path.join(ROOT, 'data/ponderaciones-umu-2027-2028.json'), 'utf8'));
   return { entras, tabla, notas };
 }
@@ -140,7 +140,7 @@ ${bloqueFaq}
       <h2>Fuentes y fecha de los datos</h2>
       <ul>
         <li><strong>Ponderaciones (${esc(ETIQUETA_CURSO)}):</strong> <a href="${esc(fuente.url)}" rel="noopener" target="_blank">tabla de materias susceptibles de ponderar en grados de la Universidad de Murcia (PAU 2027)</a>, certificado de la Secretaría General del acuerdo del Consejo de Gobierno de ${fechaLarga(fuente.consejoGobierno)}, firmado el ${fechaLarga(fuente.certificado.fecha)}. El acta de esa sesión figuraba como pendiente de aprobación. Datos revisados el ${fechaLarga(tabla.verificacion.fecha)}.</li>
-        <li><strong>Notas de corte:</strong> Universidad de Murcia, notas de corte de grado del curso 2025-2026 (curso anterior).</li>
+        <li><strong>Notas de corte:</strong> Universidad de Murcia, notas de corte de grado del curso ${esc(entras.titulaciones[0].notaCorte.curso)} (curso anterior).</li>
         <li><strong>Normativa:</strong> Real Decreto 534/2024 (arts. 12, 14, 15 y 22) y Reglamento de admisión a Grado de la Universidad de Murcia R-753/2025 (arts. 7.3.1 y 8).</li>
       </ul>
       <p>Resultado orientativo: la admisión real la resuelve la universidad con las notas y las plazas de cada curso.</p>
@@ -151,7 +151,7 @@ ${bloqueFaq}
 
 function renderHerramienta({ entras, tabla }) {
   const fuente = tabla.fuente;
-  const cursoCorte = entras.titulaciones.find((t) => t.notaCorte)?.notaCorte.curso ?? '2025-2026';
+  const cursoCorte = entras.titulaciones.find((t) => t.notaCorte)?.notaCorte.curso ?? '2026-2027';
   const opciones = entras.materias.map((m) => `<option value="${esc(m.id)}">${esc(m.nombre)}</option>`).join('');
   const filaMateria = (i) => `
             <div class="entras-materia">
@@ -229,7 +229,7 @@ function renderNotas({ notas }) {
   return `${NOTAS[0]}
     <section class="card prose" aria-labelledby="notasUmuTitle" id="notas-de-corte-umu">
       <h2 id="notasUmuTitle">Notas de corte de la Universidad de Murcia</h2>
-      <p>Compara tu nota de admisión con la nota de corte del curso ${esc(notas.entries[0].curso)} de cada titulación, agrupadas por área de estudio. Las marcadas como «2.º plazo» no son comparables con la nota ordinaria. Todas las notas están también en la <a href="/notas-de-corte">tabla de notas de corte</a>.</p>
+      <p>Compara tu nota de admisión con la nota de corte del curso ${esc(notas.entries[0].curso)} de cada titulación, agrupadas por área de estudio. Esta nota de corte lleva una anotación de la UMU; tómala como orientativa. Todas las notas están también en la <a href="/notas-de-corte">tabla de notas de corte</a>.</p>
       ${renderDirectorioRamas(notas.entries)}
     </section>
     ${NOTAS[1]}`;

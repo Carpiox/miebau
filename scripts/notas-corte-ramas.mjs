@@ -1,6 +1,7 @@
 // Agrupación editorial de las titulaciones de notas de corte por área de estudio
 // (las 5 ramas clásicas). Sirve solo para ordenar enlaces internos: no es un dato
 // oficial de la UMU ni afecta a notas o ponderaciones.
+import { etiquetaAnotaciones } from './build-notas-corte-datos.mjs';
 export const RAMAS = Object.freeze([
   { id: 'artes-humanidades', nombre: 'Artes y Humanidades' },
   { id: 'ciencias', nombre: 'Ciencias' },
@@ -54,7 +55,8 @@ export function relacionadas(entry, entries, cuantas = 4) {
 const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export function etiquetaPlazo(entry) {
-  return entry.turno === 'General' ? '' : ' <span class="nota-plazo">(2.º plazo)</span>';
+  const etiqueta = etiquetaAnotaciones(entry.anotaciones || []);
+  return etiqueta ? ` <span class="nota-plazo">(${etiqueta})</span>` : '';
 }
 
 /** Directorio estático: un bloque por área con enlace a cada ficha. */

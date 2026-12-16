@@ -9,7 +9,7 @@ import { formatNota, outputPathFor, validateData } from '../scripts/build-notas-
 import { notaCorteNoindex } from '../scripts/indexacion.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const data = validateData(JSON.parse(readFileSync(path.join(ROOT, 'data', 'notas-corte-2026.json'), 'utf8')));
+const data = validateData(JSON.parse(readFileSync(path.join(ROOT, 'data', 'notas-corte-umu.json'), 'utf8')));
 const hubHtml = readFileSync(path.join(ROOT, 'notas-de-corte.html'), 'utf8');
 const redirects = readFileSync(path.join(ROOT, '_redirects'), 'utf8');
 const sitemap = readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
@@ -48,7 +48,7 @@ test('cada ficha existe, tiene SEO propio y cita la fuente oficial', () => {
     assert(html.includes(source.sourceUrl));
     const noindex = notaCorteNoindex(entry, source);
     assert.equal(/<meta name="robots" content="noindex, follow">/.test(html), noindex, `${entry.slug}: noindex solo si no es nota ordinaria de cupo General con fuente verificada`);
-    assert.equal(noindex, entry.turno !== 'General');
+    assert.equal(noindex, false, `${entry.slug}: las 68 fichas son indexables`);
     assert(!html.includes('TODO'));
     assert(!/astro|__next|react/i.test(html));
   }
@@ -71,7 +71,7 @@ test('las rutas limpias no llevan rewrite explícito a .html y solo las indexabl
 });
 
 test('el hub muestra el copy real, la cobertura y una tabla estática con todas las notas', () => {
-  assert(hubHtml.includes('Notas de corte de la Universidad de Murcia (curso 2025-2026)'));
+  assert(hubHtml.includes('Notas de corte de la Universidad de Murcia (curso 2026-2027)'));
   assert(hubHtml.includes('¿Qué es la nota de corte?'));
   assert(hubHtml.includes('Cómo calcular tu nota para compararla con la nota de corte'));
   assert(hubHtml.includes('"@type":"FAQPage"'));
@@ -82,25 +82,26 @@ test('el hub muestra el copy real, la cobertura y una tabla estática con todas 
   assert(coverageMatch, 'falta el badge de cobertura');
   assert.equal(coverageMatch[1], `${data.entries.length} notas de corte publicadas`);
 
-  const rows = [...hubHtml.matchAll(/<tr data-grado="([^"]*)"[^>]*data-nota="([^"]*)">([\s\S]*?)<\/tr>/g)];
+  const rows = [...hubHtml.matchAll(/<tr data-grado="([^"]*)"[^>]*data-nota="([^"]*)"[^>]*>([\s\S]*?)<\/tr>/g)];
   assert.equal(rows.length, data.entries.length, 'la tabla debe tener una fila por entrada del dataset');
   const decode = (value) => value.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
   for (const entry of data.entries) {
     const row = rows.find((candidate) => decode(candidate[1]) === entry.grado);
     assert(row, `Falta la fila de ${entry.grado}`);
     assert.equal(Number(row[2]), Number(entry.nota));
-    assert(row[3].includes(formatNota(entry.nota)), `La nota mostrada no coincide en ${entry.grado}`);
-    assert(row[3].includes(entry.turno.replace(/&/g, '&amp;')), `El cupo mostrado no coincide en ${entry.grado}`);
+    assert(row[3].includes(formatNota(entry.nota)), `La nota 2026-2027 mostrada no coincide en ${entry.grado}`);
+    assert(row[3].includes(formatNota(entry.historico.nota)), `La nota 2025-2026 mostrada no coincide en ${entry.grado}`);
+    assert(row[3].includes(`href="${entry.url}"`), `La fila de ${entry.grado} no enlaza a su ficha`);
   }
 });
 
-test('la tabla del hub va ordenada por nota, no enlaza a fichas noindex y cita la fuente oficial', () => {
+test('la tabla del hub va ordenada por nota, enlaza a las 68 fichas y cita las dos fuentes', () => {
   const startMarker = '<!-- notas-corte-table:generated:start -->';
   const endMarker = '<!-- notas-corte-table:generated:end -->';
   const block = hubHtml.slice(hubHtml.indexOf(startMarker) + startMarker.length, hubHtml.indexOf(endMarker));
   const notes = [...block.matchAll(/data-nota="([^"]+)"/g)].map((match) => Number(match[1]));
   assert.deepEqual(notes, [...notes].sort((a, b) => b - a));
-  assert(!/href="\/notas-de-corte\//.test(block), 'la tabla no debe enlazar a fichas noindex');
+  assert.equal(new Set([...block.matchAll(/href="(\/notas-de-corte\/[^"]+)"/g)].map((m) => m[1])).size, data.entries.length, 'cada fila debe enlazar a su ficha (también las de 2.º plazo, que siguen existiendo en su URL)');
   for (const source of data.sources) assert(block.includes(source.sourceUrl), `Falta la fuente ${source.id}`);
 });
 

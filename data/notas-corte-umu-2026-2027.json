@@ -1,0 +1,2665 @@
+{
+  "schemaVersion": 1,
+  "curso": "2026-2027",
+  "fuente": {
+    "id": "um-notas-corte-2026-2027",
+    "nombre": "Universidad de Murcia · Sección de Acceso, Admisión y Estudios de Grado · Notas de corte estudios de grado, curso 2026-2027 (definitivas)",
+    "url": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-pdf",
+    "archivo": "data/fuentes/um-notas-corte-definitivas-2026-2027.pdf",
+    "sha256": "9733d378be868b81ecc85c9e389c8bf20dd4f68310e41bf4e07016d436c6a19f",
+    "fechaPdf": "2026-10-21",
+    "fechaPdfOrigen": "metadato ModDate del PDF; el documento no incluye fecha en su texto",
+    "aportadoPor": "usuario (el sandbox no llega a um.es)"
+  },
+  "leyenda": {
+    "literal": [
+      "*En cupo de Mayores de 25 años (NP) Opción NO PRIORITARIA (OD) OTROS DISTRITOS",
+      "* En cupo general: (NP) Opción NO PRIORITARIA de Formación Profesional",
+      "(S) Segundo Plazo",
+      "* La nota de corte indicada corresponde a la última persona matriculada una vez finalizado el proceso de admisión."
+    ],
+    "S": "Segundo Plazo",
+    "NP": "En cupo general: Opción NO PRIORITARIA de Formación Profesional (en cupo de Mayores de 25 años: Opción NO PRIORITARIA)",
+    "OD": "Otros distritos",
+    "notaCorte": "La nota de corte indicada corresponde a la última persona matriculada una vez finalizado el proceso de admisión."
+  },
+  "filas": [
+    {
+      "codigo": "231",
+      "titulo": "GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,47 (NP) (S)",
+          "valor": 7.47,
+          "anotaciones": [
+            "NP",
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "9,1",
+          "valor": 9.1,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "209",
+      "titulo": "GRADO EN BELLAS ARTES",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "6,5 (NP)(S)",
+          "valor": 6.5,
+          "anotaciones": [
+            "NP",
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7.3",
+          "valor": 7.3,
+          "anotaciones": [],
+          "separadorDecimal": "punto"
+        },
+        "mayores25": {
+          "texto": "7,4",
+          "valor": 7.4,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "220",
+      "titulo": "GRADO EN BIOLOGÍA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "9,097",
+          "valor": 9.097,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "7,95",
+          "valor": 7.95,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "218",
+      "titulo": "GRADO EN BIOQUIMICA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "10,339",
+          "valor": 10.339,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "9,36",
+          "valor": 9.36,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "6,78(NP)(OD)",
+          "valor": 6.78,
+          "anotaciones": [
+            "NP",
+            "OD"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "200",
+      "titulo": "GRADO EN BIOTECNOLOGÍA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "11,079",
+          "valor": 11.079,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "239",
+      "titulo": "GRADO EN CC. DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "9,133",
+          "valor": 9.133,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "8,61",
+          "valor": 8.61,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "265",
+      "titulo": "GRADO EN CC. POLÍTICAS, GOBIERNO Y ADMINISTRACIÓN PÚBLICA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,466(S)",
+          "valor": 5.466,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "8",
+          "valor": 8.0,
+          "anotaciones": [],
+          "separadorDecimal": "entero"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "278",
+      "titulo": "GRADO EN CIENCIA E INGENIERÍA DE DATOS",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "11,613",
+          "valor": 11.613,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "9,32",
+          "valor": 9.32,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "217",
+      "titulo": "GRADO EN CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "6,11",
+          "valor": 6.11,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "5,163",
+          "valor": 5.163,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "272",
+      "titulo": "GRADO EN CIENCIA Y TECNOLOGÍA GEOGRÁFICAS",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,533(S)",
+          "valor": 5.533,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "219",
+      "titulo": "GRADO EN CIENCIAS AMBIENTALES",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,966(S)",
+          "valor": 5.966,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "201",
+      "titulo": "GRADO EN COMUNICACIÓN AUDIOVISUAL",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,81",
+          "valor": 7.81,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "222",
+      "titulo": "GRADO EN CRIMINOLOGÍA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "9,224",
+          "valor": 9.224,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,38",
+          "valor": 7.38,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "6,167",
+          "valor": 6.167,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "230",
+      "titulo": "GRADO EN DERECHO",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,98",
+          "valor": 7.98,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,13",
+          "valor": 7.13,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "6,57(NP)",
+          "valor": 6.57,
+          "anotaciones": [
+            "NP"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "229",
+      "titulo": "GRADO EN ECONOMIA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,278(S)",
+          "valor": 7.278,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "9,01",
+          "valor": 9.01,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "223",
+      "titulo": "GRADO EN EDUCACIÓN INFANTIL",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "9,808",
+          "valor": 9.808,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,8",
+          "valor": 7.8,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "242",
+      "titulo": "GRADO EN EDUCACIÓN INFANTIL ISEN",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,13 (NP) (S)",
+          "valor": 7.13,
+          "anotaciones": [
+            "NP",
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "206",
+      "titulo": "GRADO EN EDUCACIÓN PRIMARIA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "10,13",
+          "valor": 10.13,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,46",
+          "valor": 7.46,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "255",
+      "titulo": "GRADO EN EDUCACIÓN PRIMARIA ISEN",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,678(S)",
+          "valor": 5.678,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "225",
+      "titulo": "GRADO EN EDUCACIÓN SOCIAL",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,633(S)",
+          "valor": 5.633,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "8,19",
+          "valor": 8.19,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "9",
+          "valor": 9.0,
+          "anotaciones": [],
+          "separadorDecimal": "entero"
+        }
+      }
+    },
+    {
+      "codigo": "238",
+      "titulo": "GRADO EN ENFERMERÍA (C.A. CARTAGENA)",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "11,554",
+          "valor": 11.554,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "9,67",
+          "valor": 9.67,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "8,25",
+          "valor": 8.25,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "9,29",
+          "valor": 9.29,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores45": {
+          "texto": "9,6",
+          "valor": 9.6,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "253",
+      "titulo": "GRADO EN ENFERMERÍA (LORCA)",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "11,169",
+          "valor": 11.169,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "7,93",
+          "valor": 7.93,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "7,49",
+          "valor": 7.49,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores45": {
+          "texto": "10",
+          "valor": 10.0,
+          "anotaciones": [],
+          "separadorDecimal": "entero"
+        }
+      }
+    },
+    {
+      "codigo": "237",
+      "titulo": "GRADO EN ENFERMERÍA (MURCIA)",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "11,869",
+          "valor": 11.869,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "9,25",
+          "valor": 9.25,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "8,18",
+          "valor": 8.18,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "9,37",
+          "valor": 9.37,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores45": {
+          "texto": "9,6",
+          "valor": 9.6,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "277",
+      "titulo": "GRADO EN ESTUDIOS DE COMUNICACIÓN Y MEDIOS/BACHELOR COMMUNICATION AND MEDIA STUDIOS",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "6,899(S)",
+          "valor": 6.899,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "----",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "243",
+      "titulo": "GRADO EN ESTUDIOS FRANCESES",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,625(S)",
+          "valor": 5.625,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "213",
+      "titulo": "GRADO EN ESTUDIOS INGLESES",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,422(S)",
+          "valor": 7.422,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,53",
+          "valor": 7.53,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "8,6 (OD)(NP)",
+          "valor": 8.6,
+          "anotaciones": [
+            "OD",
+            "NP"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "7,7",
+          "valor": 7.7,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "245",
+      "titulo": "GRADO EN FARMACIA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "11,611",
+          "valor": 11.611,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,25",
+          "valor": 7.25,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "5,35",
+          "valor": 5.35,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "216",
+      "titulo": "GRADO EN FILOLOGÍA CLÁSICA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "8,107(S)",
+          "valor": 8.107,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,3",
+          "valor": 7.3,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "212",
+      "titulo": "GRADO EN FILOSOFIA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5(S)",
+          "valor": 5.0,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "entero"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "5",
+          "valor": 5.0,
+          "anotaciones": [],
+          "separadorDecimal": "entero"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "233",
+      "titulo": "GRADO EN FÍSICA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "10,621",
+          "valor": 10.621,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "9,27",
+          "valor": 9.27,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "240",
+      "titulo": "GRADO EN FISIOTERAPIA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "10,676",
+          "valor": 10.676,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "8,95",
+          "valor": 8.95,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "6,93",
+          "valor": 6.93,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "7,75",
+          "valor": 7.75,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "271",
+      "titulo": "GRADO EN GESTIÓN DE INFORMACIÓN Y CONTENIDOS DIGITALES",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,972(S)",
+          "valor": 5.972,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "6,73",
+          "valor": 6.73,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "211",
+      "titulo": "GRADO EN HISTORIA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,908 (S)",
+          "valor": 5.908,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,5",
+          "valor": 7.5,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "7,85",
+          "valor": 7.85,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "208",
+      "titulo": "GRADO EN HISTORIA DEL ARTE",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,305(S)",
+          "valor": 5.305,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "6,78",
+          "valor": 6.78,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "7,6",
+          "valor": 7.6,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "221",
+      "titulo": "GRADO EN INGENIERIA EN INFORMÁTICA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "8,867",
+          "valor": 8.867,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,73",
+          "valor": 7.73,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "6,37",
+          "valor": 6.37,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "246",
+      "titulo": "GRADO EN INGENIERÍA QUÍMICA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "9,684",
+          "valor": 9.684,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,6",
+          "valor": 7.6,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "207",
+      "titulo": "GRADO EN LENGUA Y LITERATURA ESPAÑOLAS",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,67 (NP)",
+          "valor": 7.67,
+          "anotaciones": [
+            "NP"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "6,26",
+          "valor": 6.26,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "7,63",
+          "valor": 7.63,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "7,95",
+          "valor": 7.95,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "204",
+      "titulo": "GRADO EN LOGOPEDIA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,975",
+          "valor": 5.975,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,69",
+          "valor": 7.69,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "7,55 (NP)",
+          "valor": 7.55,
+          "anotaciones": [
+            "NP"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "252",
+      "titulo": "GRADO EN MARKETING",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,14",
+          "valor": 7.14,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "6,49(NP)(OD)",
+          "valor": 6.49,
+          "anotaciones": [
+            "NP",
+            "OD"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "214",
+      "titulo": "GRADO EN MATEMÁTICAS",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "11,011",
+          "valor": 11.011,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "6,48",
+          "valor": 6.48,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "250",
+      "titulo": "GRADO EN MEDICINA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "13",
+          "valor": 13.0,
+          "anotaciones": [],
+          "separadorDecimal": "entero"
+        },
+        "titulados": {
+          "texto": "9,87",
+          "valor": 9.87,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "7,45",
+          "valor": 7.45,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "256",
+      "titulo": "GRADO EN NUTRICIÓN HUMANA Y DIETÉTICA (LORCA)",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,503(S)",
+          "valor": 5.503,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "6,68",
+          "valor": 6.68,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "7,26",
+          "valor": 7.26,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "6,25",
+          "valor": 6.25,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "202",
+      "titulo": "GRADO EN ODONTOLOGÍA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "12,553",
+          "valor": 12.553,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "9,08",
+          "valor": 9.08,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "7,08",
+          "valor": 7.08,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "8,5",
+          "valor": 8.5,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "205",
+      "titulo": "GRADO EN OPTICA Y OPTOMETRIA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,235(S)",
+          "valor": 7.235,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,62",
+          "valor": 7.62,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "6",
+          "valor": 6.0,
+          "anotaciones": [],
+          "separadorDecimal": "entero"
+        }
+      }
+    },
+    {
+      "codigo": "232",
+      "titulo": "GRADO EN PEDAGOGÍA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,915",
+          "valor": 7.915,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "8,29",
+          "valor": 8.29,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "236",
+      "titulo": "GRADO EN PERIODISMO",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "8,214 (S)",
+          "valor": 8.214,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "8,54",
+          "valor": 8.54,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "6,59 (NP)",
+          "valor": 6.59,
+          "anotaciones": [
+            "NP"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "203",
+      "titulo": "GRADO EN PSICOLOGÍA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "9,531",
+          "valor": 9.531,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "8,09",
+          "valor": 8.09,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "6,396(OD)",
+          "valor": 6.396,
+          "anotaciones": [
+            "OD"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "8,8",
+          "valor": 8.8,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "227",
+      "titulo": "GRADO EN PUBLICIDAD Y RR. PÚBLICAS",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,755",
+          "valor": 7.755,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "215",
+      "titulo": "GRADO EN QUIMICA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "9,38",
+          "valor": 9.38,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "261",
+      "titulo": "GRADO EN RELACIONES INTERNACIONALES",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "9,47(NP)(S)",
+          "valor": 9.47,
+          "anotaciones": [
+            "NP",
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "234",
+      "titulo": "GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,59(NP)(S)",
+          "valor": 7.59,
+          "anotaciones": [
+            "NP",
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "5,64",
+          "valor": 5.64,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "260",
+      "titulo": "GRADO EN SEGURIDAD",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "6,07(NP)(S)",
+          "valor": 6.07,
+          "anotaciones": [
+            "NP",
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "8,7",
+          "valor": 8.7,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "259",
+      "titulo": "GRADO EN SOCIOLOGÍA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,762 (S)",
+          "valor": 5.762,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "6,8",
+          "valor": 6.8,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "276",
+      "titulo": "GRADO EN TERAPIA OCUPACIONAL",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "6,93(NP)",
+          "valor": 6.93,
+          "anotaciones": [
+            "NP"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,84",
+          "valor": 7.84,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "226",
+      "titulo": "GRADO EN TRABAJO SOCIAL",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,29(NP)(S)",
+          "valor": 7.29,
+          "anotaciones": [
+            "NP",
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,02",
+          "valor": 7.02,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "5(OD)",
+          "valor": 5.0,
+          "anotaciones": [
+            "OD"
+          ],
+          "separadorDecimal": "entero"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "262",
+      "titulo": "GRADO EN TRADUCCIÓN E INTERPRETACIÓN",
+      "variante": "LENGUA B INGLÉS",
+      "cupos": {
+        "general": {
+          "texto": "6,614",
+          "valor": 6.614,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,41",
+          "valor": 7.41,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "262",
+      "titulo": "GRADO EN TRADUCCIÓN E INTERPRETACIÓN",
+      "variante": "LENGUA B FRANCÉS",
+      "cupos": {
+        "general": {
+          "texto": "5,865(S)",
+          "valor": 5.865,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "247",
+      "titulo": "GRADO EN TURISMO (MURCIA)",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "5,787",
+          "valor": 5.787,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "241",
+      "titulo": "GRADO EN VETERINARIA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "11,28",
+          "valor": 11.28,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,52",
+          "valor": 7.52,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "6,3",
+          "valor": 6.3,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "249",
+      "titulo": "DTIE GRADO EN ADE Y GRADO EN DERECHO",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "10,749",
+          "valor": 10.749,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "6,4",
+          "valor": 6.4,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "279",
+      "titulo": "DTIE GRADO EN CC. ACTIV FÍSICA Y DEPORTE Y GRADO EN NUTRICIÓN HUMANA Y DIETÉTICA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "9,641",
+          "valor": 9.641,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "9",
+          "valor": 9.0,
+          "anotaciones": [],
+          "separadorDecimal": "entero"
+        }
+      }
+    },
+    {
+      "codigo": "286",
+      "titulo": "DTIE GRADO EN CRIMINOLOGÍA Y GRADO EN SEGURIDAD",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "9,338",
+          "valor": 9.338,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "280",
+      "titulo": "DTIE GRADO EN EDUCACIÓN INFANTIL Y GRADO EN EDUCACIÓN PRIMARIA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "11,565",
+          "valor": 11.565,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "7,4",
+          "valor": 7.4,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "7,95",
+          "valor": 7.95,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        }
+      }
+    },
+    {
+      "codigo": "281",
+      "titulo": "DTIE GRADO EN EDUCACIÓN INFANTIL Y GRADO EN EDUCACIÓN PRIMARIA ISEN",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "7,177 (S)",
+          "valor": 7.177,
+          "anotaciones": [
+            "S"
+          ],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "282",
+      "titulo": "DTIE GRADO EN EDUCACIÓN PRIMARIA Y GRADO EN CC. ACTIV FÍSICA Y DEPORTE",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "10,841",
+          "valor": 10.841,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "284",
+      "titulo": "DTIE GRADO EN MATEMÁTICAS E INGENIERÍA INFORMÁTICA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "11,629",
+          "valor": 11.629,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "283",
+      "titulo": "DTIE GRADO EN MATEMÁTICAS Y GRADO EN FÍSICA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "12,755",
+          "valor": 12.755,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    },
+    {
+      "codigo": "267",
+      "titulo": "DTIE GRADO EN QUÍMICA Y GRADO EN INGENIERÍA QUÍMICA",
+      "variante": null,
+      "cupos": {
+        "general": {
+          "texto": "10,608",
+          "valor": 10.608,
+          "anotaciones": [],
+          "separadorDecimal": "coma"
+        },
+        "titulados": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores25": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores40": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        },
+        "mayores45": {
+          "texto": "---",
+          "valor": null,
+          "anotaciones": [],
+          "separadorDecimal": null
+        }
+      }
+    }
+  ],
+  "anomalias": [
+    {
+      "tipo": "separador_decimal_punto",
+      "codigo": "209",
+      "detalle": "GRADO EN BELLAS ARTES: cupo titulados escrito con punto decimal («7.3») en vez de coma."
+    },
+    {
+      "tipo": "guiones_distintos",
+      "codigo": "277",
+      "detalle": "GRADO EN ESTUDIOS DE COMUNICACIÓN Y MEDIOS/BACHELOR COMMUNICATION AND MEDIA STUDIOS: cupo mayores25 usa «----» (4 guiones) en lugar de «---»."
+    },
+    {
+      "tipo": "valor_minimo",
+      "codigo": "212",
+      "detalle": "GRADO EN FILOSOFIA: cupo general = 5 («5(S)»), el valor mínimo posible: probablemente no hubo corte efectivo."
+    },
+    {
+      "tipo": "precision_decimal_variable",
+      "codigo": null,
+      "detalle": "Las notas de cupo general mezclan decimales distintos: 1 decimal(es): 1 filas, 2 decimal(es): 15 filas, 3 decimal(es): 50 filas."
+    },
+    {
+      "tipo": "anotaciones_espaciado",
+      "codigo": null,
+      "detalle": "Las anotaciones del cupo general se escriben a veces con espacio («7,47 (NP)») y a veces pegadas («5,466(S)»): 8 y 21 filas."
+    },
+    {
+      "tipo": "titulos_sin_tilde",
+      "codigo": null,
+      "detalle": "Títulos escritos sin tilde en mayúsculas: GRADO EN BIOQUIMICA; GRADO EN ECONOMIA; GRADO EN FILOSOFIA; GRADO EN INGENIERIA EN INFORMÁTICA; GRADO EN OPTICA Y OPTOMETRIA; GRADO EN QUIMICA."
+    },
+    {
+      "tipo": "titulo_bilingue",
+      "codigo": null,
+      "detalle": "Título con doble denominación (castellano/inglés): GRADO EN ESTUDIOS DE COMUNICACIÓN Y MEDIOS/BACHELOR COMMUNICATION AND MEDIA STUDIOS."
+    }
+  ]
+}

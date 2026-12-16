@@ -1,0 +1,2131 @@
+{
+  "schemaVersion": 1,
+  "curso": "2026-2027",
+  "cursoAnterior": "2025-2026",
+  "sources": [
+    {
+      "id": "um-notas-corte-2026-2027",
+      "name": "Universidad de Murcia · Sección de Acceso, Admisión y Estudios de Grado · Notas de corte estudios de grado, curso 2026-2027 (definitivas)",
+      "sourceUrl": "https://www.um.es/documents/d/estudios/notas-de-corte-definitivas-2026-2027-pdf",
+      "status": "verified",
+      "period": "2026-2027",
+      "archivo": "data/fuentes/um-notas-corte-definitivas-2026-2027.pdf",
+      "sha256": "9733d378be868b81ecc85c9e389c8bf20dd4f68310e41bf4e07016d436c6a19f"
+    },
+    {
+      "id": "um-notas-corte-2025-2026",
+      "name": "Notas de corte de Grado — Universidad de Murcia (curso 2025-2026)",
+      "sourceUrl": "https://www.um.es",
+      "status": "verified",
+      "period": "Curso 2025-2026",
+      "sourceUrlEstado": "pendiente_de_localizar",
+      "nota": "Fuente: PDF oficial de la Universidad de Murcia «Notas de corte estudios de grado, curso 2025-2026». URL exacta pendiente de localizar; el PDF no está en el repo (lo subió el usuario el 2026-09-10). sourceUrl es solo el dominio.",
+      "archivo": null,
+      "sha256": null
+    }
+  ],
+  "entries": [
+    {
+      "slug": "grado-en-biologia-um",
+      "url": "/notas-de-corte/grado-en-biologia-um",
+      "prioridad": 1,
+      "grado": "Grado en Biología",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "220",
+      "tituloPdf": "GRADO EN BIOLOGÍA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 9.097,
+      "textoPdf": "9,097",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 9.056,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.041,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-bioquimica-um",
+      "url": "/notas-de-corte/grado-en-bioquimica-um",
+      "prioridad": 2,
+      "grado": "Grado en Bioquímica",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "218",
+      "tituloPdf": "GRADO EN BIOQUIMICA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 10.339,
+      "textoPdf": "10,339",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 9.51,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.829,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-biotecnologia-um",
+      "url": "/notas-de-corte/grado-en-biotecnologia-um",
+      "prioridad": 3,
+      "grado": "Grado en Biotecnología",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "200",
+      "tituloPdf": "GRADO EN BIOTECNOLOGÍA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 11.079,
+      "textoPdf": "11,079",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 11.232,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.153,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-ciencias-de-la-actividad-fisica-y-del-deporte-um",
+      "url": "/notas-de-corte/grado-en-ciencias-de-la-actividad-fisica-y-del-deporte-um",
+      "prioridad": 4,
+      "grado": "Grado en Ciencias de la Actividad Física y del Deporte",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "239",
+      "tituloPdf": "GRADO EN CC. DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 9.133,
+      "textoPdf": "9,133",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 9.301,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.168,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-ciencia-e-ingenieria-de-datos-um",
+      "url": "/notas-de-corte/grado-en-ciencia-e-ingenieria-de-datos-um",
+      "prioridad": 5,
+      "grado": "Grado en Ciencia e Ingeniería de Datos",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "278",
+      "tituloPdf": "GRADO EN CIENCIA E INGENIERÍA DE DATOS",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 11.613,
+      "textoPdf": "11,613",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 12.074,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.461,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-comunicacion-audiovisual-um",
+      "url": "/notas-de-corte/grado-en-comunicacion-audiovisual-um",
+      "prioridad": 6,
+      "grado": "Grado en Comunicación Audiovisual",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "201",
+      "tituloPdf": "GRADO EN COMUNICACIÓN AUDIOVISUAL",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 7.81,
+      "textoPdf": "7,81",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 6.77,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.04,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-criminologia-um",
+      "url": "/notas-de-corte/grado-en-criminologia-um",
+      "prioridad": 7,
+      "grado": "Grado en Criminología",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "222",
+      "tituloPdf": "GRADO EN CRIMINOLOGÍA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 9.224,
+      "textoPdf": "9,224",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 9.634,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.41,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-derecho-um",
+      "url": "/notas-de-corte/grado-en-derecho-um",
+      "prioridad": 8,
+      "grado": "Grado en Derecho",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "230",
+      "tituloPdf": "GRADO EN DERECHO",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 7.98,
+      "textoPdf": "7,98",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 8.489,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.509,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-educacion-infantil-um",
+      "url": "/notas-de-corte/grado-en-educacion-infantil-um",
+      "prioridad": 9,
+      "grado": "Grado en Educación Infantil",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "223",
+      "tituloPdf": "GRADO EN EDUCACIÓN INFANTIL",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 9.808,
+      "textoPdf": "9,808",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 9.592,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.216,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-educacion-primaria-um",
+      "url": "/notas-de-corte/grado-en-educacion-primaria-um",
+      "prioridad": 10,
+      "grado": "Grado en Educación Primaria",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "206",
+      "tituloPdf": "GRADO EN EDUCACIÓN PRIMARIA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 10.13,
+      "textoPdf": "10,13",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 9.77,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.36,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-enfermeria-cartagena-um",
+      "url": "/notas-de-corte/grado-en-enfermeria-cartagena-um",
+      "prioridad": 11,
+      "grado": "Grado en Enfermería (Cartagena)",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "238",
+      "tituloPdf": "GRADO EN ENFERMERÍA (C.A. CARTAGENA)",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 11.554,
+      "textoPdf": "11,554",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 11.75,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.196,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-enfermeria-lorca-um",
+      "url": "/notas-de-corte/grado-en-enfermeria-lorca-um",
+      "prioridad": 12,
+      "grado": "Grado en Enfermería (Lorca)",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "253",
+      "tituloPdf": "GRADO EN ENFERMERÍA (LORCA)",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 11.169,
+      "textoPdf": "11,169",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 11.615,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.446,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-enfermeria-murcia-um",
+      "url": "/notas-de-corte/grado-en-enfermeria-murcia-um",
+      "prioridad": 13,
+      "grado": "Grado en Enfermería (Murcia)",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "237",
+      "tituloPdf": "GRADO EN ENFERMERÍA (MURCIA)",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 11.869,
+      "textoPdf": "11,869",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 11.989,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.12,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-farmacia-um",
+      "url": "/notas-de-corte/grado-en-farmacia-um",
+      "prioridad": 14,
+      "grado": "Grado en Farmacia",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "245",
+      "tituloPdf": "GRADO EN FARMACIA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 11.611,
+      "textoPdf": "11,611",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 10.927,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.684,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-fisica-um",
+      "url": "/notas-de-corte/grado-en-fisica-um",
+      "prioridad": 15,
+      "grado": "Grado en Física",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "233",
+      "tituloPdf": "GRADO EN FÍSICA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 10.621,
+      "textoPdf": "10,621",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 11.569,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.948,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-fisioterapia-um",
+      "url": "/notas-de-corte/grado-en-fisioterapia-um",
+      "prioridad": 16,
+      "grado": "Grado en Fisioterapia",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "240",
+      "tituloPdf": "GRADO EN FISIOTERAPIA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 10.676,
+      "textoPdf": "10,676",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 10.474,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.202,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-ingenieria-en-informatica-um",
+      "url": "/notas-de-corte/grado-en-ingenieria-en-informatica-um",
+      "prioridad": 17,
+      "grado": "Grado en Ingeniería en Informática",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "221",
+      "tituloPdf": "GRADO EN INGENIERIA EN INFORMÁTICA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 8.867,
+      "textoPdf": "8,867",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 8.157,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.71,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-ingenieria-quimica-um",
+      "url": "/notas-de-corte/grado-en-ingenieria-quimica-um",
+      "prioridad": 18,
+      "grado": "Grado en Ingeniería Química",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "246",
+      "tituloPdf": "GRADO EN INGENIERÍA QUÍMICA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 9.684,
+      "textoPdf": "9,684",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 6.77,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 2.914,
+        "mismaBase": true,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-lengua-y-literatura-espanolas-um",
+      "url": "/notas-de-corte/grado-en-lengua-y-literatura-espanolas-um",
+      "prioridad": 19,
+      "grado": "Grado en Lengua y Literatura Españolas",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "207",
+      "tituloPdf": "GRADO EN LENGUA Y LITERATURA ESPAÑOLAS",
+      "curso": "2026-2027",
+      "turno": "General (opción no prioritaria de FP)",
+      "nota": 7.67,
+      "textoPdf": "7,67 (NP)",
+      "anotaciones": [
+        "NP"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 5.93,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.74,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-logopedia-um",
+      "url": "/notas-de-corte/grado-en-logopedia-um",
+      "prioridad": 20,
+      "grado": "Grado en Logopedia",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "204",
+      "tituloPdf": "GRADO EN LOGOPEDIA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 5.975,
+      "textoPdf": "5,975",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 6.372,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.397,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-marketing-um",
+      "url": "/notas-de-corte/grado-en-marketing-um",
+      "prioridad": 21,
+      "grado": "Grado en Marketing",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "252",
+      "tituloPdf": "GRADO EN MARKETING",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 7.14,
+      "textoPdf": "7,14",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 8.436,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -1.296,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-matematicas-um",
+      "url": "/notas-de-corte/grado-en-matematicas-um",
+      "prioridad": 22,
+      "grado": "Grado en Matemáticas",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "214",
+      "tituloPdf": "GRADO EN MATEMÁTICAS",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 11.011,
+      "textoPdf": "11,011",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 11.618,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.607,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-medicina-um",
+      "url": "/notas-de-corte/grado-en-medicina-um",
+      "prioridad": 23,
+      "grado": "Grado en Medicina",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "250",
+      "tituloPdf": "GRADO EN MEDICINA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 13,
+      "textoPdf": "13",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 12.965,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.035,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-odontologia-um",
+      "url": "/notas-de-corte/grado-en-odontologia-um",
+      "prioridad": 24,
+      "grado": "Grado en Odontología",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "202",
+      "tituloPdf": "GRADO EN ODONTOLOGÍA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 12.553,
+      "textoPdf": "12,553",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 12.548,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.005,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-pedagogia-um",
+      "url": "/notas-de-corte/grado-en-pedagogia-um",
+      "prioridad": 25,
+      "grado": "Grado en Pedagogía",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "232",
+      "tituloPdf": "GRADO EN PEDAGOGÍA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 7.915,
+      "textoPdf": "7,915",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 5.618,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 2.297,
+        "mismaBase": true,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-psicologia-um",
+      "url": "/notas-de-corte/grado-en-psicologia-um",
+      "prioridad": 26,
+      "grado": "Grado en Psicología",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "203",
+      "tituloPdf": "GRADO EN PSICOLOGÍA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 9.531,
+      "textoPdf": "9,531",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 8.685,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.846,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-publicidad-y-relaciones-publicas-um",
+      "url": "/notas-de-corte/grado-en-publicidad-y-relaciones-publicas-um",
+      "prioridad": 27,
+      "grado": "Grado en Publicidad y Relaciones Públicas",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "227",
+      "tituloPdf": "GRADO EN PUBLICIDAD Y RR. PÚBLICAS",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 7.755,
+      "textoPdf": "7,755",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 7.07,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.685,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-quimica-um",
+      "url": "/notas-de-corte/grado-en-quimica-um",
+      "prioridad": 28,
+      "grado": "Grado en Química",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "215",
+      "tituloPdf": "GRADO EN QUIMICA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 9.38,
+      "textoPdf": "9,38",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 7.068,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 2.312,
+        "mismaBase": true,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-traduccion-e-interpretacion-lengua-b-ingles-um",
+      "url": "/notas-de-corte/grado-en-traduccion-e-interpretacion-lengua-b-ingles-um",
+      "prioridad": 29,
+      "grado": "Grado en Traducción e Interpretación (Lengua B Inglés)",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "262",
+      "tituloPdf": "GRADO EN TRADUCCIÓN E INTERPRETACIÓN LENGUA B INGLÉS",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 6.614,
+      "textoPdf": "6,614",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 9.742,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -3.128,
+        "mismaBase": true,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-veterinaria-um",
+      "url": "/notas-de-corte/grado-en-veterinaria-um",
+      "prioridad": 30,
+      "grado": "Grado en Veterinaria",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "241",
+      "tituloPdf": "GRADO EN VETERINARIA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 11.28,
+      "textoPdf": "11,28",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 11.34,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.06,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "doble-grado-en-administracion-y-direccion-de-empresas-y-derecho-um",
+      "url": "/notas-de-corte/doble-grado-en-administracion-y-direccion-de-empresas-y-derecho-um",
+      "prioridad": 31,
+      "grado": "Doble Grado en Administración y Dirección de Empresas y Derecho",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "249",
+      "tituloPdf": "DTIE GRADO EN ADE Y GRADO EN DERECHO",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 10.749,
+      "textoPdf": "10,749",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 10.594,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.155,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "doble-grado-en-ciencias-de-la-actividad-fisica-y-del-deporte-y-nutricion-humana-y-dietetica-um",
+      "url": "/notas-de-corte/doble-grado-en-ciencias-de-la-actividad-fisica-y-del-deporte-y-nutricion-humana-y-dietetica-um",
+      "prioridad": 32,
+      "grado": "Doble Grado en Ciencias de la Actividad Física y del Deporte y Nutrición Humana y Dietética",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "279",
+      "tituloPdf": "DTIE GRADO EN CC. ACTIV FÍSICA Y DEPORTE Y GRADO EN NUTRICIÓN HUMANA Y DIETÉTICA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 9.641,
+      "textoPdf": "9,641",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 9.96,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.319,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "doble-grado-en-criminologia-y-seguridad-um",
+      "url": "/notas-de-corte/doble-grado-en-criminologia-y-seguridad-um",
+      "prioridad": 33,
+      "grado": "Doble Grado en Criminología y Seguridad",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "286",
+      "tituloPdf": "DTIE GRADO EN CRIMINOLOGÍA Y GRADO EN SEGURIDAD",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 9.338,
+      "textoPdf": "9,338",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 7.985,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.353,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "doble-grado-en-educacion-infantil-y-educacion-primaria-um",
+      "url": "/notas-de-corte/doble-grado-en-educacion-infantil-y-educacion-primaria-um",
+      "prioridad": 34,
+      "grado": "Doble Grado en Educación Infantil y Educación Primaria",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "280",
+      "tituloPdf": "DTIE GRADO EN EDUCACIÓN INFANTIL Y GRADO EN EDUCACIÓN PRIMARIA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 11.565,
+      "textoPdf": "11,565",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 10.35,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.215,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "doble-grado-en-educacion-primaria-y-ciencias-de-la-actividad-fisica-y-del-deporte-um",
+      "url": "/notas-de-corte/doble-grado-en-educacion-primaria-y-ciencias-de-la-actividad-fisica-y-del-deporte-um",
+      "prioridad": 35,
+      "grado": "Doble Grado en Educación Primaria y Ciencias de la Actividad Física y del Deporte",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "282",
+      "tituloPdf": "DTIE GRADO EN EDUCACIÓN PRIMARIA Y GRADO EN CC. ACTIV FÍSICA Y DEPORTE",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 10.841,
+      "textoPdf": "10,841",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 10.2,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.641,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "doble-grado-en-matematicas-e-ingenieria-informatica-um",
+      "url": "/notas-de-corte/doble-grado-en-matematicas-e-ingenieria-informatica-um",
+      "prioridad": 36,
+      "grado": "Doble Grado en Matemáticas e Ingeniería Informática",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "284",
+      "tituloPdf": "DTIE GRADO EN MATEMÁTICAS E INGENIERÍA INFORMÁTICA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 11.629,
+      "textoPdf": "11,629",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 9.924,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.705,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "doble-grado-en-matematicas-y-fisica-um",
+      "url": "/notas-de-corte/doble-grado-en-matematicas-y-fisica-um",
+      "prioridad": 37,
+      "grado": "Doble Grado en Matemáticas y Física",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "283",
+      "tituloPdf": "DTIE GRADO EN MATEMÁTICAS Y GRADO EN FÍSICA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 12.755,
+      "textoPdf": "12,755",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 12.802,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.047,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "doble-grado-en-quimica-e-ingenieria-quimica-um",
+      "url": "/notas-de-corte/doble-grado-en-quimica-e-ingenieria-quimica-um",
+      "prioridad": 38,
+      "grado": "Doble Grado en Química e Ingeniería Química",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "267",
+      "tituloPdf": "DTIE GRADO EN QUÍMICA Y GRADO EN INGENIERÍA QUÍMICA",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 10.608,
+      "textoPdf": "10,608",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General",
+        "nota": 10.758,
+        "anotaciones": [],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.15,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-administracion-y-direccion-de-empresas-um",
+      "url": "/notas-de-corte/grado-en-administracion-y-direccion-de-empresas-um",
+      "prioridad": 39,
+      "grado": "Grado en Administración y Dirección de Empresas",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "231",
+      "tituloPdf": "GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo, opción no prioritaria de FP)",
+      "nota": 7.47,
+      "textoPdf": "7,47 (NP) (S)",
+      "anotaciones": [
+        "NP",
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.474,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.996,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-bellas-artes-um",
+      "url": "/notas-de-corte/grado-en-bellas-artes-um",
+      "prioridad": 40,
+      "grado": "Grado en Bellas Artes",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "209",
+      "tituloPdf": "GRADO EN BELLAS ARTES",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo, opción no prioritaria de FP)",
+      "nota": 6.5,
+      "textoPdf": "6,5 (NP)(S)",
+      "anotaciones": [
+        "NP",
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 6.413,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.087,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-ciencias-politicas-gobierno-y-administracion-publica-um",
+      "url": "/notas-de-corte/grado-en-ciencias-politicas-gobierno-y-administracion-publica-um",
+      "prioridad": 41,
+      "grado": "Grado en Ciencias Políticas, Gobierno y Administración Pública",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "265",
+      "tituloPdf": "GRADO EN CC. POLÍTICAS, GOBIERNO Y ADMINISTRACIÓN PÚBLICA",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.466,
+      "textoPdf": "5,466(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.394,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.072,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-ciencia-y-tecnologia-de-los-alimentos-um",
+      "url": "/notas-de-corte/grado-en-ciencia-y-tecnologia-de-los-alimentos-um",
+      "prioridad": 42,
+      "grado": "Grado en Ciencia y Tecnología de los Alimentos",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "217",
+      "tituloPdf": "GRADO EN CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 6.11,
+      "textoPdf": "6,11",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 7.38,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -1.27,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-ciencia-y-tecnologia-geograficas-um",
+      "url": "/notas-de-corte/grado-en-ciencia-y-tecnologia-geograficas-um",
+      "prioridad": 43,
+      "grado": "Grado en Ciencia y Tecnología Geográficas",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "272",
+      "tituloPdf": "GRADO EN CIENCIA Y TECNOLOGÍA GEOGRÁFICAS",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.533,
+      "textoPdf": "5,533(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo, opción no prioritaria de FP)",
+        "nota": 5,
+        "anotaciones": [
+          "S",
+          "NP"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.533,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-ciencias-ambientales-um",
+      "url": "/notas-de-corte/grado-en-ciencias-ambientales-um",
+      "prioridad": 44,
+      "grado": "Grado en Ciencias Ambientales",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "219",
+      "tituloPdf": "GRADO EN CIENCIAS AMBIENTALES",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.966,
+      "textoPdf": "5,966(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo, opción no prioritaria de FP)",
+        "nota": 6.86,
+        "anotaciones": [
+          "S",
+          "NP"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.894,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-economia-um",
+      "url": "/notas-de-corte/grado-en-economia-um",
+      "prioridad": 45,
+      "grado": "Grado en Economía",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "229",
+      "tituloPdf": "GRADO EN ECONOMIA",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 7.278,
+      "textoPdf": "7,278(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 9.012,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -1.734,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-educacion-infantil-isen-um",
+      "url": "/notas-de-corte/grado-en-educacion-infantil-isen-um",
+      "prioridad": 46,
+      "grado": "Grado en Educación Infantil ISEN",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "242",
+      "tituloPdf": "GRADO EN EDUCACIÓN INFANTIL ISEN",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo, opción no prioritaria de FP)",
+      "nota": 7.13,
+      "textoPdf": "7,13 (NP) (S)",
+      "anotaciones": [
+        "NP",
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.893,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.237,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-educacion-primaria-isen-um",
+      "url": "/notas-de-corte/grado-en-educacion-primaria-isen-um",
+      "prioridad": 47,
+      "grado": "Grado en Educación Primaria ISEN",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "255",
+      "tituloPdf": "GRADO EN EDUCACIÓN PRIMARIA ISEN",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.678,
+      "textoPdf": "5,678(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.052,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.626,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-educacion-social-um",
+      "url": "/notas-de-corte/grado-en-educacion-social-um",
+      "prioridad": 48,
+      "grado": "Grado en Educación Social",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "225",
+      "tituloPdf": "GRADO EN EDUCACIÓN SOCIAL",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.633,
+      "textoPdf": "5,633(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.486,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.147,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-estudios-de-comunicacion-y-medios-um",
+      "url": "/notas-de-corte/grado-en-estudios-de-comunicacion-y-medios-um",
+      "prioridad": 49,
+      "grado": "Grado en Estudios de Comunicación y Medios",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "277",
+      "tituloPdf": "GRADO EN ESTUDIOS DE COMUNICACIÓN Y MEDIOS/BACHELOR COMMUNICATION AND MEDIA STUDIOS",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 6.899,
+      "textoPdf": "6,899(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 7.284,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.385,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-estudios-franceses-um",
+      "url": "/notas-de-corte/grado-en-estudios-franceses-um",
+      "prioridad": 50,
+      "grado": "Grado en Estudios Franceses",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "243",
+      "tituloPdf": "GRADO EN ESTUDIOS FRANCESES",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.625,
+      "textoPdf": "5,625(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.572,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.053,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-estudios-ingleses-um",
+      "url": "/notas-de-corte/grado-en-estudios-ingleses-um",
+      "prioridad": 51,
+      "grado": "Grado en Estudios Ingleses",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "213",
+      "tituloPdf": "GRADO EN ESTUDIOS INGLESES",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 7.422,
+      "textoPdf": "7,422(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.738,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.684,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-filologia-clasica-um",
+      "url": "/notas-de-corte/grado-en-filologia-clasica-um",
+      "prioridad": 52,
+      "grado": "Grado en Filología Clásica",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "216",
+      "tituloPdf": "GRADO EN FILOLOGÍA CLÁSICA",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 8.107,
+      "textoPdf": "8,107(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 7.557,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.55,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-filosofia-um",
+      "url": "/notas-de-corte/grado-en-filosofia-um",
+      "prioridad": 53,
+      "grado": "Grado en Filosofía",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "212",
+      "tituloPdf": "GRADO EN FILOSOFIA",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5,
+      "textoPdf": "5(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.386,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.386,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-gestion-de-informacion-y-contenidos-digitales-um",
+      "url": "/notas-de-corte/grado-en-gestion-de-informacion-y-contenidos-digitales-um",
+      "prioridad": 54,
+      "grado": "Grado en Gestión de Información y Contenidos Digitales",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "271",
+      "tituloPdf": "GRADO EN GESTIÓN DE INFORMACIÓN Y CONTENIDOS DIGITALES",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.972,
+      "textoPdf": "5,972(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 6,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.028,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-historia-um",
+      "url": "/notas-de-corte/grado-en-historia-um",
+      "prioridad": 55,
+      "grado": "Grado en Historia",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "211",
+      "tituloPdf": "GRADO EN HISTORIA",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.908,
+      "textoPdf": "5,908 (S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.25,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.658,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-historia-del-arte-um",
+      "url": "/notas-de-corte/grado-en-historia-del-arte-um",
+      "prioridad": 56,
+      "grado": "Grado en Historia del Arte",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "208",
+      "tituloPdf": "GRADO EN HISTORIA DEL ARTE",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.305,
+      "textoPdf": "5,305(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 6.413,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -1.108,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-nutricion-humana-y-dietetica-lorca-um",
+      "url": "/notas-de-corte/grado-en-nutricion-humana-y-dietetica-lorca-um",
+      "prioridad": 57,
+      "grado": "Grado en Nutrición Humana y Dietética (Lorca)",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "256",
+      "tituloPdf": "GRADO EN NUTRICIÓN HUMANA Y DIETÉTICA (LORCA)",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.503,
+      "textoPdf": "5,503(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 7.324,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -1.821,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-optica-y-optometria-um",
+      "url": "/notas-de-corte/grado-en-optica-y-optometria-um",
+      "prioridad": 58,
+      "grado": "Grado en Óptica y Optometría",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "205",
+      "tituloPdf": "GRADO EN OPTICA Y OPTOMETRIA",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 7.235,
+      "textoPdf": "7,235(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.458,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.777,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-periodismo-um",
+      "url": "/notas-de-corte/grado-en-periodismo-um",
+      "prioridad": 59,
+      "grado": "Grado en Periodismo",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "236",
+      "tituloPdf": "GRADO EN PERIODISMO",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 8.214,
+      "textoPdf": "8,214 (S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 6.268,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.946,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-relaciones-internacionales-um",
+      "url": "/notas-de-corte/grado-en-relaciones-internacionales-um",
+      "prioridad": 60,
+      "grado": "Grado en Relaciones Internacionales",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "261",
+      "tituloPdf": "GRADO EN RELACIONES INTERNACIONALES",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo, opción no prioritaria de FP)",
+      "nota": 9.47,
+      "textoPdf": "9,47(NP)(S)",
+      "anotaciones": [
+        "NP",
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.026,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 4.444,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-relaciones-laborales-y-recursos-humanos-um",
+      "url": "/notas-de-corte/grado-en-relaciones-laborales-y-recursos-humanos-um",
+      "prioridad": 61,
+      "grado": "Grado en Relaciones Laborales y Recursos Humanos",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "234",
+      "tituloPdf": "GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo, opción no prioritaria de FP)",
+      "nota": 7.59,
+      "textoPdf": "7,59(NP)(S)",
+      "anotaciones": [
+        "NP",
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.456,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 2.134,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-seguridad-um",
+      "url": "/notas-de-corte/grado-en-seguridad-um",
+      "prioridad": 62,
+      "grado": "Grado en Seguridad",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "260",
+      "tituloPdf": "GRADO EN SEGURIDAD",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo, opción no prioritaria de FP)",
+      "nota": 6.07,
+      "textoPdf": "6,07(NP)(S)",
+      "anotaciones": [
+        "NP",
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo, opción no prioritaria de FP)",
+        "nota": 5,
+        "anotaciones": [
+          "S",
+          "NP"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.07,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-sociologia-um",
+      "url": "/notas-de-corte/grado-en-sociologia-um",
+      "prioridad": 63,
+      "grado": "Grado en Sociología",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "259",
+      "tituloPdf": "GRADO EN SOCIOLOGÍA",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.762,
+      "textoPdf": "5,762 (S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo, opción no prioritaria de FP)",
+        "nota": 9.2,
+        "anotaciones": [
+          "S",
+          "NP"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -3.438,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-terapia-ocupacional-um",
+      "url": "/notas-de-corte/grado-en-terapia-ocupacional-um",
+      "prioridad": 64,
+      "grado": "Grado en Terapia Ocupacional",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "276",
+      "tituloPdf": "GRADO EN TERAPIA OCUPACIONAL",
+      "curso": "2026-2027",
+      "turno": "General (opción no prioritaria de FP)",
+      "nota": 6.93,
+      "textoPdf": "6,93(NP)",
+      "anotaciones": [
+        "NP"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.901,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 1.029,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "grado-en-trabajo-social-um",
+      "url": "/notas-de-corte/grado-en-trabajo-social-um",
+      "prioridad": 65,
+      "grado": "Grado en Trabajo Social",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "226",
+      "tituloPdf": "GRADO EN TRABAJO SOCIAL",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo, opción no prioritaria de FP)",
+      "nota": 7.29,
+      "textoPdf": "7,29(NP)(S)",
+      "anotaciones": [
+        "NP",
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo, opción no prioritaria de FP)",
+        "nota": 7.43,
+        "anotaciones": [
+          "S",
+          "NP"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.14,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-traduccion-e-interpretacion-lengua-b-frances-um",
+      "url": "/notas-de-corte/grado-en-traduccion-e-interpretacion-lengua-b-frances-um",
+      "prioridad": 66,
+      "grado": "Grado en Traducción e Interpretación (Lengua B Francés)",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "262",
+      "tituloPdf": "GRADO EN TRADUCCIÓN E INTERPRETACIÓN LENGUA B FRANCÉS",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 5.865,
+      "textoPdf": "5,865(S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 6.643,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.778,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    },
+    {
+      "slug": "grado-en-turismo-murcia-um",
+      "url": "/notas-de-corte/grado-en-turismo-murcia-um",
+      "prioridad": 67,
+      "grado": "Grado en Turismo (Murcia)",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "247",
+      "tituloPdf": "GRADO EN TURISMO (MURCIA)",
+      "curso": "2026-2027",
+      "turno": "General",
+      "nota": 5.787,
+      "textoPdf": "5,787",
+      "anotaciones": [],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 5.756,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": 0.031,
+        "mismaBase": false,
+        "mostrar": false
+      }
+    },
+    {
+      "slug": "doble-grado-en-educacion-infantil-y-educacion-primaria-isen-um",
+      "url": "/notas-de-corte/doble-grado-en-educacion-infantil-y-educacion-primaria-isen-um",
+      "prioridad": 68,
+      "grado": "Doble Grado en Educación Infantil y Educación Primaria ISEN",
+      "universidad": "Universidad de Murcia",
+      "comunidad": "Región de Murcia",
+      "codigo": "281",
+      "tituloPdf": "DTIE GRADO EN EDUCACIÓN INFANTIL Y GRADO EN EDUCACIÓN PRIMARIA ISEN",
+      "curso": "2026-2027",
+      "turno": "General (2º plazo)",
+      "nota": 7.177,
+      "textoPdf": "7,177 (S)",
+      "anotaciones": [
+        "S"
+      ],
+      "checkedAt": "2026-12-15",
+      "sourceId": "um-notas-corte-2026-2027",
+      "historico": {
+        "curso": "2025-2026",
+        "turno": "General (2º plazo)",
+        "nota": 7.89,
+        "anotaciones": [
+          "S"
+        ],
+        "sourceId": "um-notas-corte-2025-2026"
+      },
+      "evolucion": {
+        "diferencia": -0.713,
+        "mismaBase": true,
+        "mostrar": true
+      }
+    }
+  ]
+}

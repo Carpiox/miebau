@@ -34,7 +34,10 @@ test('ejemplo resuelto: cuentas comprobadas a mano', () => {
   assert.ok(texto.includes('la media es 8,875'));
   assert.ok(texto.includes('0,6 × 9,6 + 0,4 × 8,875 = 9,31'));
   assert.ok(texto.includes('9,31 + 1,9 + 1,7 = 12,91 sobre 14'));
-  assert.ok(texto.includes('12,965'));
+  // Medicina 2026-2027: corte 13 (PDF oficial); 13 - 12,91 = 0,09 -> subir Biología 0,09 / 0,2 = 0,45 puntos (9,5 -> 9,95)
+  assert.ok(texto.includes('La nota de corte de Medicina del curso 2026-2027 fue 13'));
+  assert.ok(texto.includes('0,09 de diferencia'));
+  assert.ok(texto.includes('subir Biología de 9,5 a 9,95'));
 });
 
 test('FAQ: entre 5 y 7 preguntas, JSON-LD único y coincide con el texto visible', () => {

@@ -10,7 +10,7 @@ import { buildEntras, normalizarTitulacion, validarMapeo, validarPonderaciones }
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const leer = (ruta) => JSON.parse(readFileSync(path.join(ROOT, ruta), 'utf8'));
-const notas = leer('data/notas-corte-2026.json');
+const notas = leer('data/notas-corte-umu.json');
 const ponderacionesReales = leer('data/ponderaciones-umu-2027-2028.json');
 const mapeoReal = leer('data/mapeo-umu-manual.json');
 const generado = leer('data/entras-carrera.json');
@@ -19,7 +19,7 @@ const porSlug = Object.fromEntries(generado.titulaciones.map((t) => [t.slug, t])
 const entrada = (grado, extra = {}) => ({
   slug: grado.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
   url: '/x', prioridad: 1, grado, universidad: 'Universidad de Murcia', comunidad: 'Región de Murcia',
-  curso: '2025-2026', turno: 'General', nota: 9, checkedAt: '2026-09-10', sourceId: notas.sources[0].id, ...extra,
+  curso: '2026-2027', turno: 'General', nota: 9, checkedAt: '2026-12-15', sourceId: notas.sources[0].id, ...extra,
 });
 
 // Fixture sintética con nombres genéricos de titulaciones (no es la tabla real).
@@ -107,9 +107,9 @@ test('los coeficientes del JSON salen tal cual de la tabla oficial extraída', (
   assert.deepEqual(medicina, ['2º idioma:0.1', 'Matemáticas II:0.2', 'Física:0.2', 'Geología y Ciencias Ambientales:0.1', 'Biología:0.2', 'Química:0.2']);
 });
 
-test('las notas de 2º plazo y la de valor 5,000 no son comparables', () => {
+test('las notas de 2º plazo, de opción no prioritaria de FP y la de valor 5,000 no son comparables', () => {
   const noComparables = generado.titulaciones.filter((t) => !t.notaCorte.comparable);
-  assert.equal(noComparables.length, notas.entries.filter((e) => e.turno.includes('2º plazo')).length);
+  assert.equal(noComparables.length, notas.entries.filter((e) => e.turno !== 'General').length);
   const cinco = generado.titulaciones.filter((t) => t.notaCorte.valor === 5);
   assert(cinco.length >= 1 && cinco.every((t) => t.notaCorte.motivosNoComparable.includes('VALOR_MINIMO_SIN_CORTE_EFECTIVO')));
   assert(generado.titulaciones.filter((t) => t.notaCorte.plazo === 'primero').every((t) => t.notaCorte.comparable));

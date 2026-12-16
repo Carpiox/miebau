@@ -7,10 +7,11 @@ import { ROBOTS_NOINDEX_META, notaCorteNoindex } from './indexacion.mjs';
 import { ADSENSE_META, FONT_LINKS, renderFooter, renderNav } from './build-nav-footer.mjs';
 import { socialMetaBlock } from './seo-meta.mjs';
 import { pickDescription, pickTitle } from './seo-text.mjs';
+import { etiquetaAnotaciones } from './build-notas-corte-datos.mjs';
 import { ramaDe, relacionadas, renderDirectorioRamas } from './notas-corte-ramas.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DATA_PATH = path.join(ROOT, 'data', 'notas-corte-2026.json');
+const DATA_PATH = path.join(ROOT, 'data', 'notas-corte-umu.json');
 const OUTPUT_DIR = path.join(ROOT, 'notas-de-corte');
 const HUB_PATH = path.join(ROOT, 'notas-de-corte.html');
 const TABLE_START = '<!-- notas-corte-table:generated:start -->';
@@ -80,6 +81,10 @@ function validateData(data) {
     assert(Number.isFinite(nota) && nota > 0 && nota <= 14, `Nota de corte fuera de rango en ${entry.slug}: ${entry.nota}`);
     assert(/^\d{4}-\d{2}-\d{2}$/.test(entry.checkedAt || ''), `checkedAt inválido en ${entry.slug}`);
     assert(entry.sourceId && sourceIds.has(entry.sourceId), `sourceId inexistente o no verificado en ${entry.slug}`);
+    assert(Array.isArray(entry.anotaciones), `Faltan las anotaciones del PDF en ${entry.slug}`);
+    const h = entry.historico;
+    assert(h && h.curso && Number(h.nota) > 0 && Number(h.nota) <= 14 && sourceIds.has(h.sourceId), `Histórico incompleto en ${entry.slug}`);
+    assert(entry.evolucion && Number.isFinite(entry.evolucion.diferencia), `Falta la evolución en ${entry.slug}`);
   }
 
   return data;
@@ -97,17 +102,37 @@ function renderBreadcrumb(entry) {
   }).replace(/</g, '\\u003c');
 }
 
-function cupoNote(turno) {
-  const isSegundoPlazo = turno.includes('2º plazo');
-  const isNoPrioritariaFP = turno.includes('no prioritaria de FP');
-  if (!isSegundoPlazo && !isNoPrioritariaFP) return '';
-  if (isSegundoPlazo && isNoPrioritariaFP) {
-    return ' <strong>Importante:</strong> este dato corresponde al segundo plazo de preinscripción y a la opción no prioritaria de Formación Profesional, no a la nota de corte ordinaria del cupo general en primer plazo.';
-  }
-  if (isSegundoPlazo) {
-    return ' <strong>Importante:</strong> este dato corresponde al segundo plazo de preinscripción, no a la nota de corte ordinaria del cupo general en primer plazo (que la fuente oficial no publicó sin esa anotación para este grado).';
-  }
-  return ' <strong>Importante:</strong> este dato corresponde a la opción no prioritaria de Formación Profesional dentro del cupo general.';
+const NO_COMPARABLE = 'Comparación no disponible: datos no homogéneos entre cursos';
+const LEYENDA = {
+  S: '(S) Segundo Plazo',
+  NP: '(NP) Opción NO PRIORITARIA de Formación Profesional (leyenda del PDF para el cupo general)',
+};
+const LEYENDA_NOTA = 'La nota de corte indicada corresponde a la última persona matriculada una vez finalizado el proceso de admisión.';
+
+const fmtDif = (d) => `${d > 0 ? '+' : d < 0 ? '-' : ''}${formatNota(Math.abs(d))}`;
+
+// Muestra la nota tal cual la publica la UMU, con su anotación y la leyenda literal del PDF.
+// No interpreta más allá de esa leyenda.
+function renderPlazos(entry) {
+  const h = entry.historico;
+  const leyenda = [...new Set([...entry.anotaciones, ...h.anotaciones])].map((a) => `<li>${escapeHtml(LEYENDA[a])}</li>`).join('');
+  const anotadas = entry.anotaciones.length
+    ? `Anotaciones en el PDF: ${entry.anotaciones.map((a) => `(${a})`).join(' ')}.`
+    : 'El PDF no lleva ninguna anotación en esta nota.';
+  return `
+        <h2>Cómo publica la UMU esta nota</h2>
+        <p>Para ${escapeHtml(entry.curso)} la UMU publica en el cupo general: <code>${escapeHtml(entry.textoPdf)}</code>. ${anotadas}</p>
+        ${leyenda ? `<p>Leyenda del PDF:</p><ul>${leyenda}</ul>` : ''}
+        <p>${LEYENDA_NOTA}</p>
+        <p>La nota de ${escapeHtml(h.curso)} (${formatNota(h.nota)}) procede del PDF oficial de ese curso${h.anotaciones.length ? `, con las anotaciones ${h.anotaciones.map((a) => `(${a})`).join(' ')}` : ', sin anotaciones'}.</p>`;
+}
+
+function renderEvolucion(entry) {
+  const h = entry.historico;
+  if (!entry.evolucion.mostrar) return `<p><strong>Evolución:</strong> ${NO_COMPARABLE}.</p>`;
+  const d = entry.evolucion.diferencia;
+  const verbo = d > 0 ? `sube ${formatNota(d)} puntos` : d < 0 ? `baja ${formatNota(-d)} puntos` : 'se mantiene igual';
+  return `<p><strong>Evolución:</strong> la nota de corte ${verbo} respecto a ${escapeHtml(h.curso)} (de ${formatNota(h.nota)} a ${formatNota(entry.nota)}). Es un dato retrospectivo, no una garantía para el curso siguiente.</p>`;
 }
 
 // Abreviaturas habituales, solo para los títulos/descripciones que no caben en
@@ -120,33 +145,53 @@ const GRADO_ABBREVIATIONS = [
   ['Nutrición Humana y Dietética', 'Nutrición y Dietética'],
   ['Ingeniería Informática', 'Ing. Informática'],
   ['Gobierno y Administración Pública', 'Gobierno y Admin. Pública'],
+  ['Traducción e Interpretación (Lengua B ', 'Traducción (Lengua B '],
+  ['Traducción (Lengua B Inglés)', 'Traducción (Inglés)'],
+  ['Traducción (Lengua B Francés)', 'Traducción (Francés)'],
 ];
-const UNIVERSITY_ABBREVIATIONS = { 'Universidad de Murcia': 'UMU' };
+
+// Segundo nivel de abreviatura, solo para los nombres que siguen sin caber.
+const GRADO_ABBREVIATIONS_2 = [
+  ['Nutrición y Dietética', 'Nutrición'],
+  ['Educación Infantil y Primaria', 'Infantil y Primaria'],
+  ['Ing. Informática', 'Informática'],
+  ['Ciencias Políticas, Gobierno y Admin. Pública', 'Ciencias Políticas y Gobierno'],
+  ['Doble grado ', 'Doble '],
+];
 
 function gradoVariants(grado) {
   const plain = grado.replace(/^Doble Grado en /, 'Doble grado ').replace(/^Grado en /, '');
   const short = GRADO_ABBREVIATIONS.reduce((text, [long, abbr]) => text.replace(long, abbr), plain);
-  return short === plain ? [plain] : [plain, short];
+  const shorter = GRADO_ABBREVIATIONS_2.reduce((text, [long, abbr]) => text.replace(long, abbr), short);
+  return [...new Set([plain, short, shorter])];
 }
 
 // Título (≤60) y descripción (120-155) con la palabra clave «Nota de corte» y el
 // grado al principio. Cada ficha es única porque lleva el nombre del grado.
 function seoTextFor(entry) {
-  const uni = UNIVERSITY_ABBREVIATIONS[entry.universidad] || entry.universidad;
   const grados = gradoVariants(entry.grado);
   const nota = formatNota(entry.nota);
-  const titles = grados.flatMap((g) => [
-    `Nota de corte ${g} · ${uni} ${entry.curso} · Miebau`,
-    `Nota de corte ${g} · ${uni} ${entry.curso}`,
-    `Nota de corte ${g} · ${uni}`,
-    `Nota de corte ${g}`,
-  ]);
+  const etiqueta = etiquetaAnotaciones(entry.anotaciones);
+  const cupo = etiqueta ? `cupo general (${etiqueta})` : 'cupo general';
+  const patrones = [
+    (g) => `Nota de corte de ${g} en la UMU 2026-2027`,
+    (g) => `Nota de corte ${g} en la UMU 2026-2027`,
+    (g) => `Nota de corte de ${g} UMU 2026-2027`,
+    (g) => `Nota de corte ${g} UMU 2026-2027`,
+    (g) => `Nota de corte ${g} UMU 2026-27`,
+    (g) => `Nota de corte ${g} 2026-27`,
+    (g) => `Nota de corte ${g}`,
+  ];
+  // Se prefiere conservar el patrón completo con el nombre abreviado antes que perder el año.
+  const titles = patrones.flatMap((patron) => grados.map(patron));
+  const prev = formatNota(entry.historico.nota);
   const descriptions = grados.flatMap((g) => [
-    `Nota de corte de ${g} en ${entry.universidad}: ${nota} en el cupo ${entry.turno}, curso ${entry.curso}. Fuente oficial verificada.`,
-    `Nota de corte de ${g} en ${uni}: ${nota} en el cupo ${entry.turno}, curso ${entry.curso}. Fuente oficial verificada.`,
-    `Nota de corte de ${g} en ${uni}: ${nota}, cupo ${entry.turno}, curso ${entry.curso}. Fuente oficial verificada.`,
-    `Nota de corte de ${g} (${uni}): ${nota}, cupo ${entry.turno}, ${entry.curso}. Fuente oficial verificada.`,
-    `Nota de corte de ${g} (${uni}): ${nota} en ${entry.curso}. Fuente oficial verificada.`,
+    `Nota de corte de ${g} en la Universidad de Murcia, curso 2026-2027: ${nota} (${cupo}). Curso anterior: ${prev}. Fuente oficial verificada.`,
+    `Nota de corte de ${g} en la UMU 2026-2027: ${nota} (${cupo}). Curso anterior: ${prev}. Fuente oficial verificada.`,
+    `Nota de corte de ${g} en la UMU 2026-2027: ${nota} (${cupo}); en 2025-2026 fue ${prev}. Fuente oficial.`,
+    `Nota de corte de ${g} en la UMU 2026-2027: ${nota}, ${cupo}. En 2025-2026: ${prev}. Fuente oficial.`,
+    `Nota de corte de ${g} en la UMU 2026-2027: ${nota}. En 2025-2026: ${prev}. Fuente oficial verificada.`,
+    `Nota de corte de ${g} en la UMU 2026-2027: ${nota}; 2025-2026: ${prev}. Fuente oficial.`,
   ]);
   return {
     title: pickTitle(titles, { label: `título de ${entry.slug}` }),
@@ -216,6 +261,15 @@ function renderRelacionadas(data, entry) {
         <ul class="notas-directorio">${lista.map((e) => `<li><a href="${escapeHtml(e.url)}">Nota de corte de ${escapeHtml(e.grado)}</a> (${formatNota(e.nota)})</li>`).join('')}</ul>`;
 }
 
+function renderFuenteHistorica(data, entry) {
+  const h = data.sources.find((item) => item.id === entry.historico.sourceId);
+  const pendiente = h.sourceUrlEstado === 'pendiente_de_localizar';
+  return `<li>
+            <a href="${escapeHtml(h.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(h.name)}</a>
+            <span class="source-status">${pendiente ? 'Histórico · fuente: PDF oficial UMU 2025-26, URL pendiente de localizar' : 'Histórico'}</span>
+          </li>`;
+}
+
 function renderProfile(data, entry) {
   const source = data.sources.find((item) => item.id === entry.sourceId);
   const canonical = `https://miebau.es${entry.url}`;
@@ -244,27 +298,31 @@ ${notaCorteNoindex(entry, source) ? `  ${ROBOTS_NOINDEX_META}\n` : ''}${socialMe
   ${renderNav('notas-de-corte')}
   <main class="page">
     <header class="content-hero">
-      <span class="eyebrow">Nota de corte verificada · ${escapeHtml(entry.curso)}</span>
-      <h1>${escapeHtml(entry.grado)} en ${escapeHtml(entry.universidad)}</h1>
-      <p>Nota de corte del cupo ${escapeHtml(entry.turno)} en ${escapeHtml(entry.comunidad)}, verificada con fuente oficial.</p>
+      <span class="eyebrow">Nota de corte oficial · curso ${escapeHtml(entry.curso)}</span>
+      <h1>Nota de corte de ${escapeHtml(entry.grado)} en la ${escapeHtml(entry.universidad)} (${escapeHtml(entry.curso)})</h1>
+      <p>Nota de corte del cupo ${escapeHtml(entry.turno)} en ${escapeHtml(entry.comunidad)}, con la del curso ${escapeHtml(entry.historico.curso)} al lado, según las publicaciones oficiales de la universidad.</p>
     </header>
 
     <section class="contact-grid profile-page-grid">
       <article class="card prose">
         <h2>Nota de corte</h2>
         <dl class="profile-facts">
-          <div><dt>Nota de corte</dt><dd>${formatNota(entry.nota)}</dd></div>
+          <div><dt>Nota de corte ${escapeHtml(entry.curso)}</dt><dd>${formatNota(entry.nota)}</dd></div>
+          <div><dt>Nota de corte ${escapeHtml(entry.historico.curso)}</dt><dd>${formatNota(entry.historico.nota)}</dd></div>
+          <div><dt>Evolución</dt><dd>${entry.evolucion.mostrar ? fmtDif(entry.evolucion.diferencia) : 'No disponible'}</dd></div>
           <div><dt>Cupo</dt><dd>${escapeHtml(entry.turno)}</dd></div>
-          <div><dt>Curso</dt><dd>${escapeHtml(entry.curso)}</dd></div>
         </dl>
-        <p>Recuerda que la nota de corte es un dato retrospectivo: la marcó el último estudiante admitido el curso citado, no un mínimo fijado de antemano. Sirve como referencia, no como garantía para el curso siguiente.${cupoNote(entry.turno)}</p>
+        <p>Recuerda que la nota de corte es un dato retrospectivo: la marcó el último estudiante admitido el curso citado, no un mínimo fijado de antemano. Sirve como referencia, no como garantía para el curso siguiente.</p>
+        ${renderEvolucion(entry)}
+${renderPlazos(entry)}
 ${renderPonderaciones(entry)}
-        <h2>Fuente oficial</h2>
+        <h2>Fuentes oficiales</h2>
         <ul class="profile-source-list">
           <li>
             <a href="${escapeHtml(source.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.name)}</a>
             <span class="source-status source-status-verified">Fuente oficial verificada · Comprobado el ${escapeHtml(displayDate(entry.checkedAt))}</span>
           </li>
+          ${renderFuenteHistorica(data, entry)}
         </ul>
 
         ${renderRelacionadas(data, entry)}
@@ -299,34 +357,28 @@ function uniqueValues(entries, key) {
 }
 
 // Tabla estática con TODAS las notas de corte publicadas. Es HTML real (no se
-// pinta con JavaScript) y no enlaza a las fichas individuales.
+// pinta con JavaScript) y enlaza a cada ficha.
 // js/notas-de-corte.js solo filtra y ordena estas filas.
 function renderCutoffTable(data) {
   const entries = [...data.entries].sort((left, right) => Number(right.nota) - Number(left.nota) || left.grado.localeCompare(right.grado, 'es'));
-  if (entries.length === 0) {
-    return `${TABLE_START}
-    <section class="card" aria-labelledby="cutoffTableTitle">
-      <h2 class="card-title" id="cutoffTableTitle">Notas de corte publicadas</h2>
-      <p class="catalog-empty-state">Todavía no hay notas de corte verificadas publicadas. Iremos añadiendo universidades a medida que verifiquemos cada fuente oficial — sin datos inventados ni de relleno.</p>
-    </section>
-    ${TABLE_END}`;
-  }
+  assert(entries.length > 0, 'El hub necesita al menos una nota de corte');
   const universities = uniqueValues(entries, 'universidad');
-  const courses = uniqueValues(entries, 'curso');
-  const heading = `Notas de corte de grado · ${universities.join(' y ')} · curso ${courses.join(' y ')}`;
+  const curso = entries[0].curso;
+  const previo = entries[0].historico.curso;
+  const heading = `Notas de corte de grado · ${universities.join(' y ')} · curso ${curso}`;
+  const marca = (anot) => { const e = etiquetaAnotaciones(anot); return e ? ` <span class="nota-plazo">(${escapeHtml(e)})</span>` : ''; };
   const rows = entries.map((entry) => `
-          <tr data-grado="${escapeHtml(entry.grado)}" data-universidad="${escapeHtml(entry.universidad)}" data-comunidad="${escapeHtml(entry.comunidad)}" data-nota="${entry.nota}">
-            <th scope="row">${escapeHtml(entry.grado)}</th>
-            <td>${escapeHtml(entry.universidad)}</td>
-            <td>${escapeHtml(entry.curso)}</td>
-            <td>${escapeHtml(entry.turno)}</td>
-            <td><strong>${formatNota(entry.nota)}</strong></td>
+          <tr data-grado="${escapeHtml(entry.grado)}" data-universidad="${escapeHtml(entry.universidad)}" data-comunidad="${escapeHtml(entry.comunidad)}" data-nota="${entry.nota}" data-nota-anterior="${entry.historico.nota}" data-evolucion="${entry.evolucion.mostrar ? entry.evolucion.diferencia : ''}">
+            <th scope="row"><a href="${escapeHtml(entry.url)}">${escapeHtml(entry.grado)}</a></th>
+            <td><strong>${formatNota(entry.nota)}</strong>${marca(entry.anotaciones)}</td>
+            <td>${formatNota(entry.historico.nota)}${marca(entry.historico.anotaciones)}</td>
+            <td>${entry.evolucion.mostrar ? fmtDif(entry.evolucion.diferencia) : `<span class="nota-plazo">${NO_COMPARABLE}</span>`}</td>
           </tr>`).join('');
   const sources = data.sources
-    .filter((source) => entries.some((entry) => entry.sourceId === source.id))
     .map((source) => {
-      const checkedAt = entries.find((entry) => entry.sourceId === source.id).checkedAt;
-      return `<a href="${escapeHtml(source.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.name)}</a> · comprobado el ${escapeHtml(displayDate(checkedAt))}`;
+      const checkedAt = entries.find((entry) => entry.sourceId === source.id)?.checkedAt;
+      const nota = source.sourceUrlEstado === 'pendiente_de_localizar' ? ' (histórico; URL del PDF pendiente de localizar)' : checkedAt ? ` · comprobado el ${escapeHtml(displayDate(checkedAt))}` : '';
+      return `<a href="${escapeHtml(source.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.name)}</a>${nota}`;
     })
     .join('; ');
   return `${TABLE_START}
@@ -334,13 +386,14 @@ function renderCutoffTable(data) {
       <div class="section-title-area"><h2 id="cutoffTableTitle">${escapeHtml(heading)}</h2><span class="badge-count" id="cutoffCount" aria-live="polite">${entries.length} resultados</span></div>
       <div class="table-scroll">
         <table class="cutoff-table" id="cutoffTable" aria-labelledby="cutoffTableTitle">
-          <thead><tr><th scope="col">Grado</th><th scope="col">Universidad</th><th scope="col">Curso</th><th scope="col">Cupo</th><th scope="col">Nota de corte</th></tr></thead>
+          <thead><tr><th scope="col">Titulación</th><th scope="col">Nota ${escapeHtml(curso)}</th><th scope="col">Nota ${escapeHtml(previo)}</th><th scope="col">Evolución</th></tr></thead>
           <tbody id="cutoffBody">${rows}
           </tbody>
         </table>
       </div>
       <p class="cutoff-empty" id="cutoffEmpty" hidden>No hay coincidencias. Prueba a cambiar los filtros.</p>
-      <p><strong>Fuente oficial:</strong> ${sources}.</p>
+      <p>Todas son del cupo general de la Universidad de Murcia. Las anotaciones (S) Segundo Plazo y (NP) Opción no prioritaria de FP son de la propia UMU (leyenda literal del PDF en cada ficha). La evolución solo se muestra si las anotaciones son iguales en los dos cursos y la diferencia no supera 2 puntos.</p>
+      <p><strong>Fuentes oficiales:</strong> ${sources}.</p>
     </section>
     ${TABLE_END}`;
 }
@@ -372,7 +425,7 @@ function renderDirectorio(data) {
   return `${DIR_START}
     <section class="card prose" aria-labelledby="directorioTitle" id="directorio">
       <h2 id="directorioTitle">Notas de corte de la Universidad de Murcia por área de estudio</h2>
-      <p>Una ficha por titulación con su nota de corte del curso ${escapeHtml(data.entries[0].curso)}, agrupadas por área para que compares grados parecidos. Las marcadas como «2.º plazo» tienen una nota de segundo plazo que no es comparable con la ordinaria.</p>
+      <p>Una ficha por titulación con su nota de corte del curso ${escapeHtml(data.entries[0].curso)} y la del curso anterior, agrupadas por área para que compares grados parecidos. Las marcadas como «2.º plazo» o «FP no prioritaria» llevan esa anotación en el PDF de la UMU; se explica en cada ficha.</p>
       ${renderDirectorioRamas(data.entries)}
     </section>
     ${DIR_END}`;

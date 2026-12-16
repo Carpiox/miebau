@@ -6,7 +6,7 @@
 //   node scripts/build-entras-carrera.mjs --check   # falla si no coincide
 //
 // Entradas:
-//  · data/notas-corte-2026.json            (68 titulaciones, curso 2025-2026)
+//  · data/notas-corte-umu.json             (68 titulaciones, curso 2026-2027 + histórico 2025-2026)
 //  · data/ponderaciones-umu-2027-2028.json (62 titulaciones × 26 materias; sale
 //    de scripts/extraer-ponderaciones-umu-2027.py). Opcional: si falta, todas
 //    las titulaciones quedan «pendiente» y ninguna es calculable.
@@ -26,7 +26,7 @@ import path from 'node:path';
 import { ETIQUETA_CURSO, REGLAS_ACCESO, REGLAS_DISTRITO } from '../js/lib/nota-pau.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const NOTAS_PATH = path.join(ROOT, 'data', 'notas-corte-2026.json');
+const NOTAS_PATH = path.join(ROOT, 'data', 'notas-corte-umu.json');
 const PONDERACIONES_PATH = path.join(ROOT, 'data', 'ponderaciones-umu-2027-2028.json');
 const MAPEO_PATH = path.join(ROOT, 'data', 'mapeo-umu-manual.json');
 const OUTPUT_PATH = path.join(ROOT, 'data', 'entras-carrera.json');
@@ -78,13 +78,15 @@ const mismaSecuencia = (a, b) => a.length === b.length && a.every((p, i) => p ==
 function plazoDe(turno) {
   const segundo = turno.includes('2º plazo');
   if (segundo && turno.includes('no prioritaria de FP')) return 'segundo-np-fp';
-  return segundo ? 'segundo' : 'primero';
+  if (segundo) return 'segundo';
+  return /no prioritaria de FP/.test(turno) ? 'np-fp' : 'primero';
 }
 
 function notaCorteDe(entry) {
   const plazo = plazoDe(entry.turno);
   const motivosNoComparable = [];
-  if (plazo !== 'primero') motivosNoComparable.push('NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO');
+  if (plazo === 'np-fp') motivosNoComparable.push('OPCION_NO_PRIORITARIA_FP');
+  else if (plazo !== 'primero') motivosNoComparable.push('NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO');
   if (Number(entry.nota) === 5) motivosNoComparable.push('VALOR_MINIMO_SIN_CORTE_EFECTIVO');
   return {
     valor: Number(entry.nota),
@@ -258,7 +260,7 @@ export function buildEntras({ notas, ponderaciones = null, mapeo = { entradas: [
     etiquetaCurso: ETIQUETA_CURSO,
     generado: fechas[fechas.length - 1],
     origen: {
-      notasCorte: { archivo: 'data/notas-corte-2026.json', curso: notas.entries[0]?.curso ?? null, sourceIds: notas.sources.map((s) => s.id) },
+      notasCorte: { archivo: 'data/notas-corte-umu.json', curso: notas.entries[0]?.curso ?? null, sourceIds: notas.sources.map((s) => s.id) },
       ponderaciones: ponderaciones
         ? { archivo: 'data/ponderaciones-umu-2027-2028.json', curso: ponderaciones.curso, estado: ponderaciones.estado, fuente: ponderaciones.fuente.id, sha256: ponderaciones.fuente.sha256 ?? null }
         : { archivo: 'data/ponderaciones-umu-2027-2028.json', curso: CURSO_PONDERACIONES, estado: 'pendiente', fuente: 'data/fuentes/um-est-modif-tabla-ponderac-pau-2027.pdf', sha256: null },

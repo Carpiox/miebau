@@ -1,12 +1,13 @@
 {
   "schemaVersion": 1,
   "etiquetaCurso": "PAU 2027 · admisión 2027-28",
-  "generado": "2026-09-10",
+  "generado": "2026-12-15",
   "origen": {
     "notasCorte": {
-      "archivo": "data/notas-corte-2026.json",
-      "curso": "2025-2026",
+      "archivo": "data/notas-corte-umu.json",
+      "curso": "2026-2027",
       "sourceIds": [
+        "um-notas-corte-2026-2027",
         "um-notas-corte-2025-2026"
       ]
     },
@@ -182,14 +183,14 @@
       "centro": null,
       "tipo": "doble-grado",
       "notaCorte": {
-        "valor": 10.594,
-        "curso": "2025-2026",
+        "valor": 10.749,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -283,14 +284,14 @@
       "centro": null,
       "tipo": "doble-grado",
       "notaCorte": {
-        "valor": 9.96,
-        "curso": "2025-2026",
+        "valor": 9.641,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -424,14 +425,14 @@
       "centro": null,
       "tipo": "doble-grado",
       "notaCorte": {
-        "valor": 7.985,
-        "curso": "2025-2026",
+        "valor": 9.338,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -514,16 +515,16 @@
       "centro": "ISEN",
       "tipo": "doble-grado",
       "notaCorte": {
-        "valor": 7.89,
-        "curso": "2025-2026",
+        "valor": 7.177,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "pendiente",
@@ -567,14 +568,14 @@
       "centro": null,
       "tipo": "doble-grado",
       "notaCorte": {
-        "valor": 10.35,
-        "curso": "2025-2026",
+        "valor": 11.565,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -708,14 +709,14 @@
       "centro": null,
       "tipo": "doble-grado",
       "notaCorte": {
-        "valor": 10.2,
-        "curso": "2025-2026",
+        "valor": 10.841,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -849,14 +850,14 @@
       "centro": null,
       "tipo": "doble-grado",
       "notaCorte": {
-        "valor": 9.924,
-        "curso": "2025-2026",
+        "valor": 11.629,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -926,14 +927,14 @@
       "centro": null,
       "tipo": "doble-grado",
       "notaCorte": {
-        "valor": 12.802,
-        "curso": "2025-2026",
+        "valor": 12.755,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1003,14 +1004,14 @@
       "centro": null,
       "tipo": "doble-grado",
       "notaCorte": {
-        "valor": 10.758,
-        "curso": "2025-2026",
+        "valor": 10.608,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1080,16 +1081,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.474,
-        "curso": "2025-2026",
+        "valor": 7.47,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "segundo",
+        "plazo": "segundo-np-fp",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1163,16 +1164,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 6.413,
-        "curso": "2025-2026",
+        "valor": 6.5,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "segundo",
+        "plazo": "segundo-np-fp",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1266,14 +1267,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 9.056,
-        "curso": "2025-2026",
+        "valor": 9.097,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1335,14 +1336,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 9.51,
-        "curso": "2025-2026",
+        "valor": 10.339,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1408,14 +1409,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 11.232,
-        "curso": "2025-2026",
+        "valor": 11.079,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1473,14 +1474,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 12.074,
-        "curso": "2025-2026",
+        "valor": 11.613,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1567,16 +1568,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 7.38,
-        "curso": "2025-2026",
+        "valor": 6.11,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "segundo",
-        "comparable": false,
-        "motivosNoComparable": [
-          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
-        ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1642,17 +1641,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5,
-        "curso": "2025-2026",
+        "valor": 5.533,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "segundo-np-fp",
+        "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
-          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO",
-          "VALOR_MINIMO_SIN_CORTE_EFECTIVO"
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1738,16 +1736,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 6.86,
-        "curso": "2025-2026",
+        "valor": 5.966,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "segundo-np-fp",
+        "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1813,14 +1811,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 9.301,
-        "curso": "2025-2026",
+        "valor": 9.133,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -1954,16 +1952,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.394,
-        "curso": "2025-2026",
+        "valor": 5.466,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -2046,14 +2044,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 6.77,
-        "curso": "2025-2026",
+        "valor": 7.81,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -2159,14 +2157,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 9.634,
-        "curso": "2025-2026",
+        "valor": 9.224,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -2256,14 +2254,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 8.489,
-        "curso": "2025-2026",
+        "valor": 7.98,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -2345,16 +2343,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 9.012,
-        "curso": "2025-2026",
+        "valor": 7.278,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -2428,16 +2426,16 @@
       "centro": "ISEN",
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.893,
-        "curso": "2025-2026",
+        "valor": 7.13,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "segundo",
+        "plazo": "segundo-np-fp",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "pendiente",
@@ -2481,14 +2479,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 9.592,
-        "curso": "2025-2026",
+        "valor": 9.808,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -2622,16 +2620,16 @@
       "centro": "ISEN",
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.052,
-        "curso": "2025-2026",
+        "valor": 5.678,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "pendiente",
@@ -2675,14 +2673,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 9.77,
-        "curso": "2025-2026",
+        "valor": 10.13,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -2816,16 +2814,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.486,
-        "curso": "2025-2026",
+        "valor": 5.633,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -2959,14 +2957,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 11.75,
-        "curso": "2025-2026",
+        "valor": 11.554,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3020,14 +3018,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 11.615,
-        "curso": "2025-2026",
+        "valor": 11.169,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3081,14 +3079,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 11.989,
-        "curso": "2025-2026",
+        "valor": 11.869,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3142,16 +3140,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 7.284,
-        "curso": "2025-2026",
+        "valor": 6.899,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3245,16 +3243,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.572,
-        "curso": "2025-2026",
+        "valor": 5.625,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3328,16 +3326,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.738,
-        "curso": "2025-2026",
+        "valor": 7.422,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3411,14 +3409,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 10.927,
-        "curso": "2025-2026",
+        "valor": 11.611,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3472,16 +3470,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 7.557,
-        "curso": "2025-2026",
+        "valor": 8.107,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3555,16 +3553,17 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.386,
-        "curso": "2025-2026",
+        "valor": 5,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
-          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO",
+          "VALOR_MINIMO_SIN_CORTE_EFECTIVO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3698,14 +3697,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 11.569,
-        "curso": "2025-2026",
+        "valor": 10.621,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3771,14 +3770,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 10.474,
-        "curso": "2025-2026",
+        "valor": 10.676,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3832,16 +3831,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 6,
-        "curso": "2025-2026",
+        "valor": 5.972,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -3946,16 +3945,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 6.413,
-        "curso": "2025-2026",
+        "valor": 5.305,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4053,16 +4052,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.25,
-        "curso": "2025-2026",
+        "valor": 5.908,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4136,14 +4135,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 8.157,
-        "curso": "2025-2026",
+        "valor": 8.867,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4217,14 +4216,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 6.77,
-        "curso": "2025-2026",
+        "valor": 9.684,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4294,14 +4293,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.93,
-        "curso": "2025-2026",
+        "valor": 7.67,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "primero",
-        "comparable": true,
-        "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "plazo": "np-fp",
+        "comparable": false,
+        "motivosNoComparable": [
+          "OPCION_NO_PRIORITARIA_FP"
+        ],
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4375,14 +4376,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 6.372,
-        "curso": "2025-2026",
+        "valor": 5.975,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4444,14 +4445,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 8.436,
-        "curso": "2025-2026",
+        "valor": 7.14,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4525,14 +4526,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 11.618,
-        "curso": "2025-2026",
+        "valor": 11.011,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4598,14 +4599,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 12.965,
-        "curso": "2025-2026",
+        "valor": 13,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4659,16 +4660,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 7.324,
-        "curso": "2025-2026",
+        "valor": 5.503,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4722,14 +4723,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 12.548,
-        "curso": "2025-2026",
+        "valor": 12.553,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4783,16 +4784,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.458,
-        "curso": "2025-2026",
+        "valor": 7.235,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4850,14 +4851,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.618,
-        "curso": "2025-2026",
+        "valor": 7.915,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -4991,16 +4992,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 6.268,
-        "curso": "2025-2026",
+        "valor": 8.214,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -5102,14 +5103,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 8.685,
-        "curso": "2025-2026",
+        "valor": 9.531,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -5171,14 +5172,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 7.07,
-        "curso": "2025-2026",
+        "valor": 7.755,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -5264,14 +5265,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 7.068,
-        "curso": "2025-2026",
+        "valor": 9.38,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -5337,16 +5338,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.026,
-        "curso": "2025-2026",
+        "valor": 9.47,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "segundo",
+        "plazo": "segundo-np-fp",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -5412,16 +5413,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.456,
-        "curso": "2025-2026",
+        "valor": 7.59,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "segundo",
+        "plazo": "segundo-np-fp",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -5551,17 +5552,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5,
-        "curso": "2025-2026",
+        "valor": 6.07,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo-np-fp",
         "comparable": false,
         "motivosNoComparable": [
-          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO",
-          "VALOR_MINIMO_SIN_CORTE_EFECTIVO"
+          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -5631,16 +5631,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 9.2,
-        "curso": "2025-2026",
+        "valor": 5.762,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "segundo-np-fp",
+        "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -5718,16 +5718,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.901,
-        "curso": "2025-2026",
+        "valor": 6.93,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "segundo",
+        "plazo": "np-fp",
         "comparable": false,
         "motivosNoComparable": [
-          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
+          "OPCION_NO_PRIORITARIA_FP"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -5785,16 +5785,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 7.43,
-        "curso": "2025-2026",
+        "valor": 7.29,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo-np-fp",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -5864,16 +5864,16 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 6.643,
-        "curso": "2025-2026",
+        "valor": 5.865,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "segundo",
         "comparable": false,
         "motivosNoComparable": [
           "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
         ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -5943,14 +5943,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 9.742,
-        "curso": "2025-2026",
+        "valor": 6.614,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -6020,16 +6020,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 5.756,
-        "curso": "2025-2026",
+        "valor": 5.787,
+        "curso": "2026-2027",
         "cupo": "General",
-        "plazo": "segundo",
-        "comparable": false,
-        "motivosNoComparable": [
-          "NO_ES_NOTA_ORDINARIA_DE_PRIMER_PLAZO"
-        ],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "plazo": "primero",
+        "comparable": true,
+        "motivosNoComparable": [],
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -6103,14 +6101,14 @@
       "centro": null,
       "tipo": "grado",
       "notaCorte": {
-        "valor": 11.34,
-        "curso": "2025-2026",
+        "valor": 11.28,
+        "curso": "2026-2027",
         "cupo": "General",
         "plazo": "primero",
         "comparable": true,
         "motivosNoComparable": [],
-        "sourceId": "um-notas-corte-2025-2026",
-        "checkedAt": "2026-09-10"
+        "sourceId": "um-notas-corte-2026-2027",
+        "checkedAt": "2026-12-15"
       },
       "ponderaciones": {
         "estado": "verificada",
@@ -6158,7 +6156,7 @@
   ],
   "resumen": {
     "titulaciones": 68,
-    "conNotaComparable": 38,
+    "conNotaComparable": 39,
     "conPonderaciones": 65,
     "porMetodoDeCruce": {
       "exacto": 62,

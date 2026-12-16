@@ -5,7 +5,11 @@
       "name": "Notas de corte de Grado — Universidad de Murcia (curso 2025-2026)",
       "sourceUrl": "https://www.um.es",
       "status": "verified",
-      "period": "Curso 2025-2026"
+      "period": "Curso 2025-2026",
+      "sourceUrlEstado": "pendiente_de_localizar",
+      "nota": "Fuente: PDF oficial de la Universidad de Murcia «Notas de corte estudios de grado, curso 2025-2026». URL exacta pendiente de localizar; el PDF no está en el repo (lo subió el usuario el 2026-09-10). sourceUrl es solo el dominio.",
+      "archivo": null,
+      "sha256": null
     }
   ],
   "entries": [
