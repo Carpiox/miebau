@@ -87,6 +87,7 @@ que ya no vale.
    tiene impacto grande (borrar contenido, cambiar estructura de precios…), preguntar antes.
 6. Un commit sin subir se pierde si el contenedor de la sesión se reinicia (ya ocurrió el
    2026-12-15): por eso el push tras cada commit no es opcional.
+7. Al terminar cada encargo, abre siempre un PR contra main y da el enlace. Nunca mergees.
 
 ## Historial de sesiones
 (Cada sesión de Claude Code debe añadir aquí un resumen breve de qué se hizo,

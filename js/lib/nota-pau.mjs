@@ -415,7 +415,7 @@ export function clasificarFrenteANotaCorte(notaAdmision, notaCorte, { margen = 0
   if (typeof objeto.valor !== 'number' || !Number.isFinite(objeto.valor)) throw new TypeError('La nota de corte debe ser un número.');
   const curso = objeto.curso ? ` del curso ${objeto.curso}` : '';
   if (objeto.comparable === false) {
-    return { resultado: 'no_comparable', diferencia: null, texto: `La nota de corte${curso} (${objeto.valor}) no es comparable: no es la nota ordinaria de primer plazo o no hubo corte efectivo.` };
+    return { resultado: 'no_comparable', diferencia: null, texto: `La nota de corte${curso} (${objeto.valor}): Esta nota de corte lleva una anotación de la UMU; tómala como orientativa.` };
   }
   const diferencia = redondear(admision - objeto.valor, REGLAS_ACCESO.decimales);
   if (diferencia >= 0) {

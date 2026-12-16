@@ -229,7 +229,7 @@ function renderNotas({ notas }) {
   return `${NOTAS[0]}
     <section class="card prose" aria-labelledby="notasUmuTitle" id="notas-de-corte-umu">
       <h2 id="notasUmuTitle">Notas de corte de la Universidad de Murcia</h2>
-      <p>Compara tu nota de admisión con la nota de corte del curso ${esc(notas.entries[0].curso)} de cada titulación, agrupadas por área de estudio. Las marcadas como «2.º plazo» o «FP no prioritaria» no son comparables con la nota ordinaria. Todas las notas están también en la <a href="/notas-de-corte">tabla de notas de corte</a>.</p>
+      <p>Compara tu nota de admisión con la nota de corte del curso ${esc(notas.entries[0].curso)} de cada titulación, agrupadas por área de estudio. Esta nota de corte lleva una anotación de la UMU; tómala como orientativa. Todas las notas están también en la <a href="/notas-de-corte">tabla de notas de corte</a>.</p>
       ${renderDirectorioRamas(notas.entries)}
     </section>
     ${NOTAS[1]}`;
